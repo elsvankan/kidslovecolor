@@ -3524,3 +3524,519 @@ Object.assign(WORLD_STORY_TRANSLATIONS.zh, {
     ]
   }
 });
+
+// Edition 2026-11-30
+Object.assign(WORLD_STORY_TRANSLATIONS.en, {
+  "dragonfly-cameraogen-in-het-laboratorium": {
+    "title": "Dragonfly Gets Camera Eyes",
+    "location": "Laurel, Maryland · United States",
+    "reportedDate": "24 November 2026",
+    "theme": "Space and engineering",
+    "intro": "A future explorer of Saturn’s moon Titan has received its science cameras.",
+    "body": "Dragonfly is being prepared for a distant journey in a laboratory on Earth. NASA reports that its seven DragonCam science cameras have been installed and tested. They will examine features including landscapes and tiny grains on Titan.\n\nTitan is Saturn’s largest moon. Dragonfly has not left Earth: launch is planned for July 2028. In addition to the seven science cameras, two other cameras will help it navigate.\n\nSpace cameras need careful checks. In our imagined laboratory scene, two engineers adjust a camera. Which pieces of equipment can you spot on their workbench?",
+    "facts": [
+      "DragonCam has seven science cameras.",
+      "Titan is Saturn’s largest moon.",
+      "Launch is planned for July 2028."
+    ],
+    "question": "What would you photograph first on a distant moon?",
+    "referenceCredit": "Photo reference at NASA: NASA/Johns Hopkins APL/Ed Whitman. Photo not reproduced. Our AI coloring page imagines a camera test; it does not depict exact DragonCam hardware or real staff.",
+    "sources": [
+      {
+        "label": "NASA · DragonCam, 24 November 2026",
+        "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+      },
+      {
+        "label": "NASA · Dragonfly mission",
+        "url": "https://science.nasa.gov/mission/dragonfly/"
+      }
+    ]
+  },
+  "boskaart-met-hoge-en-lage-bomen": {
+    "title": "An Atlas Shows How Tall Forests Grow",
+    "location": "Bristol · United Kingdom and 56 countries",
+    "reportedDate": "27 November 2026",
+    "theme": "Nature and science",
+    "intro": "Researchers have combined thousands of forest surveys into a three-dimensional atlas.",
+    "body": "A forest is more than a green roof. Some trees tower above others. An international research team has brought these differences together in the Global Canopy Atlas.\n\nThe atlas includes 3,458 aerial surveys across 56 countries. They use LiDAR, which measures distances with laser light to map features such as tree height and the ground below. These are surveyed areas, not every forest on Earth.\n\nComparing measurements helps scientists study how forests are structured. The coloring page shows a researcher, trees of different heights and a survey airplane. Dashed lines help illustrate the idea of measuring.",
+    "facts": [
+      "The atlas includes surveys from 56 countries.",
+      "LiDAR uses laser light to measure distances.",
+      "More than a hundred institutions worked on the project."
+    ],
+    "question": "Which different heights would you measure in a forest?",
+    "referenceCredit": "Map and image references: University of Bristol, in the original research announcement. Not reproduced. Our AI coloring page imagines forest surveying; the dashed lines are a simplification.",
+    "sources": [
+      {
+        "label": "University of Bristol · Global Canopy Atlas, 27 November 2026",
+        "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html"
+      },
+      {
+        "label": "NOAA · What is lidar?",
+        "url": "https://oceanservice.noaa.gov/facts/lidar.html"
+      }
+    ]
+  },
+  "zeeschildpad-bij-het-dierenziekenhuis": {
+    "title": "A New Wildlife Hospital for Care and Learning",
+    "location": "Sydney · Australia",
+    "reportedDate": "29 November 2026",
+    "theme": "Animals and care",
+    "intro": "A new wildlife teaching hospital has opened in Sydney.",
+    "body": "A sea turtle needs different care from a small marsupial. Taronga’s new wildlife hospital in Sydney brings treatment, research and teaching together. It includes a CT scanner, laboratories and rehabilitation areas for marine animals and reptiles.\n\nExperienced veterinarians and carers can share their skills with students and other wildlife helpers. The building is also a place to learn how to care for wild animals carefully.\n\nIn our imagined coloring scene, a calm sea turtle has a checkup. Visitors to the real hospital can observe some of the work; experts remain responsible for the animals’ care. Different animals need different treatments.",
+    "facts": [
+      "The new hospital is in Sydney.",
+      "It has rehabilitation areas for marine animals and reptiles.",
+      "Animal care and training share one building."
+    ],
+    "question": "What would you ask a veterinarian who cares for sea turtles?",
+    "referenceCredit": "Photo references: Taronga Conservation Society Australia, in its official announcement; individual photographer not named there. Photos not reproduced. AI illustration of an imagined calm examination, not a real patient.",
+    "sources": [
+      {
+        "label": "Taronga · wildlife teaching hospital, 29 November 2026",
+        "url": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+      },
+      {
+        "label": "Taronga · Sydney wildlife hospital",
+        "url": "https://www.taronga.org.au/sydney-zoo/wildlife-hospital"
+      }
+    ]
+  },
+  "cacao-en-kennis-in-een-chakratuin": {
+    "title": "Cacao and Knowledge Grow in a Chakra Garden",
+    "location": "Napo · Ecuador",
+    "reportedDate": "25 November 2026 · republished 27 November",
+    "theme": "Gardening and sharing knowledge",
+    "intro": "Kichwa forest gardens grow different crops together, while people pass on their knowledge.",
+    "body": "How many different plants fit in one garden? In Ecuador’s Amazon region of Napo, Efraín Alvarado tends a chakra with 95 plant species. A new Mongabay Latam report tells his story.\n\nA chakra is a traditional Kichwa forest garden. Cacao, bananas, cassava and other crops grow among trees. Tall and short plants form different layers. The report also shows young people learning to care for these gardens.\n\nThis knowledge concerns both plants and the places where they grow. In our imagined coloring scene, a gardener and a teenager look at cacao. Find the pods: they grow directly on the trunk. The FAO source explains the background of this farming system.",
+    "facts": [
+      "The report says Alvarado’s garden has 95 plant species.",
+      "A chakra combines trees with different crops.",
+      "Young people learn about caring for the gardens."
+    ],
+    "question": "Which plants would you grow together in different layers?",
+    "referenceCredit": "Photo references: Alexis Serrano Carmona/Mongabay Latam, in the report republished by Servindi. Photos not reproduced. AI illustration of an imagined garden and people, not a portrait.",
+    "sources": [
+      {
+        "label": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026",
+        "url": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo"
+      },
+      {
+        "label": "FAO · Amazonian Chakra, background",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/ecuador-amazonian-chakra/en"
+      }
+    ]
+  },
+  "samen-muziek-maken-en-luisteren": {
+    "title": "Making Music Together Can Connect People",
+    "location": "International · UNICEF Innocenti",
+    "reportedDate": "November 2026 · publication day not stated",
+    "theme": "Music and community",
+    "intro": "A new UNICEF report explores what everyday music can mean for children.",
+    "body": "Humming, listening together or clapping a beat: music is not only for concerts. This month UNICEF Innocenti published Music of Life, an overview of research into everyday music and children’s development.\n\nThe report describes how shared music can support connection, self-expression and belonging. You do not need to be a professional musician to join in. Children experience music differently, and one song will not make everything better on its own.\n\nOur coloring page shows three children drumming, shaking and clapping. It is an imagined scene inspired by the report, not a picture of a new music class. Which gentle rhythm would you try together?",
+    "facts": [
+      "The report appeared in November 2026; no exact day is stated.",
+      "It includes ordinary music activities at home and with friends.",
+      "Listening together can be a way to connect."
+    ],
+    "question": "Which song or rhythm would you share with someone?",
+    "referenceCredit": "UNICEF cover photo reference: UNICEF/UNI864084, a child playing a Burmese pattala. Photo not reproduced. Our AI illustration shows a different, imagined music scene, not a report of a local event.",
+    "sources": [
+      {
+        "label": "UNICEF Innocenti · Music of Life, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/music-of-life"
+      },
+      {
+        "label": "UNICEF Innocenti · research review, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/impact-informal-music-activities-child-development-and-well-being"
+      }
+    ]
+  }
+});
+
+// Edition 2026-11-30
+Object.assign(WORLD_STORY_TRANSLATIONS.fr, {
+  "dragonfly-cameraogen-in-het-laboratorium": {
+    "title": "Des yeux-caméras pour Dragonfly",
+    "location": "Laurel, Maryland · États-Unis",
+    "reportedDate": "24 novembre 2026",
+    "theme": "Espace et technique",
+    "intro": "Le futur explorateur de Titan, une lune de Saturne, a reçu ses caméras scientifiques.",
+    "body": "Dans un laboratoire sur Terre, Dragonfly se prépare à un long voyage. La NASA annonce que les sept caméras scientifiques DragonCam ont été installées et testées. Elles observeront notamment les paysages et de minuscules grains sur Titan.\n\nTitan est la plus grande lune de Saturne. Dragonfly n’a pas encore quitté la Terre : son lancement est prévu en juillet 2028. Deux autres caméras l’aideront à se diriger, en plus des sept caméras scientifiques.\n\nLes caméras spatiales demandent des vérifications minutieuses. Dans notre scène imaginaire, deux techniciens règlent une caméra. Quels objets reconnais-tu sur leur établi ?",
+    "facts": [
+      "DragonCam comprend sept caméras scientifiques.",
+      "Titan est la plus grande lune de Saturne.",
+      "Le lancement est prévu en juillet 2028."
+    ],
+    "question": "Que voudrais-tu photographier en premier sur une lune lointaine ?",
+    "referenceCredit": "Référence photo chez NASA : NASA/Johns Hopkins APL/Ed Whitman. Photo non reproduite. Notre coloriage créé avec l’IA imagine un essai de caméra, sans représenter le véritable matériel DragonCam ni de vrais employés.",
+    "sources": [
+      {
+        "label": "NASA · DragonCam, 24 November 2026",
+        "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+      },
+      {
+        "label": "NASA · Dragonfly mission",
+        "url": "https://science.nasa.gov/mission/dragonfly/"
+      }
+    ]
+  },
+  "boskaart-met-hoge-en-lage-bomen": {
+    "title": "Un atlas révèle la hauteur des forêts",
+    "location": "Bristol · Royaume-Uni et 56 pays",
+    "reportedDate": "27 novembre 2026",
+    "theme": "Nature et sciences",
+    "intro": "Des chercheurs ont réuni des milliers de relevés forestiers dans un atlas en trois dimensions.",
+    "body": "Une forêt n’est pas seulement un toit vert. Certains arbres dépassent largement leurs voisins. Une équipe internationale a rassemblé ces différences dans le Global Canopy Atlas.\n\nCet atlas comprend 3 458 relevés aériens dans 56 pays. Le LiDAR mesure des distances grâce à la lumière laser, notamment pour cartographier la hauteur des arbres et le sol. Il couvre les zones étudiées, pas toutes les forêts du monde.\n\nComparer les mesures aide les scientifiques à étudier la structure des forêts. Sur le coloriage, une chercheuse observe des arbres de différentes hauteurs tandis qu’un avion effectue des relevés. Les pointillés illustrent simplement les mesures.",
+    "facts": [
+      "L’atlas rassemble des relevés dans 56 pays.",
+      "Le LiDAR mesure les distances avec une lumière laser.",
+      "Plus de cent institutions ont participé au projet."
+    ],
+    "question": "Quelles hauteurs différentes aimerais-tu mesurer dans une forêt ?",
+    "referenceCredit": "Références des cartes et images : University of Bristol, dans le communiqué scientifique. Non reproduites. Notre coloriage créé avec l’IA illustre les mesures forestières ; les pointillés sont une simplification.",
+    "sources": [
+      {
+        "label": "University of Bristol · Global Canopy Atlas, 27 November 2026",
+        "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html"
+      },
+      {
+        "label": "NOAA · What is lidar?",
+        "url": "https://oceanservice.noaa.gov/facts/lidar.html"
+      }
+    ]
+  },
+  "zeeschildpad-bij-het-dierenziekenhuis": {
+    "title": "Un nouvel hôpital pour soigner et apprendre",
+    "location": "Sydney · Australie",
+    "reportedDate": "29 novembre 2026",
+    "theme": "Animaux et soins",
+    "intro": "Un nouvel hôpital de formation pour la faune sauvage a ouvert à Sydney.",
+    "body": "Une tortue marine n’a pas besoin des mêmes soins qu’un petit marsupial. À Sydney, le nouvel hôpital de Taronga réunit soins, recherche et enseignement. Il comprend un scanner, des laboratoires et des espaces de rééducation pour animaux marins et reptiles.\n\nDes vétérinaires et soigneurs expérimentés peuvent transmettre leurs connaissances aux étudiants et à d’autres personnes qui aident la faune. On y apprend donc aussi à soigner les animaux sauvages avec attention.\n\nSur notre coloriage imaginaire, une tortue marine calme passe une visite. Les visiteurs du véritable hôpital peuvent observer une partie du travail ; les spécialistes assurent les soins. Chaque animal a des besoins différents.",
+    "facts": [
+      "Le nouvel hôpital se trouve à Sydney.",
+      "Des espaces de rééducation accueillent animaux marins et reptiles.",
+      "Les soins et la formation partagent le même bâtiment."
+    ],
+    "question": "Que demanderais-tu à un vétérinaire qui soigne les tortues marines ?",
+    "referenceCredit": "Références photo : Taronga Conservation Society Australia, dans le communiqué officiel ; photographe individuel non indiqué. Photos non reproduites. Illustration créée avec l’IA d’un examen imaginaire et paisible, sans véritable patient.",
+    "sources": [
+      {
+        "label": "Taronga · wildlife teaching hospital, 29 November 2026",
+        "url": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+      },
+      {
+        "label": "Taronga · Sydney wildlife hospital",
+        "url": "https://www.taronga.org.au/sydney-zoo/wildlife-hospital"
+      }
+    ]
+  },
+  "cacao-en-kennis-in-een-chakratuin": {
+    "title": "Le cacao et les savoirs poussent dans la chakra",
+    "location": "Napo · Équateur",
+    "reportedDate": "25 novembre 2026 · repris le 27 novembre",
+    "theme": "Jardinage et transmission",
+    "intro": "Dans les jardins forestiers kichwas, différentes cultures poussent ensemble et les savoirs se transmettent.",
+    "body": "Combien de plantes différentes peut accueillir un jardin ? À Napo, en Amazonie équatorienne, Efraín Alvarado entretient une chakra avec 95 espèces végétales. Un nouveau reportage de Mongabay Latam raconte son travail.\n\nLa chakra est un jardin forestier traditionnel kichwa. Cacao, bananiers, manioc et autres cultures poussent parmi les arbres. Les plantes hautes et basses forment plusieurs étages. Le reportage montre aussi des jeunes qui apprennent à entretenir ces jardins.\n\nCes savoirs concernent les plantes et leur milieu. Sur notre coloriage imaginaire, une jardinière et une adolescente observent du cacao. Trouve les cabosses : elles poussent directement sur le tronc. La source de la FAO explique l’histoire de ce système agricole.",
+    "facts": [
+      "Selon le reportage, le jardin d’Alvarado abrite 95 espèces végétales.",
+      "La chakra associe arbres et cultures variées.",
+      "Des jeunes apprennent à entretenir ces jardins."
+    ],
+    "question": "Quelles plantes ferais-tu pousser ensemble à différentes hauteurs ?",
+    "referenceCredit": "Références photo : Alexis Serrano Carmona/Mongabay Latam, dans le reportage repris par Servindi. Photos non reproduites. Illustration créée avec l’IA d’un jardin et de personnes imaginaires, sans portrait réel.",
+    "sources": [
+      {
+        "label": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026",
+        "url": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo"
+      },
+      {
+        "label": "FAO · Amazonian Chakra, background",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/ecuador-amazonian-chakra/en"
+      }
+    ]
+  },
+  "samen-muziek-maken-en-luisteren": {
+    "title": "Faire de la musique ensemble peut nous rapprocher",
+    "location": "International · UNICEF Innocenti",
+    "reportedDate": "novembre 2026 · jour de publication non précisé",
+    "theme": "Musique et partage",
+    "intro": "Un nouveau rapport de l’UNICEF explore la place de la musique quotidienne dans la vie des enfants.",
+    "body": "Fredonner, écouter ensemble ou taper un rythme : la musique ne se limite pas aux concerts. Ce mois-ci, UNICEF Innocenti a publié Music of Life, une synthèse de recherches sur la musique quotidienne et le développement des enfants.\n\nLe rapport décrit comment la musique partagée peut soutenir les liens, l’expression de soi et le sentiment d’appartenance. Il n’est pas nécessaire d’être musicien professionnel. Chaque enfant vit la musique différemment et une chanson ne résout pas tout à elle seule.\n\nNotre coloriage montre trois enfants qui jouent du tambour, agitent un instrument et frappent dans leurs mains. Cette scène imaginaire illustre le rapport ; elle ne représente pas un nouveau cours de musique.",
+    "facts": [
+      "Le rapport date de novembre 2026 ; le jour précis n’est pas indiqué.",
+      "Il inclut les activités musicales ordinaires à la maison et entre amis.",
+      "Écouter ensemble peut aider à créer des liens."
+    ],
+    "question": "Quel chant ou rythme aimerais-tu partager avec quelqu’un ?",
+    "referenceCredit": "Référence de couverture chez UNICEF : UNICEF/UNI864084, un enfant jouant du pattala birman. Photo non reproduite. Notre illustration créée avec l’IA montre une autre scène imaginaire, pas un événement local réel.",
+    "sources": [
+      {
+        "label": "UNICEF Innocenti · Music of Life, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/music-of-life"
+      },
+      {
+        "label": "UNICEF Innocenti · research review, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/impact-informal-music-activities-child-development-and-well-being"
+      }
+    ]
+  }
+});
+
+// Edition 2026-11-30
+Object.assign(WORLD_STORY_TRANSLATIONS.es, {
+  "dragonfly-cameraogen-in-het-laboratorium": {
+    "title": "Dragonfly recibe sus ojos de cámara",
+    "location": "Laurel, Maryland · Estados Unidos",
+    "reportedDate": "24 de noviembre de 2026",
+    "theme": "Espacio y tecnología",
+    "intro": "El futuro explorador de Titán, una luna de Saturno, ya tiene sus cámaras científicas.",
+    "body": "Dragonfly se prepara para un largo viaje en un laboratorio de la Tierra. La NASA informa de que sus siete cámaras científicas DragonCam ya están instaladas y probadas. Observarán, entre otras cosas, los paisajes y pequeños granos de Titán.\n\nTitán es la mayor luna de Saturno. Dragonfly todavía no ha salido de la Tierra: su lanzamiento está previsto para julio de 2028. Además de las siete cámaras científicas, otras dos le ayudarán a orientarse.\n\nLas cámaras espaciales necesitan pruebas cuidadosas. En nuestra escena imaginaria, dos técnicos ajustan una cámara. ¿Qué objetos encuentras sobre su mesa de trabajo?",
+    "facts": [
+      "DragonCam tiene siete cámaras científicas.",
+      "Titán es la mayor luna de Saturno.",
+      "El lanzamiento está previsto para julio de 2028."
+    ],
+    "question": "¿Qué fotografiarías primero en una luna lejana?",
+    "referenceCredit": "Referencia fotográfica de NASA: NASA/Johns Hopkins APL/Ed Whitman. No reproducimos la foto. Nuestro dibujo creado con IA imagina una prueba de cámara; no representa el equipo DragonCam exacto ni a personas reales.",
+    "sources": [
+      {
+        "label": "NASA · DragonCam, 24 November 2026",
+        "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+      },
+      {
+        "label": "NASA · Dragonfly mission",
+        "url": "https://science.nasa.gov/mission/dragonfly/"
+      }
+    ]
+  },
+  "boskaart-met-hoge-en-lage-bomen": {
+    "title": "Un atlas muestra cuánto crecen los bosques",
+    "location": "Bristol · Reino Unido y 56 países",
+    "reportedDate": "27 de noviembre de 2026",
+    "theme": "Naturaleza y ciencia",
+    "intro": "Investigadores han reunido miles de mediciones forestales en un atlas tridimensional.",
+    "body": "Un bosque no es solo un techo verde. Algunos árboles sobresalen por encima de otros. Un equipo internacional ha reunido esas diferencias en el Global Canopy Atlas.\n\nEl atlas incluye 3.458 estudios aéreos de 56 países. Utilizan LiDAR, que mide distancias con luz láser para representar, entre otras cosas, la altura de los árboles y el suelo. Son zonas estudiadas, no todos los bosques de la Tierra.\n\nComparar las mediciones ayuda a investigar la estructura de los bosques. En el dibujo aparecen una investigadora, árboles de distintas alturas y un avión de medición. Las líneas discontinuas ilustran de forma sencilla cómo se mide.",
+    "facts": [
+      "El atlas reúne estudios de 56 países.",
+      "El LiDAR utiliza luz láser para medir distancias.",
+      "Más de cien instituciones participaron en el proyecto."
+    ],
+    "question": "¿Qué alturas diferentes medirías en un bosque?",
+    "referenceCredit": "Referencias de mapas e imágenes: University of Bristol, en el comunicado científico. No reproducidas. Nuestro dibujo creado con IA imagina un estudio forestal; las líneas discontinuas son una simplificación.",
+    "sources": [
+      {
+        "label": "University of Bristol · Global Canopy Atlas, 27 November 2026",
+        "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html"
+      },
+      {
+        "label": "NOAA · What is lidar?",
+        "url": "https://oceanservice.noaa.gov/facts/lidar.html"
+      }
+    ]
+  },
+  "zeeschildpad-bij-het-dierenziekenhuis": {
+    "title": "Un hospital para cuidar animales y aprender",
+    "location": "Sídney · Australia",
+    "reportedDate": "29 de noviembre de 2026",
+    "theme": "Animales y cuidados",
+    "intro": "En Sídney ha abierto un nuevo hospital de formación para animales salvajes.",
+    "body": "Una tortuga marina necesita cuidados distintos de los de un pequeño marsupial. El nuevo hospital de Taronga en Sídney reúne tratamiento, investigación y enseñanza. Tiene un escáner de tomografía, laboratorios y zonas de rehabilitación para animales marinos y reptiles.\n\nVeterinarios y cuidadores con experiencia pueden compartir sus conocimientos con estudiantes y otras personas que ayudan a la fauna. El edificio también sirve para aprender a cuidar con atención a los animales salvajes.\n\nEn nuestra escena imaginaria, una tortuga marina tranquila pasa una revisión. Los visitantes del hospital real pueden observar parte del trabajo; los especialistas se encargan de los cuidados. Cada animal necesita una atención diferente.",
+    "facts": [
+      "El nuevo hospital está en Sídney.",
+      "Cuenta con zonas de rehabilitación para animales marinos y reptiles.",
+      "Los cuidados y la formación comparten edificio."
+    ],
+    "question": "¿Qué le preguntarías a un veterinario de tortugas marinas?",
+    "referenceCredit": "Referencias fotográficas: Taronga Conservation Society Australia, en el comunicado oficial; no se indica fotógrafo individual. No reproducimos las fotos. Ilustración con IA de una revisión tranquila imaginaria, no de un paciente real.",
+    "sources": [
+      {
+        "label": "Taronga · wildlife teaching hospital, 29 November 2026",
+        "url": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+      },
+      {
+        "label": "Taronga · Sydney wildlife hospital",
+        "url": "https://www.taronga.org.au/sydney-zoo/wildlife-hospital"
+      }
+    ]
+  },
+  "cacao-en-kennis-in-een-chakratuin": {
+    "title": "En la chakra crecen cacao y conocimientos",
+    "location": "Napo · Ecuador",
+    "reportedDate": "25 de noviembre de 2026 · republicado el 27",
+    "theme": "Huertos y saberes",
+    "intro": "En los huertos forestales kichwas conviven distintos cultivos y se transmiten conocimientos.",
+    "body": "¿Cuántas plantas distintas caben en un huerto? En Napo, en la Amazonía ecuatoriana, Efraín Alvarado cuida una chakra con 95 especies vegetales. Un nuevo reportaje de Mongabay Latam cuenta su historia.\n\nLa chakra es un huerto forestal tradicional kichwa. El cacao, el plátano, la yuca y otros cultivos crecen entre árboles. Las plantas altas y bajas forman distintas capas. El reportaje también muestra a jóvenes aprendiendo a cuidar estos huertos.\n\nEstos saberes tratan de las plantas y del lugar donde crecen. En nuestro dibujo imaginario, una agricultora y una adolescente observan cacao. Busca sus frutos: crecen directamente en el tronco. La fuente de la FAO explica el contexto de este sistema agrícola.",
+    "facts": [
+      "Según el reportaje, el huerto de Alvarado tiene 95 especies vegetales.",
+      "La chakra combina árboles y cultivos variados.",
+      "Los jóvenes también aprenden a cuidar estos huertos."
+    ],
+    "question": "¿Qué plantas cultivarías juntas en distintas capas?",
+    "referenceCredit": "Referencias fotográficas: Alexis Serrano Carmona/Mongabay Latam, en el reportaje republicado por Servindi. No reproducimos las fotos. Ilustración con IA de un huerto y personas imaginarias, no un retrato.",
+    "sources": [
+      {
+        "label": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026",
+        "url": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo"
+      },
+      {
+        "label": "FAO · Amazonian Chakra, background",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/ecuador-amazonian-chakra/en"
+      }
+    ]
+  },
+  "samen-muziek-maken-en-luisteren": {
+    "title": "Hacer música juntos puede acercarnos",
+    "location": "Internacional · UNICEF Innocenti",
+    "reportedDate": "noviembre de 2026 · día de publicación no indicado",
+    "theme": "Música y convivencia",
+    "intro": "Un nuevo informe de UNICEF explora lo que la música cotidiana puede aportar a los niños.",
+    "body": "Tararear, escuchar juntos o marcar un ritmo con las palmas: la música no es solo para los conciertos. Este mes UNICEF Innocenti publicó Music of Life, una revisión de investigaciones sobre la música cotidiana y el desarrollo infantil.\n\nEl informe describe cómo compartir música puede apoyar las relaciones, la expresión personal y el sentimiento de pertenencia. No hace falta ser músico profesional. Cada niño vive la música de forma distinta y una canción no lo arregla todo por sí sola.\n\nNuestro dibujo muestra a tres niños tocando un tambor, agitando un instrumento y dando palmas. Es una escena imaginaria inspirada en el informe, no la imagen de una nueva clase de música.",
+    "facts": [
+      "El informe apareció en noviembre de 2026; no se indica el día exacto.",
+      "Incluye actividades musicales cotidianas en casa y con amigos.",
+      "Escuchar juntos puede ser una forma de conectar."
+    ],
+    "question": "¿Qué canción o ritmo compartirías con alguien?",
+    "referenceCredit": "Referencia de la foto de portada de UNICEF: UNICEF/UNI864084, un niño tocando una pattala birmana. No reproducimos la foto. Nuestra ilustración con IA muestra otra escena imaginaria, no un evento local real.",
+    "sources": [
+      {
+        "label": "UNICEF Innocenti · Music of Life, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/music-of-life"
+      },
+      {
+        "label": "UNICEF Innocenti · research review, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/impact-informal-music-activities-child-development-and-well-being"
+      }
+    ]
+  }
+});
+
+// Edition 2026-11-30
+Object.assign(WORLD_STORY_TRANSLATIONS.zh, {
+  "dragonfly-cameraogen-in-het-laboratorium": {
+    "title": "蜻蜓号装上了相机眼睛",
+    "location": "美国 · 马里兰州劳雷尔",
+    "reportedDate": "2026年11月24日",
+    "theme": "太空与工程",
+    "intro": "未来探索土星卫星泰坦的飞行器，已经装上了科学相机。",
+    "body": "地球上的实验室里，蜻蜓号正在为远行做准备。NASA 表示，七台 DragonCam 科学相机已经安装并完成测试。它们将观察泰坦的地形，也能查看细小的颗粒。\n\n泰坦又叫土卫六，是土星最大的卫星。蜻蜓号还没有离开地球，计划于2028年7月发射。除了七台科学相机，它还有另外两台帮助导航的相机。\n\n太空相机需要仔细检查。在我们想象的实验室场景中，两位技术人员正在调试一台相机。你能认出工作台上的哪些工具？",
+    "facts": [
+      "DragonCam 系统包括七台科学相机。",
+      "泰坦是土星最大的卫星。",
+      "发射计划在2028年7月进行。"
+    ],
+    "question": "如果到了一颗遥远的卫星，你最想先拍什么？",
+    "referenceCredit": "照片参考来自 NASA，署名 NASA/Johns Hopkins APL/Ed Whitman。未转载照片。本站 AI 涂色图描绘的是想象中的相机测试，并非 DragonCam 设备的精确图解或真实工作人员。",
+    "sources": [
+      {
+        "label": "NASA · DragonCam, 24 November 2026",
+        "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+      },
+      {
+        "label": "NASA · Dragonfly mission",
+        "url": "https://science.nasa.gov/mission/dragonfly/"
+      }
+    ]
+  },
+  "boskaart-met-hoge-en-lage-bomen": {
+    "title": "一本图集描绘森林的高低层次",
+    "location": "英国布里斯托 · 数据来自56个国家",
+    "reportedDate": "2026年11月27日",
+    "theme": "自然与科学",
+    "intro": "研究人员把数千次森林测量汇集成了一套三维图集。",
+    "body": "森林不只是一片绿色的屋顶，有些树高高耸立，有些树比较矮。一个国际研究团队把这些差异汇集到了全球树冠图集中。\n\n图集包括来自56个国家的3458次空中测量。研究人员使用激光雷达，以激光测量距离，描绘树木高度和下方地面。图集包含的是已经测量的地区，并不是地球上的全部森林。\n\n比较这些数据，可以帮助科学家研究森林的结构。涂色图中有一位研究人员、不同高度的树木和一架测量飞机。虚线只是测量过程的简化示意。",
+    "facts": [
+      "图集包含56个国家的测量数据。",
+      "激光雷达使用激光测量距离。",
+      "超过一百家机构参与了这个项目。"
+    ],
+    "question": "如果去森林里测量，你想比较哪些不同的高度？",
+    "referenceCredit": "地图和图片参考：布里斯托大学原研究新闻稿。未转载图片。本站 AI 涂色图表现森林测量，虚线只是简化示意。",
+    "sources": [
+      {
+        "label": "University of Bristol · Global Canopy Atlas, 27 November 2026",
+        "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html"
+      },
+      {
+        "label": "NOAA · What is lidar?",
+        "url": "https://oceanservice.noaa.gov/facts/lidar.html"
+      }
+    ]
+  },
+  "zeeschildpad-bij-het-dierenziekenhuis": {
+    "title": "照顾动物，也学习照顾动物",
+    "location": "澳大利亚 · 悉尼",
+    "reportedDate": "2026年11月29日",
+    "theme": "动物与照护",
+    "intro": "悉尼新开放了一家兼具教学功能的野生动物医院。",
+    "body": "海龟需要的照护，和小型有袋动物并不相同。悉尼塔龙加的新野生动物医院把治疗、研究和教学放在了一起。院内有 CT 扫描仪、实验室，以及海洋动物和爬行动物的康复空间。\n\n经验丰富的兽医和护理人员可以向学生及其他野生动物救护者传授知识。这里也是学习如何细心照顾野生动物的地方。\n\n在我们想象的涂色场景中，一只平静的海龟正在接受检查。真实医院的访客可以观看部分工作，动物的照护由专业人员负责。不同的动物需要不同的治疗。",
+    "facts": [
+      "新医院位于悉尼。",
+      "医院设有海洋动物和爬行动物康复区。",
+      "动物照护与专业培训在同一栋建筑内进行。"
+    ],
+    "question": "如果见到照顾海龟的兽医，你最想问什么？",
+    "referenceCredit": "照片参考：塔龙加自然保护协会官方新闻稿，未注明个人摄影师。未转载照片。AI 插画描绘的是想象中的平静检查，并非真实患病动物。",
+    "sources": [
+      {
+        "label": "Taronga · wildlife teaching hospital, 29 November 2026",
+        "url": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+      },
+      {
+        "label": "Taronga · Sydney wildlife hospital",
+        "url": "https://www.taronga.org.au/sydney-zoo/wildlife-hospital"
+      }
+    ]
+  },
+  "cacao-en-kennis-in-een-chakratuin": {
+    "title": "查克拉花园里，知识和可可一起生长",
+    "location": "厄瓜多尔 · 纳波省",
+    "reportedDate": "2026年11月25日 · 11月27日转载",
+    "theme": "园艺与知识传承",
+    "intro": "在基奇瓦人的森林花园里，多种作物共同生长，种植知识也代代相传。",
+    "body": "一座花园能种多少种植物？在厄瓜多尔亚马孙地区的纳波省，Efraín Alvarado 照料着一座有95种植物的查克拉花园。Mongabay Latam 的新报道讲述了他的故事。\n\n查克拉是基奇瓦人的传统森林花园。可可、香蕉、木薯和其他作物生长在树木之间，高低不同的植物形成多个层次。报道还介绍了学习照料这些花园的年轻人。\n\n这些知识既关乎植物，也关乎它们生长的环境。想象中的涂色图里，一位园艺者和一位少女正在观察可可。找找看，可可果是直接长在树干上的。粮农组织的资料介绍了这种农业系统的背景。",
+    "facts": [
+      "报道介绍，Alvarado 的花园里有95种植物。",
+      "查克拉把树木与多种作物种在一起。",
+      "年轻人也在学习如何照料这些花园。"
+    ],
+    "question": "如果按高低分层种植，你想把哪些植物种在一起？",
+    "referenceCredit": "照片参考：Alexis Serrano Carmona/Mongabay Latam，见 Servindi 转载报道。未转载照片。AI 插画中的花园与人物均为想象，并非真人肖像。",
+    "sources": [
+      {
+        "label": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026",
+        "url": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo"
+      },
+      {
+        "label": "FAO · Amazonian Chakra, background",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/ecuador-amazonian-chakra/en"
+      }
+    ]
+  },
+  "samen-muziek-maken-en-luisteren": {
+    "title": "一起做音乐，也能拉近彼此",
+    "location": "国际 · UNICEF Innocenti",
+    "reportedDate": "2026年11月 · 未注明具体发布日期",
+    "theme": "音乐与相处",
+    "intro": "联合国儿童基金会的新报告，探讨日常音乐对孩子成长的意义。",
+    "body": "哼唱、一起听歌、拍手打节奏，音乐不只存在于音乐会上。本月，UNICEF Innocenti 发布了《Music of Life》，汇总了有关日常音乐与儿童成长的研究。\n\n报告介绍，共享音乐可以帮助人们建立联系、表达自己，并感受到归属。参与这些活动不一定要有专业音乐技能。每个孩子对音乐的体验不同，一首歌也不会自动解决所有问题。\n\n涂色图里，三个孩子分别敲鼓、摇奏乐器和拍手。这是根据报告主题想象的场景，并不是某个新音乐班的实况。你想和朋友试试什么轻柔的节奏？",
+    "facts": [
+      "报告发表于2026年11月，未注明具体哪一天。",
+      "研究也关注在家和与朋友相处时的日常音乐活动。",
+      "一起听音乐可以成为建立联系的一种方式。"
+    ],
+    "question": "你最想和别人分享哪首歌或哪种节奏？",
+    "referenceCredit": "UNICEF 封面照片参考：UNICEF/UNI864084，孩子正在演奏缅甸木琴 pattala。未转载照片。本站 AI 插画是另一个想象中的音乐场景，并非当地真实活动报道。",
+    "sources": [
+      {
+        "label": "UNICEF Innocenti · Music of Life, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/music-of-life"
+      },
+      {
+        "label": "UNICEF Innocenti · research review, November 2026",
+        "url": "https://www.unicef.org/innocenti/reports/impact-informal-music-activities-child-development-and-well-being"
+      }
+    ]
+  }
+});

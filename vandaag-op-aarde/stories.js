@@ -5,6 +5,166 @@
  * laat coloringSlug weg totdat de bijpassende tekening klaarstaat.
  */
 const WORLD_STORY_EDITIONS = [
+{
+  "published": "2026-11-30",
+  "stories": [
+    {
+      "title": "Dragonfly krijgt cameraogen",
+      "location": "Laurel, Maryland · Verenigde Staten",
+      "reportedDate": "24 november 2026",
+      "theme": "Ruimte en techniek",
+      "intro": "Een toekomstige verkenner van Saturnusmaan Titan heeft zijn onderzoekscamera’s gekregen.",
+      "body": "In een laboratorium op aarde wordt Dragonfly klaargemaakt voor een verre reis. NASA meldt dat de zeven DragonCam-onderzoekscamera’s zijn geplaatst en getest. Ze moeten later onder meer het landschap en kleine korrels op Titan bekijken.\n\nTitan is de grootste maan van Saturnus. Dragonfly is nog niet vertrokken: de lancering staat gepland voor juli 2028. Naast de zeven onderzoekscamera’s heeft het toestel twee andere camera’s om te helpen navigeren.\n\nEen camera voor de ruimte moet zorgvuldig worden gecontroleerd. Op onze verzonnen laboratoriumtekening stellen twee technici een camera af. Welke onderdelen zie jij op hun werktafel?",
+      "facts": [
+        "DragonCam bestaat uit zeven onderzoekscamera’s.",
+        "Titan is de grootste maan van Saturnus.",
+        "De lancering is gepland voor juli 2028."
+      ],
+      "question": "Wat zou jij als eerste willen fotograferen op een verre maan?",
+      "referenceCredit": "Fotoreferentie bij NASA: NASA/Johns Hopkins APL/Ed Whitman. Foto niet overgenomen. Onze AI-kleurplaat toont een verzonnen cameratest, geen exacte DragonCam of echte medewerkers.",
+      "sources": [
+        {
+          "label": "NASA · DragonCam, 24 November 2026",
+          "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/"
+        },
+        {
+          "label": "NASA · Dragonfly mission",
+          "url": "https://science.nasa.gov/mission/dragonfly/"
+        }
+      ],
+      "slug": "dragonfly-cameraogen-in-het-laboratorium",
+      "icon": "📷",
+      "referenceUrl": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
+      "coloringSlug": "dragonfly-cameraogen-in-het-laboratorium",
+      "sourceUrl": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
+      "sourceLabel": "NASA · DragonCam, 24 November 2026"
+    },
+    {
+      "title": "Een atlas laat zien hoe hoog bossen groeien",
+      "location": "Bristol · Verenigd Koninkrijk en 56 landen",
+      "reportedDate": "27 november 2026",
+      "theme": "Natuur en wetenschap",
+      "intro": "Onderzoekers brengen duizenden bosmetingen samen in een driedimensionale atlas.",
+      "body": "Een bos bestaat niet alleen uit een groen dak. Sommige bomen steken hoog uit, andere blijven lager. Een internationaal onderzoeksteam heeft zulke verschillen samengebracht in de Global Canopy Atlas.\n\nDe atlas bevat 3.458 metingen uit de lucht in 56 landen. Daarvoor is LiDAR gebruikt: met laserlicht meten onderzoekers onder meer de hoogte van bomen en de grond eronder. Het zijn onderzochte gebieden, niet alle bossen op aarde.\n\nDoor metingen te vergelijken, kunnen wetenschappers beter onderzoeken hoe bossen zijn opgebouwd. Op de kleurplaat zie je een onderzoeker, bomen van verschillende hoogten en een meetvliegtuig. De stippellijnen maken het idee van meten zichtbaar.",
+      "facts": [
+        "De atlas bevat metingen uit 56 landen.",
+        "LiDAR gebruikt laserlicht om afstanden te meten.",
+        "Meer dan honderd instellingen werkten aan het project."
+      ],
+      "question": "Welke verschillende hoogten zou jij in een bos willen meten?",
+      "referenceCredit": "Kaart- en beeldreferenties: University of Bristol, bij het oorspronkelijke onderzoeksbericht. Niet overgenomen. Onze AI-kleurplaat verbeeldt bosmetingen; de stippellijnen zijn een vereenvoudiging.",
+      "sources": [
+        {
+          "label": "University of Bristol · Global Canopy Atlas, 27 November 2026",
+          "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html"
+        },
+        {
+          "label": "NOAA · What is lidar?",
+          "url": "https://oceanservice.noaa.gov/facts/lidar.html"
+        }
+      ],
+      "slug": "boskaart-met-hoge-en-lage-bomen",
+      "icon": "🌳",
+      "referenceUrl": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html",
+      "coloringSlug": "boskaart-met-hoge-en-lage-bomen",
+      "sourceUrl": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html",
+      "sourceLabel": "University of Bristol · Global Canopy Atlas, 27 November 2026"
+    },
+    {
+      "title": "Een nieuw dierenziekenhuis om te zorgen én te leren",
+      "location": "Sydney · Australië",
+      "reportedDate": "29 november 2026",
+      "theme": "Dieren en zorg",
+      "intro": "In Sydney is een nieuw opleidingsziekenhuis voor wilde dieren geopend.",
+      "body": "Een zeeschildpad vraagt andere zorg dan een klein buideldier. In het nieuwe dierenziekenhuis van Taronga in Sydney komen behandeling, onderzoek en onderwijs samen. Het ziekenhuis heeft onder meer een CT-scanner, laboratoria en herstelruimtes voor zeedieren en reptielen.\n\nErvaren dierenartsen en verzorgers kunnen hun kennis delen met studenten en andere dierenhelpers. Zo wordt het gebouw ook een plek om te leren hoe je wilde dieren zorgvuldig verzorgt.\n\nOp onze verzonnen kleurplaat krijgt een rustige zeeschildpad een controle. Bezoekers van het echte ziekenhuis kunnen een deel van het werk bekijken; de verzorging blijft bij de deskundigen. Niet ieder dier heeft dezelfde behandeling nodig.",
+      "facts": [
+        "Het nieuwe ziekenhuis staat in Sydney.",
+        "Er zijn aparte herstelruimtes voor zeedieren en reptielen.",
+        "Dierenzorg en opleiding vinden onder één dak plaats."
+      ],
+      "question": "Wat zou jij aan een dierenarts voor zeeschildpadden willen vragen?",
+      "referenceCredit": "Fotoreferenties: Taronga Conservation Society Australia, in het officiële bericht; individuele fotograaf daar niet vermeld. Foto’s niet overgenomen. AI-illustratie van een verzonnen rustig onderzoek, geen echte patiënt.",
+      "sources": [
+        {
+          "label": "Taronga · wildlife teaching hospital, 29 November 2026",
+          "url": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney"
+        },
+        {
+          "label": "Taronga · Sydney wildlife hospital",
+          "url": "https://www.taronga.org.au/sydney-zoo/wildlife-hospital"
+        }
+      ],
+      "slug": "zeeschildpad-bij-het-dierenziekenhuis",
+      "icon": "🐢",
+      "referenceUrl": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney",
+      "coloringSlug": "zeeschildpad-bij-het-dierenziekenhuis",
+      "sourceUrl": "https://www.taronga.org.au/about/newsroom/media-releases/australias-most-advanced-wildlife-teaching-hospital-opens-at-taronga-zoo-sydney",
+      "sourceLabel": "Taronga · wildlife teaching hospital, 29 November 2026"
+    },
+    {
+      "title": "Cacao én kennis groeien in een chakratuin",
+      "location": "Napo · Ecuador",
+      "reportedDate": "25 november 2026 · herpublicatie 27 november",
+      "theme": "Tuinieren en kennis delen",
+      "intro": "In Kichwa-bostuinen groeien verschillende gewassen samen, en mensen geven hun kennis door.",
+      "body": "Hoeveel verschillende planten passen er in één tuin? In Napo, in het Ecuadoraanse Amazonegebied, verzorgt Efraín Alvarado een chakra met 95 plantensoorten. Dat vertelt een nieuwe reportage van Mongabay Latam.\n\nEen chakra is een traditionele bostuin van de Kichwa. Cacao, bananen, cassave en andere planten groeien tussen bomen. Hoge en lage planten maken samen verschillende lagen. De reportage laat ook zien hoe jongeren leren om zo’n tuin te verzorgen.\n\nDe kennis gaat over planten én over de plek waar ze groeien. Op onze denkbeeldige kleurplaat bekijken een tuinier en een tiener cacao. Zoek de peulen: ze groeien direct aan de stam. De FAO-bron vertelt de achtergrond van dit landbouwsysteem.",
+      "facts": [
+        "Alvarado heeft volgens de reportage 95 plantensoorten in zijn tuin.",
+        "Een chakra combineert bomen met verschillende gewassen.",
+        "Jongeren leren mee over het verzorgen van de tuinen."
+      ],
+      "question": "Welke planten zou jij in verschillende lagen samen laten groeien?",
+      "referenceCredit": "Fotoreferenties: Alexis Serrano Carmona/Mongabay Latam, bij de door Servindi herpubliceerde reportage. Foto’s niet overgenomen. AI-illustratie van een denkbeeldige tuin en personen, geen portret.",
+      "sources": [
+        {
+          "label": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026",
+          "url": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo"
+        },
+        {
+          "label": "FAO · Amazonian Chakra, background",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/ecuador-amazonian-chakra/en"
+        }
+      ],
+      "slug": "cacao-en-kennis-in-een-chakratuin",
+      "icon": "🌱",
+      "referenceUrl": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo",
+      "coloringSlug": "cacao-en-kennis-in-een-chakratuin",
+      "sourceUrl": "https://www.servindi.org/seccion-agricultura-actualidad-opinion/27/11/2026/chakra-kichwa-resiste-al-monocultivo",
+      "sourceLabel": "Alexis Serrano Carmona · Mongabay Latam via Servindi, original 25 November 2026"
+    },
+    {
+      "title": "Samen muziek maken kan mensen verbinden",
+      "location": "Internationaal · UNICEF Innocenti",
+      "reportedDate": "november 2026 · publicatiedag niet vermeld",
+      "theme": "Muziek en samenleven",
+      "intro": "Een nieuw UNICEF-rapport bekijkt wat alledaagse muziek voor kinderen kan betekenen.",
+      "body": "Neuriën, samen luisteren of een ritme klappen: muziek hoort niet alleen bij een concert. UNICEF Innocenti publiceerde deze maand Music of Life, een overzicht van onderzoek naar alledaagse muziek en het opgroeien van kinderen.\n\nHet rapport beschrijft hoe gedeelde muziek kan helpen bij contact, jezelf uitdrukken en ergens bij horen. Daarvoor hoef je geen beroepsmuzikant te zijn. Niet ieder kind beleeft muziek hetzelfde en één lied maakt niet alles vanzelf beter.\n\nOnze kleurplaat laat drie kinderen zien die trommelen, schudden en klappen. Het is een bedachte scène bij het rapport, geen foto van een nieuwe muziekklas. Welk rustig ritme zou jij samen proberen?",
+      "facts": [
+        "Het rapport verscheen in november 2026; een precieze dag ontbreekt.",
+        "Het gaat ook over gewone muziekactiviteiten thuis en met vrienden.",
+        "Samen luisteren kan een manier zijn om contact te maken."
+      ],
+      "question": "Welk lied of ritme zou jij met iemand willen delen?",
+      "referenceCredit": "Omslagfotoreferentie bij UNICEF: UNICEF/UNI864084, een kind met een Birmese pattala. Foto niet overgenomen. Onze AI-illustratie toont een andere, verzonnen muziekscène; geen verslag van een lokaal evenement.",
+      "sources": [
+        {
+          "label": "UNICEF Innocenti · Music of Life, November 2026",
+          "url": "https://www.unicef.org/innocenti/reports/music-of-life"
+        },
+        {
+          "label": "UNICEF Innocenti · research review, November 2026",
+          "url": "https://www.unicef.org/innocenti/reports/impact-informal-music-activities-child-development-and-well-being"
+        }
+      ],
+      "slug": "samen-muziek-maken-en-luisteren",
+      "icon": "🎵",
+      "referenceUrl": "https://www.unicef.org/innocenti/reports/music-of-life",
+      "coloringSlug": "samen-muziek-maken-en-luisteren",
+      "sourceUrl": "https://www.unicef.org/innocenti/reports/music-of-life",
+      "sourceLabel": "UNICEF Innocenti · Music of Life, November 2026"
+    }
+  ]
+},
   {
     "published": "2026-11-23",
     "stories": [
