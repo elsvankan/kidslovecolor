@@ -5130,5 +5130,19 @@
     "fr": "Un petit dragon en blocs traverse un pont fait maison",
     "es": "Un dragoncito de bloques cruza un puente casero",
     "zh": "方块小龙走过自建的小桥"
+  },
+  "stoere_detailwerelden--hard--blokkenbergstation-met-kabelbaan.jpg": {
+    "nl": "Blokkenbergstation met kabelbaan",
+    "en": "Block-World Mountain Cable Car Station",
+    "fr": "Gare de téléphérique dans un monde de blocs",
+    "es": "Estación de teleférico en un mundo de bloques",
+    "zh": "方块世界的山地缆车站"
+  },
+  "stoere_detailwerelden--hard--blokkenhaven-met-vrachtschip-en-laadkraan.jpg": {
+    "nl": "Blokkenhaven met vrachtschip en laadkraan",
+    "en": "Block-World Harbor with a Cargo Ship and Crane",
+    "fr": "Port en blocs avec cargo et grue de chargement",
+    "es": "Puerto de bloques con carguero y grúa",
+    "zh": "方块港口的货船与起重机"
   }
 }
