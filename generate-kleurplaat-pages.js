@@ -21,7 +21,7 @@ const categoryNames = {
   beroepen: 'Beroepen', seizoenen: 'Seizoenen', mandala: 'Mandala',
   actualiteiten: 'Actualiteiten', kawaii: 'Kawaii', prinsessen: 'Prinsessen', sport: 'Sport',
   feestdagen: 'Feestdagen', letters: 'Letters', gezichten: 'Gezichten', manga: 'Manga',
-  stoere_detailwerelden: 'Stoere detailwerelden',
+  stoere_detailwerelden: 'Stoere detailwerelden', cozy: 'Cozy & Knus',
 };
 const difficultyNames = { easy: 'Makkelijk', medium: 'Gemiddeld', hard: 'Uitdagend' };
 
