@@ -41,15 +41,32 @@ for (const language of Object.keys(theme.paths)) {
     assert.equal(new Set(list.itemListElement.map(item => item.url)).size, dinosaurCollection.length);
     for (const dinosaur of dinosaurs) {
       assert.ok(html.includes(`href="${coloringDetailPath(dinosaur.slug, language)}"`));
-      assert.ok(html.includes(dinosaur.scientificName));
-      assert.ok(html.includes(dinosaur.learningFact[language]));
-      assert.ok(html.includes(dinosaur.referenceUrl));
+      if (dinosaur.scientificName) {
+        assert.ok(html.includes(dinosaur.scientificName));
+        assert.ok(html.includes(dinosaur.learningFact[language]));
+        assert.ok(html.includes(dinosaur.referenceUrl));
+      }
       assert.ok(fs.existsSync(new URL(`kleurplaat/${dinosaur.slug}/index.html`, root)));
       assert.equal(dinosaur.category, 'dieren');
     }
     assert.equal(context.catalog.categories.dinosaurussen.landingPaths[language], theme.paths[language]);
   });
 }
+
+test('An imagined dinosaur scene renders without invented species facts or missing-field text', () => {
+  const scene = JSON.parse(JSON.stringify(dinosaurs[0]));
+  delete scene.scientificName;
+  delete scene.learningFact;
+  delete scene.referenceUrl;
+  scene.slug = 'imagined-dinosaur-scene';
+  scene.nl.title = 'Twee dinovrienden';
+  const html = renderTheme('dinosaurussen', theme, 'nl', [scene]);
+  assert.ok(html.includes('href="/kleurplaat/imagined-dinosaur-scene"'));
+  assert.ok(html.includes('<h3>Twee dinovrienden</h3>'));
+  assert.ok(!html.includes('class="species-name"'));
+  assert.ok(!html.includes('class="theme-fact"'));
+  assert.ok(!html.includes('undefined'));
+});
 
 test('Landing excludes hidden records and news, and escapes HTML safely', () => {
   const original = dinosaurs[0];
