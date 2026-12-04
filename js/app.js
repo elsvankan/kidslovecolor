@@ -1156,7 +1156,10 @@ async function downloadPdf(item, source = 'unknown') {
     const doc = new jsPDF({ orientation: landscape ? 'landscape' : 'portrait', unit: 'mm', format: 'a4' });
     const pageW = landscape ? 297 : 210;
     const pageH = landscape ? 210 : 297;
-    doc.addImage(dataUrl, 'JPEG', 0, 0, pageW, pageH);
+    const scale = Math.min((pageW - 16) / width, (pageH - 16) / height);
+    const imageWidth = width * scale;
+    const imageHeight = height * scale;
+    doc.addImage(dataUrl, 'JPEG', (pageW - imageWidth) / 2, (pageH - imageHeight) / 2, imageWidth, imageHeight);
     doc.save((item.downloadName || item.slug) + '.pdf');
     trackColoringEvent('coloring_download', item, source, {
       download_format: 'pdf',
