@@ -4040,3 +4040,519 @@ Object.assign(WORLD_STORY_TRANSLATIONS.zh, {
     ]
   }
 });
+
+// Edition 2026-12-07
+Object.assign(WORLD_STORY_TRANSLATIONS.en, {
+  "sterrenkaart-bekijken-in-de-sterrenwacht": {
+    "title": "A New Map Full of Stars",
+    "location": "Europe · international Gaia mission",
+    "reportedDate": "2 December 2026",
+    "theme": "Space and research",
+    "intro": "Researchers share a large new collection of measurements from the Gaia space telescope.",
+    "body": "How can you map stars without visiting them? The Gaia space telescope watched the sky again and again for years. On 2 December, researchers shared a new collection of measurements. Scientists can use them to investigate where stars are and how they move.\n\nThe data covers the first 66 months of observations. Gaia has finished observing, but the work of studying its measurements continues. Different teams work together: some check measurements, while others search for patterns. A star map is much more than a beautiful photograph.\n\nOur coloring page shows an astronomer and a child exploring an imaginary chart. Their telescope is on Earth; it is not Gaia itself. The drawn stars do not form a real scientific map either. You can choose different colors for the stars and the things in the observatory. Which detail would catch your eye?",
+    "facts": [
+      "The new data was released on 2 December.",
+      "It covers 66 months of observations.",
+      "Gaia also measures how stars move."
+    ],
+    "question": "What would you investigate with a map of the stars?",
+    "referenceCredit": "ESO/Yuri Beletsky · Paranal, Chile · 2010 · CC BY 4.0 Photo reference only, not reproduced. Original AI illustration of an imagined scene, without real people or an exact scientific reconstruction. Photo shows the Milky Way at a ground observatory in Chile, not Gaia.",
+    "sources": [
+      {
+        "label": "UCL · Gaia, 2 December 2026",
+        "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+      },
+      {
+        "label": "DLR · Gaia Data Release 4",
+        "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+      }
+    ]
+  },
+  "samen-saus-maken-met-een-maalsteen": {
+    "title": "Recipes Can Be Living Heritage Too",
+    "location": "Guatemala",
+    "reportedDate": "1 December 2026",
+    "theme": "Cooking and sharing knowledge",
+    "intro": "Knowledge about Maya sauces has joined UNESCO’s living heritage list.",
+    "body": "You can save an old recipe on paper. But cooking together also teaches you how to grind something, how it smells and when to stir. In Guatemala, people pass on this kind of knowledge about recados. These are thick sauces from different Maya cooking traditions. On 1 December, UNESCO’s recognition of this knowledge and these practices as living heritage was announced.\n\nIngredients can include tomatoes, onion, corn dough and seeds. Each preparation uses its own combination. Ingredients are roasted and ground. A grinding stone helps make them fine before the sauce is cooked further.\n\nThe special thing is both the food and the learning people share. Our imaginary kitchen scene shows an adult and a girl. Find the stone roller, tomatoes and bowls. They do not portray real people. If you try cooking yourself, work together with an adult.",
+    "facts": [
+      "Recados are thick sauces from Maya cooking traditions.",
+      "Ingredients are roasted and ground, among other steps.",
+      "UNESCO also recognizes knowledge passed between people."
+    ],
+    "question": "Which recipe or kitchen skill would you like someone to teach you?",
+    "referenceCredit": "Luis albert255 · Piedra para Moler, Ecuador · 27 February 2017 · CC BY-SA 4.0 Photo reference only, not reproduced. Original AI illustration of an imagined scene, without real people or an exact scientific reconstruction. The Ecuador photo is an object reference for a grinding stone, not a picture of Guatemala’s recognition.",
+    "sources": [
+      {
+        "label": "UNESCO · recados de las culturas mayas, comité 2026",
+        "url": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026"
+      },
+      {
+        "label": "AP · Maya cooking traditions, 1 December 2026",
+        "url": "https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d"
+      }
+    ]
+  },
+  "kleine-bloemen-in-een-rotskloof": {
+    "title": "Tiny Flowers Get Their Own Name",
+    "location": "Limpopo · South Africa",
+    "reportedDate": "27 November 2026 · news report 1 December",
+    "theme": "Plants and discovery",
+    "intro": "Researchers describe a small plant that grows among rocks.",
+    "body": "Two plants can look alike and still be different. Botanists investigated this on the Kransberg in South Africa’s Limpopo Province. Among the rocks, they found plants with different features. One had no scientific name yet. They described it as Streptocarpus charadrophilus. Their study appeared on 27 November; a news report followed on 1 December.\n\nTo check the differences, they examined features including leaves and flowers. They also compared their finds with previously collected plants and descriptions. A new name does not mean the plant has only just started growing. It means people have now described it as a separate species.\n\nThe name refers to its preference for rock clefts in gorges. In our imagined growing place, tiny flowers stand among stones. The coloring page is simplified, not an exact botanical plate. Look carefully at the different leaf, flower and rock shapes. What differences can you spot?",
+    "facts": [
+      "The described plant comes from Limpopo.",
+      "Researchers compared its flowers and leaves.",
+      "Its name refers to gorges and rock clefts."
+    ],
+    "question": "Where would you look carefully to find tiny plants?",
+    "referenceCredit": "Carel J. Fourie · photographs of Fourie 137 (PRE), figures in Fourie, Bytebier & Bellstedt (2026) · CC BY 4.0 Photo reference only, not reproduced. Original AI illustration of an imagined scene, without real people or an exact scientific reconstruction.",
+    "sources": [
+      {
+        "label": "Edinburgh Journal of Botany · original study, 27 November 2026",
+        "url": "https://journals.rbge.org.uk/ejb/article/view/3648"
+      },
+      {
+        "label": "Species New to Science · report, 1 December 2026",
+        "url": "https://novataxa.blogspot.com/2026/12/streptocarpus.html"
+      }
+    ]
+  },
+  "arabische-oryxen-tussen-duingras": {
+    "title": "Good News for the Arabian Oryx",
+    "location": "Arabian Peninsula and surrounding region",
+    "reportedDate": "3 December 2026",
+    "theme": "Animals and conservation",
+    "intro": "Cooperation is helping this remarkable antelope recover.",
+    "body": "The Arabian oryx is easy to recognize by its long, almost straight horns. There is hopeful news about this antelope. On 3 December, conservation organization IUCN announced that its situation had improved. Its Red List category changed from Vulnerable to Near Threatened.\n\nThis happened through many years of cooperation. People bred the animals and returned them to suitable areas. According to IUCN, more than 1,200 mature animals now live in the wild. Different countries help monitor and protect the herds. Researchers can then see whether their progress continues.\n\nThe work is not finished. The animals need enough habitat and food. Drought and changes to the landscape still need attention. Our coloring page shows an adult oryx and a calf among dune grasses. It is an imagined peaceful moment, not a photograph of a new release. Look at their hooves, ears and horn shapes. What would you like to see them doing?",
+    "facts": [
+      "The new assessment appeared on 3 December.",
+      "IUCN records over 1,200 mature animals in the wild.",
+      "Protecting their habitat remains important."
+    ],
+    "question": "What does a herd need to live well in its habitat?",
+    "referenceCredit": "shankar s. · Al Ain, UAE · 1 December 2012 · CC BY 2.0 Photo reference only, not reproduced. Original AI illustration of an imagined scene, without real people or an exact scientific reconstruction.",
+    "sources": [
+      {
+        "label": "IUCN · Arabian oryx recovery, 3 December 2026",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+      },
+      {
+        "label": "WAM · EAD regional review, 3 December 2026",
+        "url": "https://www.wam.ae/en/article/c3kdsf9-abu-dhabi-led-conservation-efforts-improve-arabian"
+      }
+    ]
+  },
+  "zonnedak-en-een-proefje-op-school": {
+    "title": "Sunshine Helps at School",
+    "location": "Pennsylvania · United States",
+    "reportedDate": "1 December 2026",
+    "theme": "Inventions and sustainable energy",
+    "intro": "A new report explores schools generating their own solar electricity.",
+    "body": "Something useful can happen above a classroom: solar panels on the roof collect daylight. On 1 December, science magazine Eos reported on American schools generating electricity this way. One example is Cambria Heights Elementary School in Pennsylvania. Its rooftop system was operating by the start of this school year.\n\nAccording to the report, the school expects the panels to supply about sixty to seventy percent of its electricity needs. That is an estimate, not a promise for every day. The school also uses other electricity. Lower energy bills can leave more money for education. Cooperation and financial support helped make the project possible.\n\nOur coloring page imagines a schoolyard with solar panels on the roof behind it. Two children and a teacher examine a small experiment panel and a fan. They stay safely on the ground. It is not a drawing of the real school building. What would you watch during this experiment?",
+    "facts": [
+      "The report appeared on 1 December.",
+      "The Pennsylvania school has rooftop solar panels.",
+      "The stated electricity share is an estimate."
+    ],
+    "question": "What small device would you like to run with a solar panel?",
+    "referenceCredit": "Gentry George, U.S. Fish and Wildlife Service · solar panels · public domain Photo reference only, not reproduced. Original AI illustration of an imagined scene, without real people or an exact scientific reconstruction. The photo is a general panel reference, not the school discussed.",
+    "sources": [
+      {
+        "label": "Eos/AGU · school solar report, 1 December 2026",
+        "url": "https://eos.org/features/sun-powered-schools-light-the-way"
+      },
+      {
+        "label": "Generation180 · Cambria Heights project background",
+        "url": "https://generation180.org/blog/century-of-energy-in-pennsylvania-from-coal-to-sun/"
+      }
+    ]
+  }
+});
+
+// Edition 2026-12-07
+Object.assign(WORLD_STORY_TRANSLATIONS.fr, {
+  "sterrenkaart-bekijken-in-de-sterrenwacht": {
+    "title": "Une nouvelle carte pleine d’étoiles",
+    "location": "Europe · mission internationale Gaia",
+    "reportedDate": "2 décembre 2026",
+    "theme": "Espace et recherche",
+    "intro": "Des chercheurs partagent une grande collection de mesures du télescope spatial Gaia.",
+    "body": "Comment cartographier des étoiles sans leur rendre visite ? Pendant des années, le télescope spatial Gaia a observé le ciel encore et encore. Le 2 décembre, les chercheurs ont partagé une nouvelle collection de mesures. Elles permettent de mieux étudier la position et le mouvement des étoiles.\n\nCes données couvrent les 66 premiers mois d’observation. Gaia a terminé ses observations, mais leur étude continue. Plusieurs équipes collaborent : certaines vérifient les mesures, d’autres cherchent des régularités. Une carte du ciel est donc bien plus qu’une belle photographie.\n\nNotre coloriage montre une astronome et un enfant devant une carte imaginaire. Leur télescope est sur Terre : ce n’est pas Gaia. Les étoiles dessinées ne constituent pas une vraie carte scientifique. Tu peux choisir des couleurs différentes pour les étoiles et les objets de l’observatoire. Quel détail attirerait ton regard si tu pouvais regarder avec eux ?",
+    "facts": [
+      "Les nouvelles données sont parues le 2 décembre.",
+      "Elles couvrent 66 mois d’observations.",
+      "Gaia mesure aussi le mouvement des étoiles."
+    ],
+    "question": "Que voudrais-tu étudier avec une carte des étoiles ?",
+    "referenceCredit": "ESO/Yuri Beletsky · Paranal, Chile · 2010 · CC BY 4.0 Référence photographique seulement, non reproduite. Illustration originale créée avec l’IA d’une scène imaginaire, sans personnes réelles ni reconstitution scientifique exacte. La photo montre la Voie lactée au Chili, pas Gaia.",
+    "sources": [
+      {
+        "label": "UCL · Gaia, 2 December 2026",
+        "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+      },
+      {
+        "label": "DLR · Gaia Data Release 4",
+        "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+      }
+    ]
+  },
+  "samen-saus-maken-met-een-maalsteen": {
+    "title": "Les recettes sont aussi un patrimoine vivant",
+    "location": "Guatemala",
+    "reportedDate": "1er décembre 2026",
+    "theme": "Cuisine et transmission",
+    "intro": "Les savoirs liés aux sauces mayas rejoignent le patrimoine vivant de l’UNESCO.",
+    "body": "On peut conserver une vieille recette sur du papier. Mais cuisiner ensemble apprend aussi comment moudre, reconnaître une odeur ou savoir quand remuer. Au Guatemala, les habitants transmettent ces savoirs autour des recados. Ce sont des sauces épaisses issues de différentes traditions culinaires mayas. Le 1 décembre, leur reconnaissance par l’UNESCO comme patrimoine vivant a été annoncée.\n\nLes ingrédients peuvent comprendre des tomates, de l’oignon, de la pâte de maïs et des graines. Leur combinaison varie selon la préparation. Ils sont grillés puis moulus. Une pierre à moudre permet de les rendre fins avant de poursuivre la cuisson.\n\nCe qui compte, c’est le plat et ce que les personnes apprennent ensemble. Notre cuisine imaginaire montre une adulte et une fille. Trouve le rouleau de pierre, les tomates et les bols. Ce ne sont pas de vraies personnes. Pour cuisiner toi-même, fais-toi accompagner par un adulte.",
+    "facts": [
+      "Les recados sont des sauces épaisses de traditions mayas.",
+      "Leur préparation comprend la torréfaction et la mouture.",
+      "L’UNESCO reconnaît aussi les savoirs transmis."
+    ],
+    "question": "Quelle recette ou habileté aimerais-tu apprendre de quelqu’un ?",
+    "referenceCredit": "Luis albert255 · Piedra para Moler, Ecuador · 27 February 2017 · CC BY-SA 4.0 Référence photographique seulement, non reproduite. Illustration originale créée avec l’IA d’une scène imaginaire, sans personnes réelles ni reconstitution scientifique exacte. La photo équatorienne sert de référence pour une pierre à moudre, sans illustrer la reconnaissance au Guatemala.",
+    "sources": [
+      {
+        "label": "UNESCO · recados de las culturas mayas, comité 2026",
+        "url": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026"
+      },
+      {
+        "label": "AP · Maya cooking traditions, 1 December 2026",
+        "url": "https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d"
+      }
+    ]
+  },
+  "kleine-bloemen-in-een-rotskloof": {
+    "title": "De petites fleurs reçoivent leur propre nom",
+    "location": "Limpopo · Afrique du Sud",
+    "reportedDate": "27 novembre 2026 · actualité du 1er décembre",
+    "theme": "Plantes et découvertes",
+    "intro": "Des chercheurs décrivent une petite plante qui pousse entre les rochers.",
+    "body": "Deux plantes peuvent se ressembler et être différentes. Des botanistes l’ont étudié au Kransberg, dans la province sud-africaine du Limpopo. Parmi les rochers, ils ont trouvé des plantes aux caractéristiques différentes. L’une n’avait pas encore de nom scientifique. Ils l’ont décrite sous le nom de Streptocarpus charadrophilus. Leur étude est parue le 27 novembre, suivie d’une actualité le 1er décembre.\n\nPour vérifier les différences, ils ont notamment observé les feuilles et les fleurs. Ils ont aussi comparé leurs trouvailles avec des plantes déjà récoltées et décrites. Un nouveau nom ne signifie donc pas que la plante vient d’apparaître. Elle est désormais décrite comme une espèce distincte.\n\nSon nom évoque son goût pour les fissures rocheuses des gorges. Notre lieu imaginaire montre de petites fleurs entre les pierres. Le coloriage est simplifié, sans être une planche botanique exacte. Observe les formes des feuilles, fleurs et rochers. Quelles différences remarques-tu ?",
+    "facts": [
+      "La plante décrite vient du Limpopo.",
+      "Les chercheurs ont comparé fleurs et feuilles.",
+      "Son nom évoque les gorges et fissures rocheuses."
+    ],
+    "question": "Où regarderais-tu attentivement pour trouver de petites plantes ?",
+    "referenceCredit": "Carel J. Fourie · photographs of Fourie 137 (PRE), figures in Fourie, Bytebier & Bellstedt (2026) · CC BY 4.0 Référence photographique seulement, non reproduite. Illustration originale créée avec l’IA d’une scène imaginaire, sans personnes réelles ni reconstitution scientifique exacte.",
+    "sources": [
+      {
+        "label": "Edinburgh Journal of Botany · original study, 27 November 2026",
+        "url": "https://journals.rbge.org.uk/ejb/article/view/3648"
+      },
+      {
+        "label": "Species New to Science · report, 1 December 2026",
+        "url": "https://novataxa.blogspot.com/2026/12/streptocarpus.html"
+      }
+    ]
+  },
+  "arabische-oryxen-tussen-duingras": {
+    "title": "Bonne nouvelle pour l’oryx d’Arabie",
+    "location": "Péninsule Arabique et région voisine",
+    "reportedDate": "3 décembre 2026",
+    "theme": "Animaux et protection de la nature",
+    "intro": "La coopération aide cette antilope remarquable à poursuivre son rétablissement.",
+    "body": "On reconnaît l’oryx d’Arabie à ses longues cornes presque droites. Une nouvelle encourageante concerne cette antilope. Le 3 décembre, l’organisation de protection de la nature UICN a annoncé une amélioration de sa situation. Sur la Liste rouge, elle passe de vulnérable à quasi menacée.\n\nCe résultat vient de longues années de coopération. Des personnes ont élevé les animaux et les ont réintroduits dans des milieux adaptés. Selon l’UICN, plus de 1 200 adultes vivent désormais dans la nature. Plusieurs pays participent au suivi et à la protection des troupeaux. Les chercheurs peuvent ainsi observer si les progrès continuent.\n\nLe travail n’est pas terminé. Les animaux ont besoin d’espace et de nourriture. Sécheresse et changements du paysage demandent toujours de l’attention. Notre coloriage montre un adulte et un petit parmi les herbes des dunes. C’est un moment calme imaginé, sans représenter un nouveau lâcher. Observe leurs sabots, oreilles et cornes.",
+    "facts": [
+      "La nouvelle évaluation date du 3 décembre.",
+      "L’UICN compte plus de 1 200 adultes dans la nature.",
+      "Protéger leur habitat reste nécessaire."
+    ],
+    "question": "De quoi un troupeau a-t-il besoin pour bien vivre dans son milieu ?",
+    "referenceCredit": "shankar s. · Al Ain, UAE · 1 December 2012 · CC BY 2.0 Référence photographique seulement, non reproduite. Illustration originale créée avec l’IA d’une scène imaginaire, sans personnes réelles ni reconstitution scientifique exacte.",
+    "sources": [
+      {
+        "label": "IUCN · Arabian oryx recovery, 3 December 2026",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+      },
+      {
+        "label": "WAM · EAD regional review, 3 December 2026",
+        "url": "https://www.wam.ae/en/article/c3kdsf9-abu-dhabi-led-conservation-efforts-improve-arabian"
+      }
+    ]
+  },
+  "zonnedak-en-een-proefje-op-school": {
+    "title": "Le soleil aide aussi à l’école",
+    "location": "Pennsylvanie · États-Unis",
+    "reportedDate": "1er décembre 2026",
+    "theme": "Inventions et énergie durable",
+    "intro": "Un nouveau reportage explore les écoles qui produisent de l’électricité solaire.",
+    "body": "Au-dessus d’une classe, quelque chose d’utile se passe : des panneaux solaires recueillent la lumière du jour. Le 1 décembre, le magazine scientifique Eos a parlé d’écoles américaines produisant ainsi de l’électricité. L’école primaire Cambria Heights, en Pennsylvanie, en fait partie. Son installation fonctionnait au début de cette année scolaire.\n\nSelon le reportage, l’école estime que les panneaux fourniront environ soixante à soixante-dix pour cent de ses besoins électriques. C’est une prévision, pas une promesse pour chaque jour. Elle utilise aussi d’autres sources d’électricité. Des factures réduites peuvent laisser plus d’argent pour l’enseignement. Coopération et aides financières ont rendu le projet possible.\n\nNotre coloriage imagine une cour avec un toit solaire derrière elle. Deux enfants et une enseignante examinent un petit panneau d’expérience et un ventilateur. Ils restent au sol en sécurité. Le dessin ne représente pas le véritable bâtiment. Que regarderais-tu pendant cette expérience ?",
+    "facts": [
+      "Le reportage est paru le 1er décembre.",
+      "L’école de Pennsylvanie a des panneaux sur son toit.",
+      "La part d’électricité annoncée est une prévision."
+    ],
+    "question": "Quel petit appareil aimerais-tu faire fonctionner au soleil ?",
+    "referenceCredit": "Gentry George, U.S. Fish and Wildlife Service · solar panels · public domain Référence photographique seulement, non reproduite. Illustration originale créée avec l’IA d’une scène imaginaire, sans personnes réelles ni reconstitution scientifique exacte. La photo est une référence de panneaux, pas de l’école citée.",
+    "sources": [
+      {
+        "label": "Eos/AGU · school solar report, 1 December 2026",
+        "url": "https://eos.org/features/sun-powered-schools-light-the-way"
+      },
+      {
+        "label": "Generation180 · Cambria Heights project background",
+        "url": "https://generation180.org/blog/century-of-energy-in-pennsylvania-from-coal-to-sun/"
+      }
+    ]
+  }
+});
+
+// Edition 2026-12-07
+Object.assign(WORLD_STORY_TRANSLATIONS.es, {
+  "sterrenkaart-bekijken-in-de-sterrenwacht": {
+    "title": "Un mapa nuevo lleno de estrellas",
+    "location": "Europa · misión internacional Gaia",
+    "reportedDate": "2 de diciembre de 2026",
+    "theme": "Espacio e investigación",
+    "intro": "Los investigadores comparten una gran colección de medidas del telescopio espacial Gaia.",
+    "body": "¿Cómo se hace un mapa de estrellas sin visitarlas? El telescopio espacial Gaia observó el cielo una y otra vez durante años. El 2 de diciembre, los investigadores compartieron una nueva colección de medidas. Con ellas pueden estudiar mejor dónde están las estrellas y cómo se mueven.\n\nLos datos abarcan los primeros 66 meses de observaciones. Gaia ya terminó de observar, pero el estudio de sus medidas continúa. Colaboran distintos equipos: unos comprueban las medidas y otros buscan patrones. Un mapa estelar es mucho más que una fotografía bonita.\n\nNuestro dibujo muestra a una astrónoma y un niño mirando un mapa imaginario. Su telescopio está en la Tierra; no es Gaia. Las estrellas dibujadas tampoco forman un mapa científico real. Puedes elegir colores diferentes para las estrellas y los objetos del observatorio. ¿Qué detalle te llamaría la atención si pudieras mirar con ellos?",
+    "facts": [
+      "Los nuevos datos se publicaron el 2 de diciembre.",
+      "Abarcan 66 meses de observaciones.",
+      "Gaia también mide el movimiento de las estrellas."
+    ],
+    "question": "¿Qué investigarías con un mapa de las estrellas?",
+    "referenceCredit": "ESO/Yuri Beletsky · Paranal, Chile · 2010 · CC BY 4.0 Solo referencia fotográfica, no reproducida. Ilustración original creada con IA de una escena imaginaria, sin personas reales ni reconstrucción científica exacta. La foto muestra la Vía Láctea desde Chile, no Gaia.",
+    "sources": [
+      {
+        "label": "UCL · Gaia, 2 December 2026",
+        "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+      },
+      {
+        "label": "DLR · Gaia Data Release 4",
+        "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+      }
+    ]
+  },
+  "samen-saus-maken-met-een-maalsteen": {
+    "title": "Las recetas también son patrimonio vivo",
+    "location": "Guatemala",
+    "reportedDate": "1 de diciembre de 2026",
+    "theme": "Cocina y transmisión de saberes",
+    "intro": "Los conocimientos sobre los recados mayas entran en la lista de patrimonio vivo de la UNESCO.",
+    "body": "Una receta antigua se puede guardar en papel. Pero cocinar juntos también enseña cómo moler, reconocer un aroma o saber cuándo remover. En Guatemala se transmiten estos conocimientos sobre los recados. Son salsas espesas de distintas tradiciones culinarias mayas. El 1 de diciembre se anunció que la UNESCO reconoce estos saberes y prácticas como patrimonio vivo.\n\nPueden llevar tomate, cebolla, masa de maíz y semillas, entre otros ingredientes. La combinación cambia según la preparación. Los ingredientes se tuestan y se muelen. Una piedra de moler ayuda a triturarlos antes de seguir cocinando la salsa.\n\nLo especial está en el plato y en lo que se aprende de otras personas. Nuestra cocina imaginaria muestra a una adulta y una niña. Busca el rodillo de piedra, los tomates y los cuencos. No son retratos de personas reales. Si pruebas a cocinar, hazlo siempre junto a un adulto.",
+    "facts": [
+      "Los recados son salsas espesas de las cocinas mayas.",
+      "Su elaboración incluye tostar y moler ingredientes.",
+      "La UNESCO también reconoce saberes que se transmiten."
+    ],
+    "question": "¿Qué receta o habilidad de cocina te gustaría aprender de alguien?",
+    "referenceCredit": "Luis albert255 · Piedra para Moler, Ecuador · 27 February 2017 · CC BY-SA 4.0 Solo referencia fotográfica, no reproducida. Ilustración original creada con IA de una escena imaginaria, sin personas reales ni reconstrucción científica exacta. La foto de Ecuador es una referencia de una piedra de moler, no de la inscripción guatemalteca.",
+    "sources": [
+      {
+        "label": "UNESCO · recados de las culturas mayas, comité 2026",
+        "url": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026"
+      },
+      {
+        "label": "AP · Maya cooking traditions, 1 December 2026",
+        "url": "https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d"
+      }
+    ]
+  },
+  "kleine-bloemen-in-een-rotskloof": {
+    "title": "Un nombre propio para flores pequeñas",
+    "location": "Limpopo · Sudáfrica",
+    "reportedDate": "27 de noviembre de 2026 · noticia del 1 de diciembre",
+    "theme": "Plantas y descubrimientos",
+    "intro": "Los investigadores describen una planta pequeña que crece entre rocas.",
+    "body": "Dos plantas pueden parecerse y ser distintas. Eso investigaron unos botánicos en el Kransberg, en la provincia sudafricana de Limpopo. Entre las rocas encontraron plantas con características diferentes. Una todavía no tenía nombre científico. La describieron como Streptocarpus charadrophilus. Su estudio apareció el 27 de noviembre y una noticia lo presentó el 1 de diciembre.\n\nPara comprobar las diferencias examinaron, entre otras cosas, hojas y flores. También compararon sus hallazgos con plantas recogidas anteriormente y con descripciones existentes. Un nombre nuevo no significa que la planta haya empezado a crecer ahora. Significa que ha sido descrita como una especie distinta.\n\nEl nombre alude a su preferencia por grietas rocosas en gargantas. Nuestro rincón imaginario muestra flores pequeñas entre piedras. El dibujo está simplificado y no es una lámina botánica exacta. Observa despacio las formas de hojas, flores y rocas. ¿Qué diferencias descubres?",
+    "facts": [
+      "La planta descrita procede de Limpopo.",
+      "Los investigadores compararon flores y hojas.",
+      "El nombre alude a gargantas y grietas rocosas."
+    ],
+    "question": "¿Dónde mirarías con atención para encontrar plantas pequeñas?",
+    "referenceCredit": "Carel J. Fourie · photographs of Fourie 137 (PRE), figures in Fourie, Bytebier & Bellstedt (2026) · CC BY 4.0 Solo referencia fotográfica, no reproducida. Ilustración original creada con IA de una escena imaginaria, sin personas reales ni reconstrucción científica exacta.",
+    "sources": [
+      {
+        "label": "Edinburgh Journal of Botany · original study, 27 November 2026",
+        "url": "https://journals.rbge.org.uk/ejb/article/view/3648"
+      },
+      {
+        "label": "Species New to Science · report, 1 December 2026",
+        "url": "https://novataxa.blogspot.com/2026/12/streptocarpus.html"
+      }
+    ]
+  },
+  "arabische-oryxen-tussen-duingras": {
+    "title": "Buenas noticias para el órix de Arabia",
+    "location": "Península arábiga y región cercana",
+    "reportedDate": "3 de diciembre de 2026",
+    "theme": "Animales y conservación",
+    "intro": "La cooperación ayuda a este singular antílope a seguir recuperándose.",
+    "body": "El órix de Arabia se reconoce por sus cuernos largos y casi rectos. Hay noticias esperanzadoras sobre este antílope. El 3 de diciembre, la organización de conservación UICN anunció que su situación había mejorado. En la Lista Roja pasó de Vulnerable a Casi Amenazado.\n\nEl resultado llegó tras muchos años de colaboración. Se criaron animales y se reintrodujeron en zonas adecuadas. Según la UICN, ahora viven en libertad más de 1.200 individuos adultos. Varios países ayudan a seguir y proteger las manadas. Así los investigadores pueden comprobar si los avances continúan.\n\nEl trabajo todavía no termina. Los animales necesitan suficiente hábitat y alimento. La sequía y los cambios del paisaje siguen requiriendo atención. Nuestro dibujo muestra un adulto y una cría entre hierbas de las dunas. Es un momento tranquilo imaginado, no una fotografía de una nueva liberación. Observa sus pezuñas, orejas y cuernos. ¿Qué te gustaría verlos hacer?",
+    "facts": [
+      "La nueva evaluación apareció el 3 de diciembre.",
+      "La UICN registra más de 1.200 adultos en libertad.",
+      "Sigue siendo necesario proteger su hábitat."
+    ],
+    "question": "¿Qué necesita una manada para vivir bien en su hábitat?",
+    "referenceCredit": "shankar s. · Al Ain, UAE · 1 December 2012 · CC BY 2.0 Solo referencia fotográfica, no reproducida. Ilustración original creada con IA de una escena imaginaria, sin personas reales ni reconstrucción científica exacta.",
+    "sources": [
+      {
+        "label": "IUCN · Arabian oryx recovery, 3 December 2026",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+      },
+      {
+        "label": "WAM · EAD regional review, 3 December 2026",
+        "url": "https://www.wam.ae/en/article/c3kdsf9-abu-dhabi-led-conservation-efforts-improve-arabian"
+      }
+    ]
+  },
+  "zonnedak-en-een-proefje-op-school": {
+    "title": "El sol también ayuda en la escuela",
+    "location": "Pensilvania · Estados Unidos",
+    "reportedDate": "1 de diciembre de 2026",
+    "theme": "Inventos y energía sostenible",
+    "intro": "Un nuevo reportaje muestra escuelas que generan su propia electricidad solar.",
+    "body": "Encima de un aula también puede pasar algo útil: unos paneles en el tejado recogen la luz del día. El 1 de diciembre, la revista científica Eos presentó escuelas estadounidenses que generan electricidad así. Un ejemplo es la primaria Cambria Heights, en Pensilvania. Su instalación ya funcionaba al comenzar este curso.\n\nSegún el reportaje, la escuela espera que los paneles aporten entre el sesenta y el setenta por ciento de la electricidad que necesita. Es una estimación, no una promesa para cada día. También utiliza otra electricidad. Reducir las facturas puede dejar más dinero para educación. El proyecto fue posible gracias a la colaboración y al apoyo económico.\n\nNuestro dibujo imagina un patio con paneles en el tejado del fondo. Dos niños y una profesora observan un pequeño panel de experimentos y un ventilador. Permanecen seguros en el suelo. No es el edificio real. ¿En qué te fijarías durante esa prueba?",
+    "facts": [
+      "El reportaje apareció el 1 de diciembre.",
+      "La escuela tiene paneles solares en el tejado.",
+      "La proporción de electricidad indicada es una estimación."
+    ],
+    "question": "¿Qué aparato pequeño querrías hacer funcionar con un panel solar?",
+    "referenceCredit": "Gentry George, U.S. Fish and Wildlife Service · solar panels · public domain Solo referencia fotográfica, no reproducida. Ilustración original creada con IA de una escena imaginaria, sin personas reales ni reconstrucción científica exacta. La foto es una referencia de paneles, no del colegio citado.",
+    "sources": [
+      {
+        "label": "Eos/AGU · school solar report, 1 December 2026",
+        "url": "https://eos.org/features/sun-powered-schools-light-the-way"
+      },
+      {
+        "label": "Generation180 · Cambria Heights project background",
+        "url": "https://generation180.org/blog/century-of-energy-in-pennsylvania-from-coal-to-sun/"
+      }
+    ]
+  }
+});
+
+// Edition 2026-12-07
+Object.assign(WORLD_STORY_TRANSLATIONS.zh, {
+  "sterrenkaart-bekijken-in-de-sterrenwacht": {
+    "title": "一张装满星星的新地图",
+    "location": "欧洲 · 国际盖亚任务",
+    "reportedDate": "2026年12月2日",
+    "theme": "太空与研究",
+    "intro": "研究人员分享了盖亚太空望远镜的一大批新测量数据。",
+    "body": "不能亲自走到星星旁边，怎样为它们画地图呢？盖亚太空望远镜用了多年时间，一遍遍观察天空。12月2日，研究人员公布了一批新测量数据，帮助大家研究星星在哪里，以及它们怎样移动。\n\n这批数据来自最初66个月的观测。盖亚已经结束观测，但分析工作还在继续。不同团队一起合作：有的检查测量，有的寻找规律。所以，星图可不只是一张漂亮的照片。\n\n涂色图里，一位天文学家和一个孩子正在看想象中的星图。他们的望远镜在地球上，并不是盖亚。图中的星星也不是一张真正的科学地图。你可以为星星和天文台里的物品挑选不同颜色。如果能和他们一起观察，哪个细节最吸引你？",
+    "facts": [
+      "新数据在12月2日公布。",
+      "它们来自66个月的观测。",
+      "盖亚也测量星星怎样移动。"
+    ],
+    "question": "有了一张星图，你最想研究什么？",
+    "referenceCredit": "ESO/Yuri Beletsky · Paranal, Chile · 2010 · CC BY 4.0仅供照片参考，未转载。涂色图为 AI 创作的想象场景，不描绘真实人物，也不是精确的科学重建。照片为智利地面天文台旁的银河，并非盖亚。",
+    "sources": [
+      {
+        "label": "UCL · Gaia, 2 December 2026",
+        "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+      },
+      {
+        "label": "DLR · Gaia Data Release 4",
+        "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+      }
+    ]
+  },
+  "samen-saus-maken-met-een-maalsteen": {
+    "title": "食谱也可以是活的文化遗产",
+    "location": "危地马拉",
+    "reportedDate": "2026年12月1日",
+    "theme": "烹饪与知识传承",
+    "intro": "有关玛雅酱汁的知识与做法，进入了联合国教科文组织的非物质文化遗产名录。",
+    "body": "老食谱可以写在纸上保存。但和别人一起做饭，还能学到怎样研磨、辨认香味，以及什么时候搅拌。在危地马拉，人们把制作 recados 的知识传给下一代。这些浓稠酱汁来自不同的玛雅烹饪传统。12月1日，相关知识和做法获联合国教科文组织认可的消息公布了。\n\n酱汁可以用番茄、洋葱、玉米面团和种子等食材制作，不同做法使用不同组合。食材经过烘烤和研磨，磨石帮助把它们磨细，然后继续烹煮。\n\n特别的既是菜肴，也是相互学习的过程。想象中的厨房里，一位大人正和一个女孩一起准备食物。找找石滚、番茄和小碗吧。图中并不是真实人物。如果你想尝试做饭，记得和大人一起进行。",
+    "facts": [
+      "Recados 是玛雅烹饪传统中的浓稠酱汁。",
+      "制作步骤包括烘烤和研磨。",
+      "教科文组织也认可人们代代传承的知识。"
+    ],
+    "question": "你想向别人学习哪道菜，或者哪种厨房小技巧？",
+    "referenceCredit": "Luis albert255 · Piedra para Moler, Ecuador · 27 February 2017 · CC BY-SA 4.0仅供照片参考，未转载。涂色图为 AI 创作的想象场景，不描绘真实人物，也不是精确的科学重建。厄瓜多尔照片只供磨石外形参考，并非危地马拉此次入选的照片。",
+    "sources": [
+      {
+        "label": "UNESCO · recados de las culturas mayas, comité 2026",
+        "url": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026"
+      },
+      {
+        "label": "AP · Maya cooking traditions, 1 December 2026",
+        "url": "https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d"
+      }
+    ]
+  },
+  "kleine-bloemen-in-een-rotskloof": {
+    "title": "小花有了自己的名字",
+    "location": "南非 · 林波波省",
+    "reportedDate": "2026年11月27日 · 12月1日新闻报道",
+    "theme": "植物与发现",
+    "intro": "研究人员描述了一种生长在岩石缝隙里的小植物。",
+    "body": "两株植物看起来很像，也可能并不相同。植物学家在南非林波波省的克兰斯山研究了这个问题。他们在岩石之间发现了特征不同的植物，其中一种还没有科学名称。研究人员把它描述为 Streptocarpus charadrophilus。论文发表于11月27日，12月1日又有了相关报道。\n\n为了确认区别，他们观察了叶片、花朵等特征，还对照了以前采集的植物和已有描述。获得新名字，并不代表植物刚刚开始生长，而是人们如今把它描述成了一个独立物种。\n\n这个名字与它喜欢峡谷岩缝的生长环境有关。想象中的涂色场景里，小花从石头之间长出来。这是一幅简化插画，不是精确的植物学图版。仔细看看叶子、花和石头的形状，你能发现哪些不同？",
+    "facts": [
+      "论文描述的植物来自林波波省。",
+      "研究人员对比了花和叶片。",
+      "种名与峡谷和岩石缝隙有关。"
+    ],
+    "question": "如果想找小植物，你会在哪些地方仔细观察？",
+    "referenceCredit": "Carel J. Fourie · photographs of Fourie 137 (PRE), figures in Fourie, Bytebier & Bellstedt (2026) · CC BY 4.0仅供照片参考，未转载。涂色图为 AI 创作的想象场景，不描绘真实人物，也不是精确的科学重建。",
+    "sources": [
+      {
+        "label": "Edinburgh Journal of Botany · original study, 27 November 2026",
+        "url": "https://journals.rbge.org.uk/ejb/article/view/3648"
+      },
+      {
+        "label": "Species New to Science · report, 1 December 2026",
+        "url": "https://novataxa.blogspot.com/2026/12/streptocarpus.html"
+      }
+    ]
+  },
+  "arabische-oryxen-tussen-duingras": {
+    "title": "阿拉伯大羚羊传来好消息",
+    "location": "阿拉伯半岛及周边地区",
+    "reportedDate": "2026年12月3日",
+    "theme": "动物与自然保护",
+    "intro": "长期合作帮助这种特别的羚羊继续恢复。",
+    "body": "阿拉伯大羚羊有长长的、几乎笔直的角，很容易辨认。关于它们，传来了令人鼓舞的消息。12月3日，国际自然保护联盟宣布，这种动物的状况有所改善，在红色名录中的等级从“易危”调整为“近危”。\n\n这是多年合作的结果。人们繁育这些动物，再把它们送回合适的地方。根据国际自然保护联盟的数据，现在野外生活着超过1200只成年个体。多个国家共同监测和保护种群，让研究人员能够了解进展是否持续。\n\n工作还没有完成。它们仍需要足够的栖息地和食物，干旱和景观变化也值得关注。涂色图里，一只成年大羚羊和一只幼崽走在沙丘草丛间。这是想象中的安静时刻，并不是一次新放归的照片。看看它们的蹄子、耳朵和角，你最想观察它们做什么？",
+    "facts": [
+      "新评估于12月3日公布。",
+      "联盟记录到野外有超过1200只成年个体。",
+      "保护栖息地仍然很重要。"
+    ],
+    "question": "一群羚羊需要什么，才能在栖息地里好好生活？",
+    "referenceCredit": "shankar s. · Al Ain, UAE · 1 December 2012 · CC BY 2.0仅供照片参考，未转载。涂色图为 AI 创作的想象场景，不描绘真实人物，也不是精确的科学重建。",
+    "sources": [
+      {
+        "label": "IUCN · Arabian oryx recovery, 3 December 2026",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+      },
+      {
+        "label": "WAM · EAD regional review, 3 December 2026",
+        "url": "https://www.wam.ae/en/article/c3kdsf9-abu-dhabi-led-conservation-efforts-improve-arabian"
+      }
+    ]
+  },
+  "zonnedak-en-een-proefje-op-school": {
+    "title": "阳光也来帮学校",
+    "location": "美国 · 宾夕法尼亚州",
+    "reportedDate": "2026年12月1日",
+    "theme": "发明与可持续能源",
+    "intro": "一篇新报道介绍了自己利用太阳能发电的学校。",
+    "body": "教室上方也能做有用的事：屋顶上的太阳能板接收日光。12月1日，科学杂志 Eos 报道了这样发电的美国学校。宾夕法尼亚州的 Cambria Heights 小学就是其中之一。它的屋顶系统在本学年开始时已经投入使用。\n\n根据报道，学校预计太阳能板能提供约百分之六十到七十的用电。这是预计，并不是每天都保证达到的数字。学校也使用其他电力。能源账单减少后，可以为教育留下更多经费。合作和资金支持帮助这个项目成为现实。\n\n涂色图里是想象中的校园，背景屋顶铺着太阳能板。两个孩子和一位老师正在观察小型实验板和风扇，大家安全地站在地面上。这并不是真实校舍的图画。如果参加这样的实验，你会注意什么？",
+    "facts": [
+      "报道发表于12月1日。",
+      "这所学校的屋顶安装了太阳能板。",
+      "报道中的供电比例是预计值。"
+    ],
+    "question": "你想用小太阳能板带动哪种小设备？",
+    "referenceCredit": "Gentry George, U.S. Fish and Wildlife Service · solar panels · public domain仅供照片参考，未转载。涂色图为 AI 创作的想象场景，不描绘真实人物，也不是精确的科学重建。照片仅供太阳能板参考，并非报道中的校舍。",
+    "sources": [
+      {
+        "label": "Eos/AGU · school solar report, 1 December 2026",
+        "url": "https://eos.org/features/sun-powered-schools-light-the-way"
+      },
+      {
+        "label": "Generation180 · Cambria Heights project background",
+        "url": "https://generation180.org/blog/century-of-energy-in-pennsylvania-from-coal-to-sun/"
+      }
+    ]
+  }
+});

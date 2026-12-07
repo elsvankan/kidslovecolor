@@ -6,6 +6,166 @@
  */
 const WORLD_STORY_EDITIONS = [
 {
+  "published": "2026-12-07",
+  "stories": [
+    {
+      "title": "Een nieuwe kaart vol sterren",
+      "location": "Europa · internationale Gaia-missie",
+      "reportedDate": "2 december 2026",
+      "theme": "Ruimte en onderzoeken",
+      "intro": "Onderzoekers delen een grote nieuwe verzameling metingen van ruimtetelescoop Gaia.",
+      "body": "Hoe maak je een kaart als je de sterren niet kunt bezoeken? Ruimtetelescoop Gaia keek jarenlang steeds opnieuw naar de hemel. Op 2 december deelden onderzoekers een nieuwe verzameling metingen. Daarmee kunnen wetenschappers beter onderzoeken waar sterren staan en hoe ze bewegen.\n\nHet gaat om gegevens uit de eerste 66 maanden van de metingen. Gaia heeft zijn waarnemingen inmiddels afgerond, maar het uitzoeken van alle gegevens gaat door. Verschillende teams werken samen: de één controleert metingen, de ander zoekt patronen. Een sterrenkaart is dus veel meer dan een mooie foto.\n\nOp onze kleurplaat bekijken een sterrenkundige en een kind samen een bedachte kaart. Hun telescoop staat op aarde; hij is niet Gaia zelf. De sterren op de tekening vormen ook geen echte meetkaart. Je kunt zelf verschillende kleuren kiezen voor de sterren en de spullen in de sterrenwacht. Welk detail zou jouw aandacht trekken als jij mocht meekijken?",
+      "facts": [
+        "De nieuwe gegevens verschenen op 2 december.",
+        "Ze beslaan 66 maanden waarnemingen.",
+        "Gaia meet ook hoe sterren bewegen."
+      ],
+      "question": "Wat zou jij willen uitzoeken met een kaart van de sterren?",
+      "referenceCredit": "ESO/Yuri Beletsky · Paranal, Chile · 2010 · CC BY 4.0 Alleen fotoreferentie, niet overgenomen. Oorspronkelijke AI-illustratie van een bedachte scène; geen echte personen of exacte wetenschappelijke reconstructie. Foto toont de Melkweg bij een aardse sterrenwacht in Chili, niet Gaia.",
+      "sources": [
+        {
+          "label": "UCL · Gaia, 2 December 2026",
+          "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+        },
+        {
+          "label": "DLR · Gaia Data Release 4",
+          "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date"
+        }
+      ],
+      "slug": "sterrenkaart-bekijken-in-de-sterrenwacht",
+      "icon": "🔭",
+      "referenceUrl": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
+      "coloringSlug": "sterrenkaart-bekijken-in-de-sterrenwacht",
+      "sourceUrl": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond",
+      "sourceLabel": "UCL · Gaia, 2 December 2026"
+    },
+    {
+      "title": "Ook een recept is bijzonder erfgoed",
+      "location": "Guatemala",
+      "reportedDate": "1 december 2026",
+      "theme": "Koken en kennis doorgeven",
+      "intro": "De kennis rond Maya-sauzen krijgt een plek op UNESCO’s erfgoedlijst.",
+      "body": "Een oud recept kun je bewaren op papier. Maar je leert ook veel door samen te koken: hoe je iets maalt, hoe het ruikt en wanneer je moet roeren. In Guatemala geven mensen zulke kennis over recados door. Dat zijn dikke sauzen uit verschillende Maya-keukens. Op 1 december werd bekend dat UNESCO deze kennis en gebruiken erkent als levend erfgoed.\n\nVoor recados worden bijvoorbeeld tomaten, ui, maïsdeeg en zaden gebruikt. Welke ingrediënten erbij horen, verschilt per bereiding. Ze worden geroosterd en gemalen. Een maalsteen helpt om de ingrediënten fijn te maken. Daarna wordt de saus verder gekookt.\n\nHet bijzondere zit dus in het gerecht én in het leren van elkaar. Onze denkbeeldige keukenscène laat een volwassene met een meisje zien. Zoek de stenen roller, de tomaten en de kommetjes. Ze beelden geen echte personen af. Als je zelf gaat koken, doe je dat natuurlijk samen met een volwassene.",
+      "facts": [
+        "Recados zijn dikke sauzen uit Maya-keukens.",
+        "Ingrediënten worden onder meer geroosterd en gemalen.",
+        "UNESCO erkent ook kennis die mensen doorgeven."
+      ],
+      "question": "Welk recept of keukenhandigheidje zou jij van iemand willen leren?",
+      "referenceCredit": "Luis albert255 · Piedra para Moler, Ecuador · 27 February 2017 · CC BY-SA 4.0 Alleen fotoreferentie, niet overgenomen. Oorspronkelijke AI-illustratie van een bedachte scène; geen echte personen of exacte wetenschappelijke reconstructie. De foto uit Ecuador is een voorwerpreferentie voor de maalsteen, geen foto van de Guatemalteekse erkenning.",
+      "sources": [
+        {
+          "label": "UNESCO · recados de las culturas mayas, comité 2026",
+          "url": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026"
+        },
+        {
+          "label": "AP · Maya cooking traditions, 1 December 2026",
+          "url": "https://apnews.com/article/fa97125692b0d774cf87218c67b6a80d"
+        }
+      ],
+      "slug": "samen-saus-maken-met-een-maalsteen",
+      "icon": "🥣",
+      "referenceUrl": "https://commons.wikimedia.org/wiki/File:Piedra_para_Moler.jpg",
+      "coloringSlug": "samen-saus-maken-met-een-maalsteen",
+      "sourceUrl": "https://www.unesco.org/es/intangible-cultural-heritage/committee-2026",
+      "sourceLabel": "UNESCO · recados de las culturas mayas, comité 2026"
+    },
+    {
+      "title": "Kleine bloemen krijgen een eigen naam",
+      "location": "Limpopo · Zuid-Afrika",
+      "reportedDate": "27 november 2026 · nieuwsbericht 1 december",
+      "theme": "Planten en ontdekken",
+      "intro": "Onderzoekers beschrijven een kleine plant die tussen rotsen groeit.",
+      "body": "Twee planten kunnen op elkaar lijken en toch verschillend zijn. Dat onderzochten plantenkundigen op de Kransberg, in de Zuid-Afrikaanse provincie Limpopo. Tussen de rotsen vonden ze planten met verschillende kenmerken. Eén daarvan had nog geen wetenschappelijke naam. De onderzoekers beschreven hem als Streptocarpus charadrophilus. Hun studie verscheen op 27 november; op 1 december volgde een nieuwsbericht.\n\nOm het verschil te controleren, bekeken ze onder meer bladeren en bloemen. Ze vergeleken hun vondsten ook met eerder verzamelde planten en beschrijvingen. Een nieuwe naam betekent dus niet dat de plant pas net is gaan groeien. Het betekent dat mensen hem nu als een aparte soort hebben beschreven.\n\nDe naam verwijst naar de voorkeur voor rotsspleten in kloven. Op onze bedachte groeiplek staan kleine bloemetjes tussen stenen. De kleurplaat is een vereenvoudiging, geen precies blad uit een plantenboek. Kijk rustig naar de verschillende vormen van bladeren, bloemen en rotsen. Welke verschillen kun jij ontdekken?",
+      "facts": [
+        "De beschreven plant komt uit Limpopo.",
+        "De onderzoekers vergeleken bloemen en bladeren.",
+        "De soortnaam verwijst naar kloven en rotsspleten."
+      ],
+      "question": "Waar zou jij extra goed kijken als je kleine planten wilde vinden?",
+      "referenceCredit": "Carel J. Fourie · photographs of Fourie 137 (PRE), figures in Fourie, Bytebier & Bellstedt (2026) · CC BY 4.0 Alleen fotoreferentie, niet overgenomen. Oorspronkelijke AI-illustratie van een bedachte scène; geen echte personen of exacte wetenschappelijke reconstructie.",
+      "sources": [
+        {
+          "label": "Edinburgh Journal of Botany · original study, 27 November 2026",
+          "url": "https://journals.rbge.org.uk/ejb/article/view/3648"
+        },
+        {
+          "label": "Species New to Science · report, 1 December 2026",
+          "url": "https://novataxa.blogspot.com/2026/12/streptocarpus.html"
+        }
+      ],
+      "slug": "kleine-bloemen-in-een-rotskloof",
+      "icon": "🌿",
+      "referenceUrl": "https://journals.rbge.org.uk/ejb/article/view/3648",
+      "coloringSlug": "kleine-bloemen-in-een-rotskloof",
+      "sourceUrl": "https://journals.rbge.org.uk/ejb/article/view/3648",
+      "sourceLabel": "Edinburgh Journal of Botany · original study, 27 November 2026"
+    },
+    {
+      "title": "Goed nieuws voor de Arabische oryx",
+      "location": "Arabisch Schiereiland en omliggende regio",
+      "reportedDate": "3 december 2026",
+      "theme": "Dieren en natuur beschermen",
+      "intro": "Samenwerking helpt deze bijzondere antilope weer verder herstellen.",
+      "body": "Met zijn lange, bijna rechte hoorns is de Arabische oryx goed te herkennen. Er is hoopvol nieuws over deze antilope. Op 3 december meldde natuurorganisatie IUCN dat zijn situatie is verbeterd. De soort schoof op de Rode Lijst van kwetsbaar naar bijna bedreigd.\n\nDat gebeurde dankzij jarenlang samenwerken. Mensen fokten de dieren en brachten ze terug naar geschikte gebieden. Volgens IUCN leven er nu meer dan 1.200 volwassen dieren in het wild. Verschillende landen helpen mee aan het volgen en beschermen van de kuddes. Zo kunnen onderzoekers zien of de vooruitgang doorzet.\n\nKlaar is het werk nog niet. De dieren hebben voldoende leefgebied en voedsel nodig. Droogte en veranderingen in het landschap blijven aandacht vragen. Onze kleurplaat toont een volwassen oryx en een jong tussen duingras. Het is een verzonnen rustig moment, geen foto van een nieuwe vrijlating. Kijk naar de hoeven, de oren en de vormen van de hoorns. Wat zou jij de dieren graag zien doen?",
+      "facts": [
+        "De nieuwe beoordeling verscheen op 3 december.",
+        "IUCN telt ruim 1.200 volwassen dieren in het wild.",
+        "Het beschermen van leefgebied blijft nodig."
+      ],
+      "question": "Wat heeft een kudde nodig om prettig in haar leefgebied te leven?",
+      "referenceCredit": "shankar s. · Al Ain, UAE · 1 December 2012 · CC BY 2.0 Alleen fotoreferentie, niet overgenomen. Oorspronkelijke AI-illustratie van een bedachte scène; geen echte personen of exacte wetenschappelijke reconstructie.",
+      "sources": [
+        {
+          "label": "IUCN · Arabian oryx recovery, 3 December 2026",
+          "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en"
+        },
+        {
+          "label": "WAM · EAD regional review, 3 December 2026",
+          "url": "https://www.wam.ae/en/article/c3kdsf9-abu-dhabi-led-conservation-efforts-improve-arabian"
+        }
+      ],
+      "slug": "arabische-oryxen-tussen-duingras",
+      "icon": "🦌",
+      "referenceUrl": "https://commons.wikimedia.org/wiki/File:Arabian_Oryx_(8454554499).jpg",
+      "coloringSlug": "arabische-oryxen-tussen-duingras",
+      "sourceUrl": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red?language=en",
+      "sourceLabel": "IUCN · Arabian oryx recovery, 3 December 2026"
+    },
+    {
+      "title": "De zon helpt mee op school",
+      "location": "Pennsylvania · Verenigde Staten",
+      "reportedDate": "1 december 2026",
+      "theme": "Uitvinden en duurzame energie",
+      "intro": "Een nieuwe reportage laat zien hoe scholen zelf zonnestroom opwekken.",
+      "body": "Boven een klaslokaal kan nog iets nuttigs gebeuren: op het dak vangen zonnepanelen daglicht op. Het wetenschapsblad Eos schreef op 1 december over Amerikaanse scholen die zo stroom opwekken. Eén voorbeeld is de basisschool van Cambria Heights in Pennsylvania. Haar zonnedak was bij het begin van dit schooljaar in gebruik.\n\nVolgens de reportage verwacht de school dat de panelen ongeveer zestig tot zeventig procent van de benodigde stroom leveren. Dat is een verwachting, geen belofte voor iedere dag. De school gebruikt ook andere elektriciteit. Met lagere energiekosten kan er meer geld overblijven voor onderwijs. Het project kwam tot stand door samenwerking en financiële steun.\n\nOnze kleurplaat laat een verzonnen schoolplein zien, met een zonnedak op de achtergrond. Twee kinderen en een leerkracht bekijken een klein proefpaneeltje en een ventilator. Zij staan veilig op de grond. Het is geen tekening van het echte schoolgebouw. Waar zou jij op letten bij zo’n proefje?",
+      "facts": [
+        "De reportage verscheen op 1 december.",
+        "Het schooldak in Pennsylvania draagt zonnepanelen.",
+        "De genoemde stroomopbrengst is een verwachting."
+      ],
+      "question": "Welk apparaatje zou jij met een klein zonnepaneel willen laten werken?",
+      "referenceCredit": "Gentry George, U.S. Fish and Wildlife Service · solar panels · public domain Alleen fotoreferentie, niet overgenomen. Oorspronkelijke AI-illustratie van een bedachte scène; geen echte personen of exacte wetenschappelijke reconstructie. De foto is een algemene paneelreferentie, niet het genoemde schoolgebouw.",
+      "sources": [
+        {
+          "label": "Eos/AGU · school solar report, 1 December 2026",
+          "url": "https://eos.org/features/sun-powered-schools-light-the-way"
+        },
+        {
+          "label": "Generation180 · Cambria Heights project background",
+          "url": "https://generation180.org/blog/century-of-energy-in-pennsylvania-from-coal-to-sun/"
+        }
+      ],
+      "slug": "zonnedak-en-een-proefje-op-school",
+      "icon": "☀️",
+      "referenceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panels_installed.jpg",
+      "coloringSlug": "zonnedak-en-een-proefje-op-school",
+      "sourceUrl": "https://eos.org/features/sun-powered-schools-light-the-way",
+      "sourceLabel": "Eos/AGU · school solar report, 1 December 2026"
+    }
+  ]
+},
+{
   "published": "2026-11-30",
   "stories": [
     {
