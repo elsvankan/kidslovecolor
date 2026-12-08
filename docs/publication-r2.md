@@ -33,6 +33,10 @@ Reusable theme copy and routes live in `lib/theme-pages.cjs`. `node scripts/gene
 
 The first dinosaur series has checked scientific names in hollow lettering on the pictures. For new educational records, provide `scientificName`, a trusted museum `referenceUrl` and a short `learningFact` in all five languages. The illustrations are simplified original artwork, not exact scientific reconstructions. Never assign a scientific species name to an unverified older fantasy dinosaur. Keep other themes and the separate news rubric in rotation.
 
+## Christmas collection
+
+Els requested a Christmas focus on 8 December 2026. Existing pages are collected at `/kerst`, `/en/christmas`, `/fr/noel`, `/es/navidad` and `/zh/christmas`. Keep each page's existing primary category and add `kerst` to `collections`, together with every other applicable collection. Do not duplicate records or move image/detail routes. `lib/theme-pages.cjs` and the compact build include all public tagged pages automatically, newest first. The five homepages link to this collection. Continue to verify every intended category and the Christmas landing after new publication; the daily limit is unchanged.
+
 ## Mandala quality rule
 
 Every mandala must fit completely on one flat white A4 page, including every outer petal, point and decoration. Keep at least 6% of page width as pure white safety margin on both sides, plus suitable top and bottom printer margins. Never crop the pattern or allow stray elements to run off the page. No simulated scan, paper edge, second page, fold, curl, shadow, texture, perspective, table, hands or scan marks. Use crisp black outlines on uniform white. Inspect the complete artwork at full size before publication; margin measurements alone are not sufficient. Repair or regenerate incomplete artwork before placing it on a print canvas. Preserve originals and use versioned asset filenames when replacing published artwork.

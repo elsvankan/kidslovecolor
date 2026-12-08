@@ -1,0 +1,57 @@
+/* Christmas collection: the real coloring pages are the decoration; existing brand type stays. */
+:root {
+  --christmas-pine: #205442;
+  --christmas-paper: #f0f3eb;
+  --christmas-white: #fff;
+  --christmas-line: #cbd9ce;
+  --christmas-focus: #a94f73;
+}
+.home-christmas[hidden] { display: none; }
+.home-christmas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  margin: 40px 0;
+  padding: clamp(20px, 3vw, 36px);
+  border: 1px solid var(--christmas-line);
+  border-radius: 24px;
+  background: var(--christmas-paper);
+  color: var(--christmas-pine);
+}
+.home-christmas h2 { margin: 0 0 12px; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.15; }
+.home-christmas p { margin: 0 0 20px; }
+.christmas-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: 24px;
+  background: var(--christmas-pine);
+  color: var(--christmas-white);
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+.christmas-papers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; align-items: center; }
+.christmas-papers a { display: block; min-width: 0; background: var(--christmas-white); border: 1px solid var(--christmas-line); padding: 4px; }
+.christmas-papers img { display: block; width: 100%; height: auto; aspect-ratio: 1055 / 1491; object-fit: contain; }
+.christmas-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.home-christmas a:focus-visible { outline: 3px solid var(--christmas-focus); outline-offset: 5px; }
+.christmas-theme { --raspberry: var(--christmas-pine); --paper: var(--christmas-paper); --lavender: var(--christmas-white); }
+.christmas-theme h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); overflow-wrap: break-word; min-width: 0; }
+.christmas-theme .theme-hero { margin: 24px 0 48px; gap: 36px; }
+.christmas-theme .theme-hero-paper { transform: none; border-color: var(--christmas-line); padding: 8px; width: min(100%, 290px); }
+.christmas-theme .theme-eyebrow { letter-spacing: normal; text-transform: none; font-size: 1rem; }
+.christmas-theme .theme-card h3 { text-align: center; color: var(--christmas-pine); }
+.christmas-theme .theme-picture { padding: 12px; }
+.christmas-theme .theme-header nav a { min-width: 44px; text-align: center; }
+.christmas-theme .theme-button:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 600px) {
+  .home-christmas { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .christmas-papers { max-width: 380px; }
+  .christmas-theme .theme-hero { gap: 24px; }
+  .christmas-theme .theme-hero-paper { width: 220px; }
+  .christmas-theme .theme-header { flex-wrap: wrap; }
+}

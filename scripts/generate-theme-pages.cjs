@@ -20,6 +20,7 @@ function renderTheme(key, theme, language, colorings) {
   const pages = colorings.filter(item => !item.hidden && item.category !== 'actualiteiten'
     && (item.category === (theme.category || key) || item.collections?.includes(key)));
   if (!pages.length) throw new Error(`Theme ${key} has no published coloring records`);
+  if (theme.sortNewest) pages.sort((a, b) => b.id - a.id);
   const letterCollectionLabel = theme.letterCollectionLabels?.[language];
   const alphabet = letterCollectionLabel ? pages.filter(item => item.letterStyle === 'dino')
     .sort((a, b) => a.letter.localeCompare(b.letter, 'en')) : [];
@@ -77,16 +78,16 @@ function renderTheme(key, theme, language, colorings) {
   <meta property="og:image" content="${baseUrl}${heroImage}"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="/img/logo.svg" type="image/svg+xml"/>
-  <link rel="stylesheet" href="${stylesheet}"/>
+  <link rel="stylesheet" href="${stylesheet}"/>${theme.stylesheet ? `\n  <link rel="stylesheet" href="${escapeHtml(theme.stylesheet)}"/>` : ''}
   <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
 </head>
-<body>
+<body${theme.bodyClass ? ` class="${escapeHtml(theme.bodyClass)}"` : ''}>
   <a class="skip-link" href="#main">${escapeHtml(copy.choose)}</a>
   <header class="theme-header"><a href="${home}" aria-label="KidsLoveColor"><img src="/img/logo.svg" alt="KidsLoveColor" width="94" height="87"/></a><nav aria-label="${escapeHtml(copy.languages)}">${languages}</nav></header>
   <main id="main">
     <nav class="theme-breadcrumbs" aria-label="Breadcrumb"><a href="${home}">KidsLoveColor</a><span aria-hidden="true"> / </span>${escapeHtml(copy.label)}</nav>
     <section class="theme-hero" aria-labelledby="theme-heading">
-      <div><p class="theme-eyebrow">${escapeHtml(copy.eyebrow)}</p><h1 id="theme-heading">${escapeHtml(copy.heading)}</h1><p class="theme-hero-line">${escapeHtml(copy.hero)}</p><p>${escapeHtml(copy.intro)}</p><div class="theme-actions"><a class="theme-button" href="#colorings">${escapeHtml(copy.choose)}</a><a href="${gallery}">${escapeHtml(copy.all)} →</a>${alphabetLink}</div><ul class="theme-promises">${copy.promise.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul></div>
+      <div>${theme.compactHero ? '' : `<p class="theme-eyebrow">${escapeHtml(copy.eyebrow)}</p>`}<h1 id="theme-heading">${escapeHtml(copy.heading)}</h1>${theme.compactHero ? '' : `<p class="theme-hero-line">${escapeHtml(copy.hero)}</p>`}<p>${escapeHtml(copy.intro)}</p><div class="theme-actions"><a class="theme-button" href="#colorings">${escapeHtml(copy.choose)}</a><a href="${gallery}">${escapeHtml(copy.all)}${theme.compactHero ? '' : ' →'}</a>${alphabetLink}</div>${theme.compactHero ? '' : `<ul class="theme-promises">${copy.promise.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>`}</div>
       <figure class="theme-hero-paper"><img src="${escapeHtml(heroImage)}" alt="${escapeHtml((heroItem[language] || heroItem.nl).altText)}" width="1055" height="1491" fetchpriority="high"/></figure>
     </section>
     ${pack ? `${pack}\n    ` : ''}<section id="colorings" aria-labelledby="gallery-heading"><p class="theme-eyebrow">${mainPages.length} · ${escapeHtml(copy.label)}</p><h2 id="gallery-heading">${escapeHtml(copy.gallery)}</h2><div class="theme-grid">${cards}</div></section>

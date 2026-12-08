@@ -317,6 +317,8 @@ function getHomepageCategoryPreviews(newestItems) {
 }
 
 function updateHomepageCategories(isHomepage, newestItems) {
+  const christmas = document.getElementById('homeChristmas');
+  if (christmas) christmas.hidden = !isHomepage;
   const section = document.getElementById('categorieen');
   if (!section) return;
   section.hidden = !isHomepage;
