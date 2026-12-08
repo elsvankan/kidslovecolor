@@ -31,7 +31,17 @@ test('Every language offers all Christmas pages, stable routes and working homep
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
     const list = schema['@graph'].find(item => item['@type'] === 'ItemList');
     assert.equal(list.numberOfItems, members.length);
-    assert.equal(list.itemListElement[0].name, members.at(-1)[language].title);
+    const slugs = list.itemListElement.map(item => item.url.split('/').pop());
+    const cards = [...html.matchAll(/class="theme-picture" href="[^"]*\/([^"/]+)"/g)].map(match => match[1]);
+    assert.deepEqual(cards, slugs);
+    assert.deepEqual(new Set(slugs), new Set(members.map(item => item.slug)));
+    const bySlug = new Map(members.map(item => [item.slug, item]));
+    const ordered = slugs.map(slug => bySlug.get(slug));
+    assert.deepEqual(ordered.slice(0, 6).map(item => item.difficulty), ['easy', 'medium', 'hard', 'easy', 'medium', 'hard']);
+    for (const level of theme.difficultyOrder) {
+      const ids = ordered.filter(item => item.difficulty === level).map(item => item.id);
+      assert.deepEqual(ids, [...ids].sort((a, b) => b - a));
+    }
     assert.ok(html.includes('class="christmas-theme"'));
     assert.ok(!html.includes('class="theme-guides"'));
     const homepage = fs.readFileSync(new URL('../' + (language === 'nl' ? '' : language + '/') + 'index.html', import.meta.url), 'utf8');

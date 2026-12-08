@@ -35,7 +35,7 @@ The first dinosaur series has checked scientific names in hollow lettering on th
 
 ## Christmas collection
 
-Els requested a Christmas focus on 8 December 2026. Existing pages are collected at `/kerst`, `/en/christmas`, `/fr/noel`, `/es/navidad` and `/zh/christmas`. Keep each page's existing primary category and add `kerst` to `collections`, together with every other applicable collection. Do not duplicate records or move image/detail routes. `lib/theme-pages.cjs` and the compact build include all public tagged pages automatically, newest first. The five homepages link to this collection. Continue to verify every intended category and the Christmas landing after new publication; the daily limit is unchanged.
+Els requested a Christmas focus on 8 December 2026. Existing pages are collected at `/kerst`, `/en/christmas`, `/fr/noel`, `/es/navidad` and `/zh/christmas`. Keep each page's existing primary category and add `kerst` to `collections`, together with every other applicable collection. Do not duplicate records or move image/detail routes. `lib/theme-pages.cjs` and the compact build include all public tagged pages automatically, alternating easy, medium and hard pages with newest first within each level. The five homepages link to this collection. Continue to verify every intended category and the Christmas landing after new publication; the daily limit is unchanged.
 
 ## Mandala quality rule
 

@@ -12,15 +12,27 @@ function escapeHtml(value) {
   return String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 }
 
+function mixDifficultyLevels(pages, levels) {
+  const newestFirst = [...pages].sort((a, b) => b.id - a.id);
+  const groups = levels.map(level => newestFirst.filter(page => page.difficulty === level));
+  const result = [];
+  for (let i = 0; i < Math.max(...groups.map(group => group.length)); i++) {
+    for (const group of groups) {
+      if (i < group.length) result.push(group[i]);
+    }
+  }
+  return result.concat(newestFirst.filter(page => !levels.includes(page.difficulty)));
+}
+
 function renderTheme(key, theme, language, colorings) {
   const copy = theme.copy[language];
   const home = language === 'nl' ? '/' : `/${language}/`;
   const gallery = theme.galleryPaths?.[language] || home;
   const url = baseUrl + theme.paths[language];
-  const pages = colorings.filter(item => !item.hidden && item.category !== 'actualiteiten'
+  const members = colorings.filter(item => !item.hidden && item.category !== 'actualiteiten'
     && (item.category === (theme.category || key) || item.collections?.includes(key)));
-  if (!pages.length) throw new Error(`Theme ${key} has no published coloring records`);
-  if (theme.sortNewest) pages.sort((a, b) => b.id - a.id);
+  if (!members.length) throw new Error(`Theme ${key} has no published coloring records`);
+  const pages = theme.difficultyOrder ? mixDifficultyLevels(members, theme.difficultyOrder) : members;
   const letterCollectionLabel = theme.letterCollectionLabels?.[language];
   const alphabet = letterCollectionLabel ? pages.filter(item => item.letterStyle === 'dino')
     .sort((a, b) => a.letter.localeCompare(b.letter, 'en')) : [];
