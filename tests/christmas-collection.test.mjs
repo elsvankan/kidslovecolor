@@ -12,7 +12,9 @@ const theme = THEMES.kerst;
 const members = items.filter(item => item.collections?.includes('kerst'));
 
 test('Christmas is a complete cross-category collection without unrelated holidays or adventures', () => {
-  assert.equal(members.length, 10);
+  assert.ok(members.length >= 40);
+  assert.ok(members.some(item => item.slug === 'wintervogels-rond-de-kerstboom' && item.category === 'dieren'));
+  assert.ok(members.some(item => item.slug === 'de-kersttrui-aan-de-lijn'));
   assert.ok(members.some(item => item.category === 'surprise_minipoppen'));
   assert.ok(members.some(item => item.slug === 'cozy-gingerbread-house-in-snow'));
   assert.ok(!members.some(item => /halloween|sinterklaas|easter|treehouse|adventure/.test(item.slug)));

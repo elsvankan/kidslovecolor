@@ -88,7 +88,7 @@ function renderTheme(key, theme, language, colorings) {
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="/img/logo.svg" type="image/svg+xml"/>
   <link rel="stylesheet" href="${stylesheet}"/>${theme.stylesheet ? `\n  <link rel="stylesheet" href="${escapeHtml(theme.stylesheet)}"/>` : ''}
-  ${christmasTable ? '<link rel="stylesheet" href="/css/kleurtafel.css?v=20261208-1"/>\n  <script defer src="/js/kerstselectie.js?v=20261208-1"></script>\n  ' : ''}<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
+  ${christmasTable ? '<link rel="stylesheet" href="/css/kleurtafel.css?v=20261208-1"/>\n  <script defer src="/js/kerstselectie.js?v=20261208-2"></script>\n  ' : ''}<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
 </head>
 <body${theme.bodyClass ? ` class="${escapeHtml(theme.bodyClass)}"` : ''}>
   <a class="skip-link" href="#main">${escapeHtml(copy.choose)}</a>
