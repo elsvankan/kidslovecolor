@@ -167,6 +167,7 @@
     gtag('config', 'G-SKLBTW5Z87');
   </script>
   <link rel="stylesheet" href="/css/christmas.css?v=20261208"/>
+  <link rel="stylesheet" href="/css/kleurtafel.css?v=20261208-1"/>
 </head>
 
 <body>
@@ -223,12 +224,24 @@
 <!-- =============================================
      HERO
      ============================================= -->
-<section class="hero-section" aria-labelledby="heroHeading">
-  <div class="container hero-home">
-    <h1 id="heroHeading">Wat ga jij vandaag kleuren?</h1>
-    <p>Gratis kleurplaten om te printen. Van dieren en dino’s tot prinsessen en stoere detailwerelden.</p>
-    <div class="hero-actions">
-      <a class="hero-text-link" href="/#categorieen">Kies een categorie</a>
+<section class="kleurtafel" aria-labelledby="heroHeading">
+  <div class="tafel-inner">
+    <div class="tafel-copy">
+      <h1 id="heroHeading">Wat ga jij <br>vandaag <em>kleuren?</em></h1>
+      <p>Schuif aan. De konijnen brengen de kerstpost rond en het peperkoekhuis wacht op een laagje glazuur. Welke kleur geef jij het dak?</p>
+      <div class="tafel-actions">
+        <a class="tafel-button" href="/kerst">Kerstkleurplaten <span aria-hidden="true">→</span></a>
+        <a href="/#categorieen">Kies een categorie</a>
+      </div>
+    </div>
+    <div class="tafel-papers" id="homeChristmas">
+      <a class="tafel-sheet huis" href="/kleurplaat/cozy-gingerbread-house-in-snow">
+        <img src="/img/kleurplaten/thumbs/feestdagen--hard--cozy-gingerbread-house-in-snow.jpg" alt="Kleur het peperkoekhuis in de sneeuw" width="400" height="566"/>
+      </a>
+      <a class="tafel-sheet post" href="/kleurplaat/kerst-konijnen-post">
+        <img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-konijnen-post.jpg" alt="Kleur de konijnen die kerstpost bezorgen" width="400" height="566" fetchpriority="high"/>
+      </a>
+      <i class="tafel-potlood" aria-hidden="true"></i>
     </div>
   </div>
 </section>
@@ -265,6 +278,25 @@
       </ol>
     </nav>
 
+    <section class="home-categories tafel-themas" id="categorieen" aria-labelledby="homeCategoriesHeading" hidden>
+      <h2 class="section-title" id="homeCategoriesHeading">Kleurplaten per categorie</h2>
+      <div class="home-category-grid" id="homeCategoryGrid"></div>
+      <details class="tafel-meer">
+        <summary>Meer categorieën</summary>
+        <div class="home-category-grid" id="moreCategoryGrid"></div>
+      </details>
+      <aside class="vesper-leeshoek" aria-labelledby="vesper-heading">
+        <a class="vesper-sheet" href="/kleurplaat/vespers-konijn-leest-een-boekje">
+          <img src="/img/kleurplaten/thumbs/kawaii--easy--vespers-konijn-leest-een-boekje.jpg" alt="Vespers Konijn met een opengeslagen boekje" width="400" height="566" loading="lazy"/>
+        </a>
+        <div>
+          <h3 id="vesper-heading">Vespers Konijn</h3>
+          <p>Die lange oren horen bij de knuffel van Vesper. Op deze kleurplaat leest Konijn een boekje. Welke kleur krijgt de kaft?</p>
+          <a href="/kleurplaat/vespers-konijn-leest-een-boekje">Kleur mee met Konijn <span aria-hidden="true">→</span></a>
+        </div>
+      </aside>
+    </section>
+
     <!-- Sectie header -->
     <div class="section-header">
       <h2 class="section-title" id="sectionHeading">
@@ -293,12 +325,7 @@
     </div>
 
 
-    <section class="home-christmas" id="homeChristmas" aria-labelledby="homeChristmasHeading"><div><h2 id="homeChristmasHeading">Maak de kerst gezellig</h2><p>Kerstpost, kerstbomen en kleine winteravonturen om zelf te kleuren.</p><a class="christmas-link" href="/kerst">Bekijk de kerstkleurplaten</a></div><div class="christmas-papers"><a href="/kleurplaat/kerst-rode-panda" aria-label="Rode Panda Versiert de Kerstboom"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-rode-panda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda" aria-label="Surprise-minipop maakt een kerstster op de veranda"><img src="/img/kleurplaten/thumbs/surprise_minipoppen--medium--surprise-minipop-maakt-een-kerstster-op-de-veranda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/kerst-konijnen-post" aria-label="Konijnen Bezorgen Kerstpost"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-konijnen-post.jpg" alt="" width="400" height="566" loading="lazy"/></a></div></section>
 
-    <section class="home-categories" id="categorieen" aria-labelledby="homeCategoriesHeading" hidden>
-      <h2 class="section-title" id="homeCategoriesHeading">Kleurplaten per categorie</h2>
-      <div class="home-category-grid" id="homeCategoryGrid"></div>
-    </section>
   </div>
 
   <!-- Zijbalk -->
@@ -556,7 +583,7 @@
      SCRIPTS
      ============================================= -->
 <script src="js/data.js?v=20261208-kerst"></script>
-<script src="js/app.js?v=20261208-kerst"></script>
+<script src="js/app.js?v=20261208-kleurtafel"></script>
 
 
 <script src="/js/support-payments.js?v=20260921" defer></script>

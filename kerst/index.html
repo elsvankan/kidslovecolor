@@ -22,6 +22,8 @@
   <link rel="icon" href="/img/logo.svg" type="image/svg+xml"/>
   <link rel="stylesheet" href="/css/theme-pages.css"/>
   <link rel="stylesheet" href="/css/christmas.css?v=20261208"/>
+  <link rel="stylesheet" href="/css/kleurtafel.css?v=20261208-1"/>
+  <script defer src="/js/kerstselectie.js?v=20261208-1"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://www.kidslovecolor.com/kerst","url":"https://www.kidslovecolor.com/kerst","name":"Kerstkleurplaten – Gratis printen en PDF downloaden","description":"Gratis kerstkleurplaten met kerstbomen, dieren, een peperkoekhuis en een Surprise-minipop. Kies een plaat en print of download de A4-PDF.","inLanguage":"nl","mainEntity":{"@id":"https://www.kidslovecolor.com/kerst#colorings"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"KidsLoveColor","item":"https://www.kidslovecolor.com/"},{"@type":"ListItem","position":2,"name":"Kerst","item":"https://www.kidslovecolor.com/kerst"}]},{"@type":"ItemList","@id":"https://www.kidslovecolor.com/kerst#colorings","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"name":"Surprise-minipop maakt een kerstster op de veranda","url":"https://www.kidslovecolor.com/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda"},{"@type":"ListItem","position":2,"name":"Deense gevlochten kerstharten","url":"https://www.kidslovecolor.com/kleurplaat/deense-gevlochten-kerstharten"},{"@type":"ListItem","position":3,"name":"Zomerse Kerst met Koala’s","url":"https://www.kidslovecolor.com/kleurplaat/kerst-koala-zomer"},{"@type":"ListItem","position":4,"name":"Pinguïns Schaatsen met Kerst","url":"https://www.kidslovecolor.com/kleurplaat/kerst-pinguin-schaatsen"},{"@type":"ListItem","position":5,"name":"Konijnen Bezorgen Kerstpost","url":"https://www.kidslovecolor.com/kleurplaat/kerst-konijnen-post"},{"@type":"ListItem","position":6,"name":"Rode Panda Versiert de Kerstboom","url":"https://www.kidslovecolor.com/kleurplaat/kerst-rode-panda"},{"@type":"ListItem","position":7,"name":"Gezellig Peperkoekhuis in de Sneeuw","url":"https://www.kidslovecolor.com/kleurplaat/cozy-gingerbread-house-in-snow"},{"@type":"ListItem","position":8,"name":"Kerstman die Cadeautjes Bezorgt met de Slee","url":"https://www.kidslovecolor.com/kleurplaat/santa-claus-delivering-presents-by-sleigh"},{"@type":"ListItem","position":9,"name":"Notenkraker Soldaat die de Wacht Houdt met Kerst","url":"https://www.kidslovecolor.com/kleurplaat/nutcracker-soldier-standing-guard-at-christmas"},{"@type":"ListItem","position":10,"name":"Kerstboom met Kerstballen","url":"https://www.kidslovecolor.com/kleurplaat/christmas-tree-with-ornaments"}]}]}</script>
 </head>
 <body class="christmas-theme">
@@ -30,10 +32,17 @@
   <main id="main">
     <nav class="theme-breadcrumbs" aria-label="Breadcrumb"><a href="/">KidsLoveColor</a><span aria-hidden="true"> / </span>Kerst</nav>
     <section class="theme-hero" aria-labelledby="theme-heading">
-      <div><h1 id="theme-heading">Kerst om zelf in te kleuren</h1><p>Van kerstpost tot een versierde boom: kies een kerstplaat voor jouw kleuren.</p><div class="theme-actions"><a class="theme-button" href="#colorings">Kies een kerstkleurplaat</a><a href="/">Bekijk andere categorieën</a></div></div>
-      <figure class="theme-hero-paper"><img src="/img/kleurplaten/feestdagen--medium--kerst-rode-panda.jpg" alt="Kleurplaat: Rode Panda Versiert de Kerstboom" width="1055" height="1491" fetchpriority="high"/></figure>
+      <div><h1 id="theme-heading">Kerst om zelf in te kleuren</h1><p>De rode panda hangt de ballen in de boom. De konijnen brengen de kerstpost rond. Welke scène leg jij op de kleurtafel?</p><div class="theme-actions"><a class="theme-button" href="#colorings">Kies een kerstkleurplaat</a><a href="/">Bekijk andere categorieën</a></div></div>
+      <figure class="theme-hero-paper"><a href="/kleurplaat/kerst-rode-panda"><img src="/img/kleurplaten/feestdagen--medium--kerst-rode-panda.jpg" alt="Kleurplaat: Rode Panda Versiert de Kerstboom" width="1055" height="1491" fetchpriority="high"/></a></figure>
     </section>
-    <section id="colorings" aria-labelledby="gallery-heading"><p class="theme-eyebrow">10 · Kerst</p><h2 id="gallery-heading">Alle kerstkleurplaten</h2><div class="theme-grid"><article class="theme-card">
+    <section id="colorings" aria-labelledby="gallery-heading"><h2 id="gallery-heading">Alle kerstkleurplaten</h2>
+    <fieldset id="kerstkeuze" hidden>
+      <legend>Wat wil je kleuren?</legend>
+      <label><input type="radio" name="kerstgroep" value="alles" checked/> Alles</label>
+      <label><input type="radio" name="kerstgroep" value="dieren"/> Dieren</label>
+      <label><input type="radio" name="kerstgroep" value="knutselen"/> Knutselen</label>
+      <label><input type="radio" name="kerstgroep" value="versiering"/> Kerstsfeer</label>
+    </fieldset><p role="status" id="kerst-aantal"></p><div class="theme-grid"><article class="theme-card">
       <a class="theme-picture" href="/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda"><img src="/img/kleurplaten/thumbs/surprise_minipoppen--medium--surprise-minipop-maakt-een-kerstster-op-de-veranda.jpg" alt="Een surprise-minipop in een zomerjurk houdt een gevouwen papieren kerstster vast aan een knutseltafel op de veranda. Op tafel liggen papier, lijm en een schaar. Een kuifvogel zit op een tak bij het dak." width="400" height="566" loading="lazy"/></a>
       <div class="theme-card-copy"><h3>Surprise-minipop maakt een kerstster op de veranda</h3>
         <a class="theme-button" href="/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda">Bekijk, print of download PDF</a>

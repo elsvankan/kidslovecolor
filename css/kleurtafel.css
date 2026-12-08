@@ -1,0 +1,135 @@
+/* The Dutch home and Christmas collection share the same paper, ink and tape. */
+:root {
+  --tafel-papier: #fff9ee;
+  --tafel-inkt: #302139;
+  --tafel-spar: #264f40;
+  --tafel-munt: #dcebdc;
+  --tafel-bes: #922f50;
+  --tafel-roze: #f5c5ce;
+  --tafel-geel: #ffe371;
+}
+body { background-color: var(--tafel-papier); }
+.kleurtafel {
+  background: var(--tafel-munt);
+  color: var(--tafel-inkt);
+  position: relative;
+  isolation: isolate;
+}
+.kleurtafel::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -18px;
+  height: 36px;
+  background: var(--tafel-munt);
+  border-radius: 0 0 50% 50% / 0 0 90% 60%;
+  z-index: -1;
+}
+.tafel-inner {
+  max-width: 1280px;
+  margin: auto;
+  padding: clamp(24px, 3.8vw, 58px) clamp(20px, 5vw, 68px);
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 64px);
+}
+.tafel-copy h1, .tafel-themas h2, .vesper-leeshoek h3 {
+  color: var(--tafel-inkt);
+  font-family: var(--klc-display);
+  letter-spacing: -.05em;
+  font-weight: 500;
+  line-height: 1;
+}
+.tafel-copy h1 { font-size: clamp(44px, 6.6vw, 94px); margin: 0; }
+.tafel-copy h1 em { color: var(--tafel-spar); }
+.tafel-copy p, .vesper-leeshoek p { max-width: 43ch; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.55; margin: 18px 0; }
+.tafel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.tafel-actions a, .vesper-leeshoek div a {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 44px;
+  font-weight: 750; color: var(--tafel-spar); text-decoration: underline; text-underline-offset: 4px;
+}
+.tafel-actions .tafel-button {
+  background: var(--tafel-spar); color: white; text-decoration: none; padding: 9px 20px; border-radius: 24px;
+}
+.tafel-button:hover { box-shadow: 0 3px 0 var(--tafel-inkt); }
+.tafel-papers { position: relative; width: 100%; max-width: 510px; aspect-ratio: 1.41; justify-self: center; }
+.tafel-sheet, .vesper-sheet, .christmas-theme .theme-hero-paper {
+  display: block; position: relative; background: white; padding: 6px;
+  border: 1px solid #d6cbbd; box-shadow: 2px 6px 0 #594f3721, 2px 10px 22px #594f3718;
+}
+.tafel-sheet { position: absolute; width: 43%; }
+.tafel-sheet img, .vesper-sheet img { width: 100%; height: auto; display: block; }
+.tafel-sheet::after, .vesper-sheet::after, .christmas-theme .theme-hero-paper::after {
+  content: ""; position: absolute; width: 30%; height: 20px; background: var(--tafel-geel);
+  top: -8px; left: 34%; transform: rotate(-6deg);
+  clip-path: polygon(3% 0,100% 0,97% 26%,100% 48%,97% 70%,99% 100%,0 100%,3% 75%,0 50%,3% 25%);
+  pointer-events: none;
+}
+.tafel-sheet.huis { top: 10%; right: 6%; transform: rotate(9deg); }
+.tafel-sheet.huis::after { background: var(--tafel-roze); transform: rotate(5deg); }
+.tafel-sheet.post { top: 12%; left: 12%; transform: rotate(-8deg); }
+.tafel-sheet:focus-visible { z-index: 2; }
+.tafel-potlood {
+  position: absolute; pointer-events: none; right: 16%; bottom: -1%; width: 47%; height: 13px;
+  transform: rotate(-12deg); background: #e3a728; border-block: 3px solid #f4cb48; border-radius: 1px 5px 5px 1px;
+}
+.tafel-potlood::before {
+  content: ""; position: absolute; top: -3px; left: -20px; width: 21px; height: 13px;
+  background: linear-gradient(90deg, var(--tafel-inkt) 0 24%, #d2aa78 24%); clip-path: polygon(0 50%,100% 0,100% 100%);
+}
+.tafel-papers[hidden], .tafel-themas[hidden] { display: none; }
+.kleurtafel:has(.tafel-papers[hidden]) .tafel-inner { display: block; padding-block: 18px; }
+.kleurtafel:has(.tafel-papers[hidden]) .tafel-copy h1 { font-size: clamp(28px, 4vw, 46px); }
+.kleurtafel:has(.tafel-papers[hidden]) :is(.tafel-copy p, .tafel-actions, br) { display: none; }
+.tafel-themas { margin: 0 0 44px; padding-top: 20px; border: 0; }
+.tafel-themas .home-category-grid { grid-template-columns: repeat(6,minmax(0,1fr)); gap: clamp(10px, 1.5vw, 22px); }
+.tafel-themas .home-category-card { grid-template-rows: 1fr auto; border-radius: 4px 4px 12px 12px; }
+.tafel-themas .home-category-card img { grid-row: 1; padding: 6px; }
+.tafel-themas .home-category-card > span { min-height: 3.25em; }
+.tafel-meer { margin: 16px 0 0; }
+.tafel-meer summary { width: fit-content; padding: 10px 4px; cursor: pointer; color: var(--tafel-spar); font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
+.tafel-meer[open] summary { margin-bottom: 12px; }
+.vesper-leeshoek {
+  display: flex; gap: clamp(20px, 4vw, 54px); align-items: center; justify-content: center;
+  padding: clamp(26px, 4vw, 56px) clamp(16px, 4vw, 56px); margin-top: 28px;
+  background: #f9dce0; border-radius: 5px 36px 5px 36px; color: var(--tafel-inkt);
+}
+.vesper-sheet { width: clamp(96px, 14vw, 165px); flex-shrink: 0; transform: rotate(-4deg); }
+.vesper-leeshoek h3 { font-size: clamp(30px, 4vw, 52px); margin: 0; }
+.vesper-leeshoek p { margin: 10px 0 4px; }
+.vesper-leeshoek div a { color: var(--tafel-bes); }
+:where(.kleurtafel, .tafel-themas) :is(a, summary):focus-visible { outline: 3px solid var(--tafel-bes); outline-offset: 4px; }
+.christmas-theme .theme-hero {
+  background: var(--tafel-munt); border-radius: 8px 48px 8px 48px;
+  padding: clamp(22px, 4.5vw, 65px); color: var(--tafel-inkt);
+}
+.christmas-theme .theme-hero h1 { color: var(--tafel-spar); letter-spacing: -.045em; }
+.christmas-theme .theme-hero-paper { transform: rotate(3deg); max-width: 90%; }
+.christmas-theme .theme-card { background: white; }
+.christmas-theme .theme-card-copy { border-top: 4px solid var(--tafel-roze); }
+.christmas-theme .theme-card:nth-child(3n+2) .theme-card-copy { border-color: var(--tafel-geel); }
+.christmas-theme .theme-card:nth-child(3n) .theme-card-copy { border-color: var(--tafel-munt); }
+@media (max-width: 900px) {
+  .tafel-themas .home-category-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 660px) {
+  .tafel-inner { grid-template-columns: minmax(0,1fr); gap: 10px; padding-block: 24px; }
+  .tafel-copy h1 { font-size: clamp(43px, 11vw, 63px); }
+  .tafel-copy p { margin: 12px 0; }
+  .tafel-papers { max-width: 365px; margin-top: 6px; }
+  .tafel-themas .home-category-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .vesper-leeshoek { flex-wrap: wrap; justify-content: flex-start; }
+  .vesper-sheet { width: 116px; }
+  .vesper-leeshoek > div { flex: 1 1 170px; }
+}
+#kerstkeuze { margin: 0; padding: 0; border: 0; }
+#kerstkeuze legend { font-weight: 700; margin-bottom: 6px; color: var(--tafel-spar); }
+#kerstkeuze label {
+  display: inline-flex; gap: 6px; align-items: center; min-height: 44px; margin: 2px 3px 4px 0;
+  padding: 6px 12px; border: 1px solid #b5c5b7; border-radius: 22px; background: white; cursor: pointer;
+}
+#kerstkeuze input { accent-color: var(--tafel-spar); }
+#kerstkeuze label:has(:checked) { background: var(--tafel-munt); border-color: var(--tafel-spar); }
+#kerstkeuze label:has(:focus-visible) { outline: 3px solid var(--tafel-bes); outline-offset: 2px; }
+#kerst-aantal { color: var(--tafel-spar); font-size: .9rem; margin: 6px 0 16px; }
+.christmas-theme .theme-card[hidden] { display: none; }

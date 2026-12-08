@@ -31,6 +31,15 @@ function renderTheme(key, theme, language, colorings) {
   const heroImage = heroItem.img.replace(/^\.\.\//, '/');
   const alternates = Object.entries(theme.paths).map(([code, route]) => `<link rel="alternate" hreflang="${code === 'zh' ? 'zh-Hans' : code}" href="${baseUrl}${route}"/>`).join('\n');
   const languages = Object.entries(theme.paths).map(([code, route]) => `<a href="${route}" hreflang="${code}"${code === language ? ' aria-current="page"' : ''}>${languageLabels[code]}</a>`).join('');
+  const christmasTable = key === 'kerst' && language === 'nl';
+  const christmasControls = christmasTable ? `
+    <fieldset id="kerstkeuze" hidden>
+      <legend>Wat wil je kleuren?</legend>
+      <label><input type="radio" name="kerstgroep" value="alles" checked/> Alles</label>
+      <label><input type="radio" name="kerstgroep" value="dieren"/> Dieren</label>
+      <label><input type="radio" name="kerstgroep" value="knutselen"/> Knutselen</label>
+      <label><input type="radio" name="kerstgroep" value="versiering"/> Kerstsfeer</label>
+    </fieldset><p role="status" id="kerst-aantal"></p>` : '';
   const renderCard = item => {
     const title = (item[language] || item.nl).title;
     const image = item.img.replace(/^\.\.\//, '/');
@@ -79,7 +88,7 @@ function renderTheme(key, theme, language, colorings) {
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="/img/logo.svg" type="image/svg+xml"/>
   <link rel="stylesheet" href="${stylesheet}"/>${theme.stylesheet ? `\n  <link rel="stylesheet" href="${escapeHtml(theme.stylesheet)}"/>` : ''}
-  <script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
+  ${christmasTable ? '<link rel="stylesheet" href="/css/kleurtafel.css?v=20261208-1"/>\n  <script defer src="/js/kerstselectie.js?v=20261208-1"></script>\n  ' : ''}<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>
 </head>
 <body${theme.bodyClass ? ` class="${escapeHtml(theme.bodyClass)}"` : ''}>
   <a class="skip-link" href="#main">${escapeHtml(copy.choose)}</a>
@@ -88,9 +97,9 @@ function renderTheme(key, theme, language, colorings) {
     <nav class="theme-breadcrumbs" aria-label="Breadcrumb"><a href="${home}">KidsLoveColor</a><span aria-hidden="true"> / </span>${escapeHtml(copy.label)}</nav>
     <section class="theme-hero" aria-labelledby="theme-heading">
       <div>${theme.compactHero ? '' : `<p class="theme-eyebrow">${escapeHtml(copy.eyebrow)}</p>`}<h1 id="theme-heading">${escapeHtml(copy.heading)}</h1>${theme.compactHero ? '' : `<p class="theme-hero-line">${escapeHtml(copy.hero)}</p>`}<p>${escapeHtml(copy.intro)}</p><div class="theme-actions"><a class="theme-button" href="#colorings">${escapeHtml(copy.choose)}</a><a href="${gallery}">${escapeHtml(copy.all)}${theme.compactHero ? '' : ' →'}</a>${alphabetLink}</div>${theme.compactHero ? '' : `<ul class="theme-promises">${copy.promise.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>`}</div>
-      <figure class="theme-hero-paper"><img src="${escapeHtml(heroImage)}" alt="${escapeHtml((heroItem[language] || heroItem.nl).altText)}" width="1055" height="1491" fetchpriority="high"/></figure>
+      <figure class="theme-hero-paper">${christmasTable ? `<a href="${escapeHtml(coloringDetailPath(heroItem.slug, language))}">` : ''}<img src="${escapeHtml(heroImage)}" alt="${escapeHtml((heroItem[language] || heroItem.nl).altText)}" width="1055" height="1491" fetchpriority="high"/>${christmasTable ? '</a>' : ''}</figure>
     </section>
-    ${pack ? `${pack}\n    ` : ''}<section id="colorings" aria-labelledby="gallery-heading"><p class="theme-eyebrow">${mainPages.length} · ${escapeHtml(copy.label)}</p><h2 id="gallery-heading">${escapeHtml(copy.gallery)}</h2><div class="theme-grid">${cards}</div></section>
+    ${pack ? `${pack}\n    ` : ''}<section id="colorings" aria-labelledby="gallery-heading">${christmasTable ? '' : `<p class="theme-eyebrow">${mainPages.length} · ${escapeHtml(copy.label)}</p>`}<h2 id="gallery-heading">${escapeHtml(copy.gallery)}</h2>${christmasControls}<div class="theme-grid">${cards}</div></section>
     ${alphabetSection ? `${alphabetSection}\n    ` : ''}${guides ? `${guides}\n    ` : ''}<section class="theme-faq" aria-labelledby="faq-heading"><h2 id="faq-heading">${escapeHtml(copy.questions)}</h2>${copy.faq.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join('')}</section>
     <nav class="theme-related" aria-label="${escapeHtml(copy.related)}"><h2>${escapeHtml(copy.related)}</h2><a href="${home}?cat=dieren">${escapeHtml(copy.animals)}</a><a href="${home}?cat=natuur">${escapeHtml(copy.nature)}</a><a href="${home}?cat=ruimte">${escapeHtml(copy.space)}</a><a href="/vandaag-op-aarde/">${escapeHtml(copy.story)}</a></nav>
   </main>

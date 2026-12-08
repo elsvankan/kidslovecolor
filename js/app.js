@@ -307,6 +307,7 @@ function getHomepageCategoryPreviews(newestItems) {
     const item = newestItems.find(item => itemMatchesCategory(item, key));
     if (!item) return [];
     return [{
+      key,
       item,
       label: (category[currentLang] || category.nl).label,
       href: category.landingPaths?.[currentLang]
@@ -327,7 +328,9 @@ function updateHomepageCategories(isHomepage, newestItems) {
 
   const grid = document.getElementById('homeCategoryGrid');
   if (!isHomepage || !grid || grid.childElementCount) return;
-  for (const { item, label, href } of getHomepageCategoryPreviews(newestItems)) {
+  const moreGrid = document.getElementById('moreCategoryGrid');
+  const featured = new Set(['dinosaurussen', 'dieren', 'cozy', 'letters', 'surprise_minipoppen', 'beroepen']);
+  for (const { key, item, label, href } of getHomepageCategoryPreviews(newestItems)) {
     const link = document.createElement('a');
     link.className = 'home-category-card';
     link.href = href;
@@ -349,7 +352,8 @@ function updateHomepageCategories(isHomepage, newestItems) {
     }
 
     link.append(heading, image);
-    grid.append(link);
+    const destination = moreGrid && !featured.has(key) ? moreGrid : grid;
+    destination.append(link);
   }
 }
 
