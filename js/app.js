@@ -486,12 +486,7 @@ function updateSEO(cat) {
 
   // H2 section heading
   const h2 = document.getElementById('sectionHeading');
-  if (h2) {
-    const catIcon = (CATEGORIES[cat] || CATEGORIES.all).icon;
-    h2.innerHTML = catIcon
-      ? `<span aria-hidden="true">${catIcon}</span> ${langData.h2 || t('section_heading')}`
-      : langData.h2 || t('section_heading');
-  }
+  if (h2) h2.textContent = langData.h2 || t('section_heading');
 
   // Category intro text
   const intro = document.getElementById('categoryIntro');
@@ -613,7 +608,7 @@ function renderCategories() {
         ? t('all_free_label')
         : t('free_cat_label').replace('{label}', label.toLowerCase());
       if (cat.landingPaths?.[currentLang]) {
-        return `<a class="cat-btn" href="${cat.landingPaths[currentLang]}" title="${titleAttr}">${cat.icon ? `<span class="cat-icon" aria-hidden="true">${cat.icon}</span>` : ''}${label}</a>`;
+        return `<a class="cat-btn" href="${cat.landingPaths[currentLang]}" title="${titleAttr}">${label}</a>`;
       }
       return `<button
         class="cat-btn ${key === activeCategory ? 'active' : ''}"
@@ -621,7 +616,6 @@ function renderCategories() {
         aria-pressed="${key === activeCategory}"
         title="${titleAttr}"
       >
-        ${cat.icon ? `<span class="cat-icon" aria-hidden="true">${cat.icon}</span>` : ''}
         ${label}
       </button>`;
     }).join('');
