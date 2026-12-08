@@ -322,14 +322,10 @@ function updateHomepageCategories(isHomepage, newestItems) {
   const section = document.getElementById('categorieen');
   if (!section) return;
   section.hidden = !isHomepage;
-  const nav = document.querySelector('.category-nav');
-  if (nav) nav.hidden = isHomepage;
 
   const grid = document.getElementById('homeCategoryGrid');
   if (!isHomepage || !grid || grid.childElementCount) return;
-  const moreGrid = document.getElementById('moreCategoryGrid');
-  const featured = new Set(['dinosaurussen', 'dieren', 'cozy', 'letters', 'surprise_minipoppen', 'beroepen']);
-  for (const { key, item, label, href } of getHomepageCategoryPreviews(newestItems)) {
+  for (const { item, label, href } of getHomepageCategoryPreviews(newestItems)) {
     const link = document.createElement('a');
     link.className = 'home-category-card';
     link.href = href;
@@ -351,8 +347,7 @@ function updateHomepageCategories(isHomepage, newestItems) {
     }
 
     link.append(heading, image);
-    const destination = moreGrid && !featured.has(key) ? moreGrid : grid;
-    destination.append(link);
+    grid.append(link);
   }
 }
 
@@ -635,6 +630,9 @@ function renderCategories() {
       updateSEO(activeCategory);
       updateGridUrl();
       renderGrid();
+      const main = document.getElementById('main');
+      main?.focus({ preventScroll: true });
+      main?.scrollIntoView({ block: 'start' });
     });
   });
 }

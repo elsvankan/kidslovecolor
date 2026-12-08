@@ -86,9 +86,6 @@ body { background-color: var(--tafel-papier); }
 .tafel-themas .home-category-card { grid-template-rows: 1fr auto; border-radius: 4px 4px 12px 12px; }
 .tafel-themas .home-category-card img { grid-row: 1; padding: 6px; }
 .tafel-themas .home-category-card > span { min-height: 3.25em; }
-.tafel-meer { margin: 16px 0 0; }
-.tafel-meer summary { width: fit-content; padding: 10px 4px; cursor: pointer; color: var(--tafel-spar); font-weight: 750; text-decoration: underline; text-underline-offset: 4px; }
-.tafel-meer[open] summary { margin-bottom: 12px; }
 .vesper-leeshoek {
   display: flex; gap: clamp(20px, 4vw, 54px); align-items: center; justify-content: center;
   padding: clamp(26px, 4vw, 56px) clamp(16px, 4vw, 56px); margin-top: 28px;
