@@ -21,7 +21,7 @@ const categoryNames = {
   beroepen: 'Beroepen', seizoenen: 'Seizoenen', mandala: 'Mandala',
   actualiteiten: 'Actualiteiten', kawaii: 'Kawaii', prinsessen: 'Prinsessen', sport: 'Sport',
   feestdagen: 'Feestdagen', letters: 'Letters', gezichten: 'Gezichten', manga: 'Manga',
-  stoere_detailwerelden: 'Stoere detailwerelden', cozy: 'Cozy & Knus',
+  stoere_detailwerelden: 'Stoere detailwerelden', cozy: 'Cozy & Knus', surprise_minipoppen: 'Meisjes en minipoppen',
 };
 const difficultyNames = { easy: 'Makkelijk', medium: 'Gemiddeld', hard: 'Uitdagend' };
 
@@ -37,7 +37,7 @@ const detailLanguages = {
 };
 
 function renderDetail(page, language = 'nl') {
-  const { slug, img, category, downloadName } = page;
+  const { slug, img, category, downloadName, imageWidth = 1055, imageHeight = 1491 } = page;
   const chinese = language === 'zh';
   const english = language === 'en';
   const localized = chinese || english;
@@ -97,8 +97,8 @@ function renderDetail(page, language = 'nl') {
     contentUrl: imgUrl,
     thumbnailUrl: `${BASE_URL}/img/kleurplaten/thumbs/${imgFile}`,
     encodingFormat: 'image/jpeg',
-    width: 1055,
-    height: 1491,
+    width: imageWidth,
+    height: imageHeight,
     license: 'https://creativecommons.org/licenses/by-nc/4.0/',
     acquireLicensePage: `${BASE_URL}/#over-ons`,
     creditText: 'KidsLoveColor',
@@ -133,8 +133,8 @@ function renderDetail(page, language = 'nl') {
   <meta property="og:title"       content="${escapeHtml(title)} – ${pageLabel}"/>
   <meta property="og:description" content="${escapeHtml(desc)}"/>
   <meta property="og:image"       content="${imgUrl}"/>
-  <meta property="og:image:width" content="1055"/>
-  <meta property="og:image:height" content="1491"/>
+  <meta property="og:image:width" content="${imageWidth}"/>
+  <meta property="og:image:height" content="${imageHeight}"/>
   <meta property="og:site_name"   content="KidsLoveColor"/>
   <meta property="og:locale"      content="${og}"/>
 
@@ -202,13 +202,13 @@ function renderDetail(page, language = 'nl') {
     </nav>
     <article class="page-grid">
       <figure class="coloring-card">
-        <img src="${imgPath}" width="1055" height="1491" alt="${escapeHtml(content.altText || title)}" fetchpriority="high"/>
+        <img src="${imgPath}" width="${imageWidth}" height="${imageHeight}" alt="${escapeHtml(content.altText || title)}" fetchpriority="high"/>
       </figure>
       <div class="page-copy">
         <span class="eyebrow">${chinese ? '免费打印涂色页' : english ? 'Free printable coloring page' : 'Gratis printbare kleurplaat'}</span>
         <h1>${escapeHtml(title)}</h1>
         <p class="lead">${escapeHtml(desc)}</p>
-        <div class="badges"><span class="badge">${categoryName}</span><span class="badge">${difficultyName}</span><span class="badge">A4 · 1055 × 1491 px</span></div>
+        <div class="badges"><span class="badge">${categoryName}</span><span class="badge">${difficultyName}</span><span class="badge">A4 · ${imageWidth} × ${imageHeight} px</span></div>
         <div class="actions">
           <button class="button button-primary" id="detailPrint" type="button">${chinese ? '打印这张涂色页' : english ? 'Print coloring page' : 'Print deze kleurplaat'}</button>
           <button class="button button-secondary" id="detailPdf" type="button">${chinese ? '下载 PDF' : 'Download PDF'}</button>

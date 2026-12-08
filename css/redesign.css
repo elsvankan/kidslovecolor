@@ -711,6 +711,14 @@ h4 {
   }
 }
 
+.letter-group-heading {
+  grid-column: 1 / -1;
+  margin: .55em 0 0;
+  padding-bottom: .15em;
+  border-bottom: 1px solid var(--klc-line);
+  font-size: 1.65rem;
+}
+
 .letter-styles[hidden] {
   display: none;
 }

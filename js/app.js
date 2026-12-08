@@ -35,7 +35,7 @@ let selectedCountry = 'all';
 let gridHasExpanded = false;
 let shuffledCategoryItems = null;
 let letterStyle = '';
-const letterStyles = ['', 'surprise', 'dino'];
+const letterStyles = ['surprise', 'dino'];
 
 // Base URL map for canonical / schema
 const BASE_URL_MAP = {
@@ -105,7 +105,7 @@ const TRANSLATIONS = {
     load_more_new:            'Meer nieuwe kleurplaten bekijken',
     load_more_results:        'Meer resultaten bekijken',
     choose_category:          'Kies een categorie',
-    letter_styles: ['Letterthema', 'Klassiek A–Z', 'Surprise Mini Poppen A–Z', 'Dino A–Z'],
+    all_letters: 'Alle letterkleurplaten',
   },
   en: {
     all_pages:          'All coloring pages',
@@ -141,7 +141,7 @@ const TRANSLATIONS = {
     load_more_new:            'View more new coloring pages',
     load_more_results:        'View more results',
     choose_category:          'Choose a category',
-    letter_styles: ['Letter theme', 'Classic A–Z', 'Surprise Mini Dolls A–Z', 'Dinosaurs A–Z'],
+    all_letters: 'All letter coloring pages',
   },
   fr: {
     all_pages:          'Toutes les pages à colorier',
@@ -177,7 +177,7 @@ const TRANSLATIONS = {
     load_more_new:            'Voir plus de nouveaux coloriages',
     load_more_results:        'Voir plus de résultats',
     choose_category:          'Choisir une catégorie',
-    letter_styles: ['Thème des lettres', 'Classique A–Z', 'Mini-poupées surprise A–Z', 'Dinosaures A–Z'],
+    all_letters: 'Tous les coloriages de lettres',
   },
   es: {
     all_pages:          'Todas las páginas para colorear',
@@ -213,7 +213,7 @@ const TRANSLATIONS = {
     load_more_new:            'Ver más dibujos nuevos',
     load_more_results:        'Ver más resultados',
     choose_category:          'Elegir una categoría',
-    letter_styles: ['Tema de las letras', 'Clásicas A–Z', 'Minimuñecas sorpresa A–Z', 'Dinosaurios A–Z'],
+    all_letters: 'Todas las letras para colorear',
   },
   zh: {
     all_pages:          '所有涂色页',
@@ -249,7 +249,7 @@ const TRANSLATIONS = {
     load_more_new:            '查看更多新涂色页',
     load_more_results:        '查看更多结果',
     choose_category:          '选择类别',
-    letter_styles: ['字母主题', '经典 A–Z', '惊喜迷你玩偶 A–Z', '恐龙 A–Z'],
+    all_letters: '全部字母涂色页',
   },
 };
 
@@ -311,8 +311,7 @@ function getHomepageCategoryPreviews(newestItems) {
       item,
       label: (category[currentLang] || category.nl).label,
       href: category.landingPaths?.[currentLang]
-        || (currentLang === 'nl' ? '/' : '/' + currentLang + '/') + '?cat=' + encodeURIComponent(key)
-          + (key === 'letters' && item.letterStyle ? '&stijl=' + encodeURIComponent(item.letterStyle) : '') + '#main',
+        || (currentLang === 'nl' ? '/' : '/' + currentLang + '/') + '?cat=' + encodeURIComponent(key) + '#main',
     }];
   });
 }
@@ -629,7 +628,7 @@ function renderCategories() {
 
   nav.querySelectorAll('button.cat-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      if (activeCategory !== btn.dataset.cat) letterStyle = '';
+      letterStyle = '';
       activeCategory = btn.dataset.cat;
       shuffledCategoryItems = null;
       selectedCountry = 'all';
@@ -706,10 +705,12 @@ function getGridColorings() {
   }
 
   if (alphabet) {
-    return items.filter(item => (item.letterStyle || '') === letterStyle).sort((a, b) => {
+    return items.filter(item => !letterStyle || item.letterStyle === letterStyle).sort((a, b) => {
       const first = a.letter || 'ZZ';
       const second = b.letter || 'ZZ';
-      return first.localeCompare(second, 'en') || b.id - a.id;
+      return first.localeCompare(second, 'en')
+        || letterStyles.indexOf(a.letterStyle) - letterStyles.indexOf(b.letterStyle)
+        || b.id - a.id;
     });
   }
 
@@ -725,16 +726,10 @@ function getGridColorings() {
 function updateLetterStyles() {
   const controls = document.getElementById('letterStyles');
   if (!controls) return;
-  controls.hidden = activeCategory !== 'letters';
-  if (controls.hidden) return;
-
-  const [label, ...options] = t('letter_styles');
-  controls.setAttribute('aria-label', label);
-  controls.innerHTML = letterStyles.map((style, index) => {
-    const url = '?cat=letters' + (style ? '&amp;stijl=' + style : '') + '#main';
-    const current = style === letterStyle ? ' aria-current="page"' : '';
-    return `<a class="cat-btn" href="${url}"${current}>${options[index]}</a>`;
-  }).join('');
+  controls.hidden = activeCategory !== 'letters' || !letterStyle;
+  if (!controls.hidden) {
+    controls.innerHTML = `<a class="cat-btn" href="?cat=letters#main">${t('all_letters')}</a>`;
+  }
 }
 
 function renderGrid() {
@@ -788,7 +783,12 @@ function renderGrid() {
 
   if (noRes) noRes.classList.remove('visible');
 
-  grid.innerHTML = visibleItems.map(item => renderCard(item)).join('');
+  grid.innerHTML = visibleItems.map((item, index) => {
+    const beginsGroup = activeCategory === 'letters' && !letterStyle
+      && (index === 0 || item.letter !== visibleItems[index - 1].letter);
+    const heading = beginsGroup ? `<h3 class="letter-group-heading">${item.letter || '1–10'}</h3>` : '';
+    return heading + renderCard(item);
+  }).join('');
 
   const actions = document.getElementById('galleryActions');
   const moreButton = document.getElementById('loadMoreColorings');

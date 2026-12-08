@@ -43,7 +43,7 @@ test('category order changes on entry or reselection and survives filtering', ()
   assert.deepEqual(new Set(originalOrder), new Set(otherVisit.ids()));
   assert.equal(new Set(originalOrder).size, originalOrder.length);
 
-  first.run("searchQuery = 'surprise'; renderGrid();");
+  first.run("searchQuery = 'minipop'; renderGrid();");
   const matches = new Set(first.ids());
   assert.ok(matches.size > 0 && matches.size < originalOrder.length);
   assert.deepEqual(first.ids(), originalOrder.filter(id => matches.has(id)));
@@ -84,13 +84,16 @@ test('Letter pages stay in A–Z order across visits, with the counting page at 
   const first = openGallery('letters', 0);
   const nextVisit = openGallery('letters', 0.99);
   const expected = Array.from(first.run("getGridColorings().map(item => item.letter || item.slug)"));
-  assert.deepEqual(expected, [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'numbers-one-to-ten-ocean-counting']);
+  const publicLetters = Array.from(first.run("COLORINGS.filter(item => item.category === 'letters' && !item.hidden && item.letter).map(item => item.letter)")).sort();
+  assert.deepEqual(expected, [...publicLetters, 'numbers-one-to-ten-ocean-counting']);
+  assert.ok([...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].every(letter => expected.filter(value => value === letter).length >= 3));
+  assert.deepEqual(Array.from(first.run("getHomepageCategoryPreviews(getGridColorings()).filter(c => c.key === 'letters').map(c => c.href)")), ['/?cat=letters#main']);
   assert.deepEqual(first.ids(), nextVisit.ids());
   first.reselect();
   assert.deepEqual(first.ids(), nextVisit.ids());
 });
 
-test('Letter themes have their own alphabet order and the classic view remains the default', () => {
+test('Letter themes have their own alphabet order and explicit theme links keep working', () => {
   const dolls = openGallery('letters', 0, 'surprise');
   assert.deepEqual(Array.from(dolls.run('getGridColorings().map(item => item.letter)')), [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']);
   const dinosaur = openGallery('letters', 0, 'dino');
