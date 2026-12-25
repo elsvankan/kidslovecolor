@@ -59,7 +59,7 @@
 
   <link rel="stylesheet" href="https://use.typekit.net/ovm7wat.css">
   <link rel="stylesheet" href="../css/style.css?v=2"/>
-  <link rel="stylesheet" href="../css/redesign.css?v=20261113-naamletters"/>
+  <link rel="stylesheet" href="../css/redesign.css?v=20261225-forms"/>
 
   <!-- GOOGLE ADSENSE -->
 
@@ -374,7 +374,7 @@
       <h2 id="requestHeading">¿Falta algo? Pide una página para colorear.</h2>
       <p class="request-intro">Cuéntanos qué te gustaría colorear. Reunimos las mejores ideas seguras para niños y las valoramos para próximas colecciones.</p>
     </div>
-    <form class="request-form" data-coloring-request data-lang="es">
+    <form method="post" action="/api/send-message" class="request-form" data-coloring-request data-lang="es">
       <div class="request-field request-field-wide"><label for="requestIdea">¿Qué te gustaría colorear?</label><input id="requestIdea" name="idea" type="text" placeholder="Por ejemplo: una nutria buscando una concha" required/></div>
       <div class="request-field"><label for="requestAge">¿Para qué edad?</label><select id="requestAge" name="age"><option>3–5 años</option><option>6–8 años</option><option>9–12 años</option><option>Varias edades</option></select></div>
       <div class="request-field"><label for="requestDifficulty">¿Qué dificultad?</label><select id="requestDifficulty" name="difficulty"><option>Fácil</option><option>Media</option><option>Difícil</option><option>Sorpréndeme</option></select></div>
@@ -382,7 +382,8 @@
       <div class="request-field request-field-wide"><label for="requestEmail">Correo de una persona adulta o docente (opcional)</label><input id="requestEmail" name="email" type="email" autocomplete="email" placeholder="Solo si quieres recibir novedades"/></div>
       <label class="request-consent"><input name="notify" type="checkbox"/> Avísame si este dibujo se publica.</label>
       <div hidden aria-hidden="true"><label for="requestWebsite">Sitio web</label><input id="requestWebsite" name="website" type="text" tabindex="-1" autocomplete="off"/></div>
-      <button class="request-submit" type="submit">Enviar mi solicitud <span aria-hidden="true">→</span></button>
+      <noscript>Activa JavaScript para enviar este formulario.</noscript>
+      <button disabled class="request-submit" type="submit">Enviar mi solicitud <span aria-hidden="true">→</span></button>
       <p class="request-note">Nunca pedimos datos de menores. El correo de una persona adulta o docente solo es necesario para recibir novedades.</p>
       <p class="request-status" data-request-status aria-live="polite"></p>
     </form>
@@ -528,7 +529,8 @@
 <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">↑</button>
 
 <script src="../js/data.js?v=20261208-kerst30"></script>
-<script src="../js/app.js?v=20261208-kerst"></script>
+<script src="../js/app.js?v=20261225-forms"></script>
+<script src="/js/contact-form.js?v=20261225-forms" defer></script>
 
 
 <script src="/js/support-payments.js?v=20260921" defer></script>

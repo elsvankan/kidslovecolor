@@ -1446,6 +1446,11 @@ h4 {
 }
 
 @media (max-width: 520px) {
+  /* Keep the message clear of the fixed back-to-top button. */
+  .request-status {
+    padding-inline-end: 40px;
+  }
+
   .request-copy h2 {
     font-size: clamp(48px, 14vw, 62px);
   }

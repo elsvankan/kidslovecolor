@@ -176,7 +176,7 @@
           有问题、建议或评论？我们很乐意听到您的声音！
           请填写下面的表格，我们会尽快回复。
         </p>
-        <form class="contact-form" data-contact-form data-lang="zh">
+        <form method="post" action="/api/send-message" class="contact-form" data-contact-form data-lang="zh">
           <div class="form-group">
             <label for="name">姓名</label>
             <input type="text" id="name" name="name" required placeholder="您的姓名"/>
@@ -194,7 +194,8 @@
             <textarea id="message" name="message" rows="6" required placeholder="在这里输入您的消息..."></textarea>
           </div>
           <div hidden aria-hidden="true"><label for="website">网站</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"/></div>
-          <button type="submit" class="btn btn-primary">发送消息</button>
+          <noscript>请启用 JavaScript 后再提交表单。</noscript>
+          <button disabled type="submit" class="btn btn-primary">发送消息</button>
           <p class="contact-status" data-contact-status aria-live="polite"></p>
         </form>
         <p class="contact-note">
@@ -206,6 +207,6 @@
   <p>© 2025 KidsLoveColor.com — 免费涂色页供个人使用</p>
 </footer>
 
-<script src="/js/contact-form.js" defer></script>
+<script src="/js/contact-form.js?v=20261225-forms" defer></script>
 </body>
 </html>

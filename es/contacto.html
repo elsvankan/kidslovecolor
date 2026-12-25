@@ -176,7 +176,7 @@
           ¿Tienes una pregunta, sugerencia o comentario? ¡Nos encantaría saber de ti!
           Rellena el formulario a continuación e intentaremos responder lo antes posible.
         </p>
-        <form class="contact-form" data-contact-form data-lang="es">
+        <form method="post" action="/api/send-message" class="contact-form" data-contact-form data-lang="es">
           <div class="form-group">
             <label for="name">Nombre</label>
             <input type="text" id="name" name="name" required placeholder="Tu nombre"/>
@@ -194,7 +194,8 @@
             <textarea id="message" name="message" rows="6" required placeholder="Escribe tu mensaje aquí..."></textarea>
           </div>
           <div hidden aria-hidden="true"><label for="website">Sitio web</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"/></div>
-          <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+          <noscript>Activa JavaScript para enviar este formulario.</noscript>
+          <button disabled type="submit" class="btn btn-primary">Enviar mensaje</button>
           <p class="contact-status" data-contact-status aria-live="polite"></p>
         </form>
         <p class="contact-note">
@@ -206,6 +207,6 @@
   <p>© 2025 KidsLoveColor.com — Dibujos para colorear gratis para uso personal</p>
 </footer>
 
-<script src="/js/contact-form.js" defer></script>
+<script src="/js/contact-form.js?v=20261225-forms" defer></script>
 </body>
 </html>

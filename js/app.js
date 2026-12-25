@@ -257,6 +257,15 @@ const TRANSLATIONS = {
 // INIT
 // -------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
+  // Older cached homepages did not include the shared form script or a
+  // method attribute. Block native GET before loading the new handler.
+  const legacyForm = document.querySelector('[data-coloring-request]:not([method])');
+  if (legacyForm) {
+    legacyForm.addEventListener('submit', event => event.preventDefault());
+    const script = document.createElement('script');
+    script.src = '/js/contact-form.js?v=20261225-forms';
+    document.head.appendChild(script);
+  }
   initializeGridViewFromUrl();
   renderCategories();
   renderCountryFilter();
@@ -265,7 +274,6 @@ document.addEventListener('DOMContentLoaded', () => {
   renderGrid();
   setupModal();
   setupScrollTop();
-  setupColoringRequests();
   updateLangUI();
   setupMobileSearch();
   setupRandomEarthGlobe();
@@ -1180,97 +1188,6 @@ function setupScrollTop() {
     btn.classList.toggle('visible', window.scrollY > 400);
   }, { passive: true });
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-}
-
-// -------------------------------------------------------
-// COLORING PAGE REQUESTS
-// -------------------------------------------------------
-function setupColoringRequests() {
-  const copy = {
-    nl: { sending: 'Even versturen…', success: 'Dank je! Je aanvraag is veilig verstuurd.', error: 'Versturen lukt nu niet. Probeer het later opnieuw.', unavailable: 'Kleurplaten aanvragen is heel even gesloten. We openen het formulier snel weer.', emailRequired: 'Vul het e-mailadres van een ouder of leerkracht in als je op de hoogte wilt blijven.' },
-    en: { sending: 'Sending…', success: 'Thank you! Your request was sent securely.', error: 'We cannot send your request right now. Please try again later.', unavailable: 'Coloring page requests are briefly closed. We will reopen the form soon.', emailRequired: 'Enter a parent or teacher email address if you would like an update.' },
-    fr: { sending: 'Envoi…', success: 'Merci ! Votre demande a été envoyée en toute sécurité.', error: 'Impossible d’envoyer votre demande pour le moment. Réessayez plus tard.', unavailable: 'Les demandes de coloriages sont momentanément fermées. Le formulaire rouvrira bientôt.', emailRequired: 'Indiquez l’adresse e-mail d’un parent ou enseignant pour recevoir des nouvelles.' },
-    es: { sending: 'Enviando…', success: '¡Gracias! Tu solicitud se ha enviado de forma segura.', error: 'No podemos enviar tu solicitud ahora. Inténtalo de nuevo más tarde.', unavailable: 'Las solicitudes están cerradas durante un momento. Volveremos a abrir el formulario pronto.', emailRequired: 'Introduce el correo de una persona adulta o docente si quieres recibir novedades.' },
-    zh: { sending: '正在发送…', success: '谢谢！您的申请已安全发送。', error: '暂时无法发送申请，请稍后再试。', unavailable: '涂色页申请暂时关闭，我们会很快重新开放。', emailRequired: '如需接收进度通知，请填写家长或老师的电子邮箱。' },
-  };
-
-  document.querySelectorAll('[data-coloring-request]').forEach((form) => {
-    const lang = form.dataset.lang || currentLang || 'nl';
-    const labels = copy[lang] || copy.nl;
-    const availabilityStatus = form.querySelector('[data-request-status]');
-    const availabilityButton = form.querySelector('[type="submit"]');
-
-    fetch('/api/send-message', { headers: { Accept: 'application/json' } })
-      .then((response) => response.ok ? response.json() : Promise.reject())
-      .then((data) => {
-        if (!data.available) {
-          if (availabilityButton) availabilityButton.disabled = true;
-          if (availabilityStatus) availabilityStatus.textContent = labels.unavailable;
-        }
-      })
-      .catch(() => {});
-
-    form.addEventListener('input', (event) => {
-      if (event.target === form.elements.email) form.elements.email.setCustomValidity('');
-    });
-
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-
-      const idea = form.elements.idea.value.trim();
-      const email = form.elements.email.value.trim();
-      const notify = form.elements.notify.checked;
-      const status = form.querySelector('[data-request-status]');
-      const button = form.querySelector('[type="submit"]');
-      const originalButtonHtml = button?.innerHTML;
-
-      if (notify && !email) {
-        form.elements.email.setCustomValidity(labels.emailRequired);
-        form.elements.email.reportValidity();
-        return;
-      }
-      form.elements.email.setCustomValidity('');
-
-      if (button) {
-        button.disabled = true;
-        button.textContent = labels.sending;
-      }
-      if (status) status.textContent = labels.sending;
-
-      try {
-        const response = await fetch('/api/send-message', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            type: 'coloring-request',
-            idea,
-            age: form.elements.age.value,
-            difficulty: form.elements.difficulty.value,
-            details: form.elements.details.value.trim(),
-            email: notify ? email : '',
-            notify,
-            website: form.elements.website?.value || '',
-            source: window.location.origin + window.location.pathname + '#kleurplaat-aanvragen',
-          }),
-        });
-        if (!response.ok) throw new Error('send failed');
-
-        form.reset();
-        if (status) status.textContent = labels.success;
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', 'coloring_request_sent', { request_language: lang });
-        }
-      } catch {
-        if (status) status.textContent = labels.error;
-      } finally {
-        if (button) {
-          button.disabled = false;
-          button.innerHTML = originalButtonHtml;
-        }
-      }
-    });
-  });
 }
 
 // -------------------------------------------------------

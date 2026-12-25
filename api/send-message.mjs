@@ -81,16 +81,23 @@ function buildContact(payload) {
   };
 }
 
+// Web3Forms uses a public form ID for submissions from the visitor's browser.
+// Never expose arbitrary environment values, account tokens or server secrets.
+function publicFormId() {
+  const id = process.env.WEB3FORMS_ACCESS_KEY?.trim() || "";
+  return /^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(id) ? id : "";
+}
+
 export default {
   async fetch(request) {
     if (request.method === "GET") {
       return json({
-        available: Boolean(process.env.WEB3FORMS_ACCESS_KEY),
+        available: Boolean(publicFormId()),
       });
     }
 
     if (request.method !== "POST") {
-      return json({ error: "Alleen POST-verzoeken zijn toegestaan." }, 405, { Allow: "POST" });
+      return json({ error: "Alleen POST-verzoeken zijn toegestaan." }, 405, { Allow: "GET, POST" });
     }
 
     const requestUrl = new URL(request.url);
@@ -99,17 +106,18 @@ export default {
       return json({ error: "Ongeldige herkomst." }, 403);
     }
 
-    let payload;
+    let body;
     try {
-      payload = await request.json();
+      body = await request.json();
     } catch {
       return json({ error: "Ongeldig verzoek." }, 400);
     }
 
-    // Bots vullen dit verborgen veld vaak in. Doe alsof het bericht is verwerkt.
-    if (typeof payload?.website === "string" && payload.website.trim()) {
-      return json({ ok: true });
-    }
+    // Older clients regard *any* HTTP 200 as sent. Never acknowledge a legacy
+    // request during a rolling release. Old servers also reject the new envelope.
+    if (body?.action !== "prepare") return json({ error: "Ververs de pagina." }, 409);
+    const payload = body.payload;
+    if (payload?.website) return json({ error: "Ongeldig verzoek." }, 400);
 
     let email;
     try {
@@ -120,41 +128,18 @@ export default {
       return json({ error: "Controleer de ingevulde velden." }, 400);
     }
 
-    const accessKey = process.env.WEB3FORMS_ACCESS_KEY;
-    if (!accessKey) {
-      console.error("De Web3Forms-sleutel voor KidsLoveColor ontbreekt.");
-      return json({ error: "Het formulier is tijdelijk niet beschikbaar." }, 503);
-    }
+    const accessKey = publicFormId();
+    if (!accessKey) return json({ error: "Het formulier is tijdelijk niet beschikbaar." }, 503);
 
-    let formResponse;
-    try {
-      formResponse = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          access_key: accessKey,
-          subject: email.subject,
-          from_name: "KidsLoveColor website",
-          ...(email.replyTo ? { email: email.replyTo } : {}),
-          ...email.fields,
-        }),
-      });
-    } catch (error) {
-      console.error("Web3Forms is niet bereikbaar.", error);
-      return json({ error: "Het bericht kon niet worden verzonden." }, 502);
-    }
-
-    const providerResult = await formResponse.json().catch(() => null);
-    if (!formResponse.ok || providerResult?.success !== true) {
-      console.error("Web3Forms heeft het bericht geweigerd.", {
-        status: formResponse.status,
-        response: providerResult,
-      });
-      return json({ error: "Het bericht kon niet worden verzonden." }, 502);
-    }
-
-    return json({ ok: true });
+    // Preparation only. Browser delivery is confirmed separately by Web3Forms.
+    return json({
+      form: {
+        access_key: accessKey,
+        subject: email.subject,
+        from_name: "KidsLoveColor website",
+        ...(email.replyTo ? { email: email.replyTo } : {}),
+        ...email.fields,
+      },
+    });
   },
 };

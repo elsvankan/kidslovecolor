@@ -75,7 +75,7 @@
        ============================================= -->
   <link rel="stylesheet" href="https://use.typekit.net/ovm7wat.css">
   <link rel="stylesheet" href="css/style.css"/>
-  <link rel="stylesheet" href="css/redesign.css?v=20261113-naamletters"/>
+  <link rel="stylesheet" href="css/redesign.css?v=20261225-forms"/>
 
   <!-- =============================================
        STRUCTURED DATA — Schema.org @graph
@@ -412,7 +412,7 @@
       <h2 id="requestHeading">Mis je iets? Vraag een kleurplaat aan.</h2>
       <p class="request-intro">Vertel ons wat je graag wilt kleuren. We verzamelen de leukste, kindveilige ideeën en nemen ze mee in volgende reeksen.</p>
     </div>
-    <form class="request-form" data-coloring-request data-lang="nl">
+    <form method="post" action="/api/send-message" class="request-form" data-coloring-request data-lang="nl">
       <div class="request-field request-field-wide"><label for="requestIdea">Wat wil je graag kleuren?</label><input id="requestIdea" name="idea" type="text" placeholder="Bijvoorbeeld: een otter die een schelp zoekt" required/></div>
       <div class="request-field"><label for="requestAge">Voor welke leeftijd?</label><select id="requestAge" name="age"><option>3–5 jaar</option><option>6–8 jaar</option><option>9–12 jaar</option><option>Voor verschillende leeftijden</option></select></div>
       <div class="request-field"><label for="requestDifficulty">Hoe moeilijk?</label><select id="requestDifficulty" name="difficulty"><option>Makkelijk</option><option>Gemiddeld</option><option>Uitdagend</option><option>Verras me</option></select></div>
@@ -420,7 +420,8 @@
       <div class="request-field request-field-wide"><label for="requestEmail">E-mailadres van ouder of leerkracht (optioneel)</label><input id="requestEmail" name="email" type="email" autocomplete="email" placeholder="Alleen als je bericht wilt krijgen"/></div>
       <label class="request-consent"><input name="notify" type="checkbox"/> Laat het weten als deze kleurplaat online komt.</label>
       <div hidden aria-hidden="true"><label for="requestWebsite">Website</label><input id="requestWebsite" name="website" type="text" tabindex="-1" autocomplete="off"/></div>
-      <button class="request-submit" type="submit">Verstuur mijn aanvraag <span aria-hidden="true">→</span></button>
+      <noscript>Zet JavaScript aan om dit formulier te versturen.</noscript>
+      <button disabled class="request-submit" type="submit">Verstuur mijn aanvraag <span aria-hidden="true">→</span></button>
       <p class="request-note">We vragen nooit gegevens van je kind. Een e-mailadres van een ouder of leerkracht is alleen nodig als je op de hoogte wilt blijven.</p>
       <p class="request-status" data-request-status aria-live="polite"></p>
     </form>
@@ -579,7 +580,8 @@
      SCRIPTS
      ============================================= -->
 <script src="js/data.js?v=20261208-kerst30"></script>
-<script src="js/app.js?v=20261208-kleurtafel"></script>
+<script src="js/app.js?v=20261225-forms"></script>
+<script src="/js/contact-form.js?v=20261225-forms" defer></script>
 
 
 <script src="/js/support-payments.js?v=20260921" defer></script>

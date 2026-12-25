@@ -176,7 +176,7 @@
           Heb je een vraag, suggestie of opmerking? We horen graag van je!
           Vul het onderstaande formulier in en we proberen zo snel mogelijk te reageren.
         </p>
-        <form class="contact-form" data-contact-form data-lang="nl">
+        <form method="post" action="/api/send-message" class="contact-form" data-contact-form data-lang="nl">
           <div class="form-group">
             <label for="name">Naam</label>
             <input type="text" id="name" name="name" required placeholder="Je naam"/>
@@ -194,7 +194,8 @@
             <textarea id="message" name="message" rows="6" required placeholder="Typ je bericht hier..."></textarea>
           </div>
           <div hidden aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"/></div>
-          <button type="submit" class="btn btn-primary">Versturen</button>
+          <noscript>Zet JavaScript aan om dit formulier te versturen.</noscript>
+          <button disabled type="submit" class="btn btn-primary">Versturen</button>
           <p class="contact-status" data-contact-status aria-live="polite"></p>
         </form>
         <p class="contact-note">
@@ -206,6 +207,6 @@
   <p>© 2025 KidsLoveColor.com — Gratis kleurplaten voor persoonlijk gebruik</p>
 </footer>
 
-<script src="/js/contact-form.js" defer></script>
+<script src="/js/contact-form.js?v=20261225-forms" defer></script>
 </body>
 </html>
