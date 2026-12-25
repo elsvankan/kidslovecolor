@@ -86,6 +86,7 @@ const TRANSLATIONS = {
     no_results_title:   'Geen kleurplaten gevonden',
     no_results_text:    'Probeer een andere zoekterm of selecteer een andere categorie.',
     result_count:       '{n} gratis kleurplaten',
+    result_count_one:   '1 gratis kleurplaat',
     free_label:         '100% Gratis',
     ad_label:           'Advertentie',
     license_note:       'Gratis voor persoonlijk gebruik',
@@ -122,6 +123,7 @@ const TRANSLATIONS = {
     no_results_title:   'No coloring pages found',
     no_results_text:    'Try a different search term or select another category.',
     result_count:       '{n} free coloring pages',
+    result_count_one:   '1 free coloring page',
     free_label:         '100% Free',
     ad_label:           'Advertisement',
     license_note:       'Free for personal use',
@@ -158,6 +160,7 @@ const TRANSLATIONS = {
     no_results_title:   'Aucune page à colorier trouvée',
     no_results_text:    'Essayez un autre terme de recherche ou sélectionnez une autre catégorie.',
     result_count:       '{n} pages à colorier gratuites',
+    result_count_one:   '1 page à colorier gratuite',
     free_label:         '100% Gratuit',
     ad_label:           'Publicité',
     license_note:       'Gratuit pour usage personnel',
@@ -194,6 +197,7 @@ const TRANSLATIONS = {
     no_results_title:   'No se encontraron páginas para colorear',
     no_results_text:    'Prueba con un término de búsqueda diferente o selecciona otra categoría.',
     result_count:       '{n} páginas para colorear gratis',
+    result_count_one:   '1 página para colorear gratis',
     free_label:         '100% Gratis',
     ad_label:           'Publicidad',
     license_note:       'Gratis para uso personal',
@@ -230,6 +234,7 @@ const TRANSLATIONS = {
     no_results_title:   '未找到涂色页',
     no_results_text:    '请尝试其他搜索词或选择其他类别。',
     result_count:       '{n} 张免费涂色页',
+    result_count_one:   '1 张免费涂色页',
     free_label:         '100% 免费',
     ad_label:           '广告',
     license_note:       '免费供个人使用',
@@ -699,7 +704,7 @@ function getGridColorings() {
 
   const items = COLORINGS.filter(item => item.category !== 'actualiteiten' && !item.hidden
     && (newestFirst || itemMatchesCategory(item, activeCategory)));
-  if (newestFirst) {
+  if (newestFirst || activeCategory === 'op-verzoek') {
     items.sort((a, b) => b.id - a.id);
     return isNew ? items.slice(0, 24) : items;
   }
@@ -764,7 +769,9 @@ function renderGrid() {
 
   if (counter) {
     counter.hidden = isDefaultHomepage;
-    counter.textContent = t('result_count').replace('{n}', filtered.length);
+    counter.textContent = filtered.length === 1
+      ? t('result_count_one')
+      : t('result_count').replace('{n}', filtered.length);
   }
 
   if (filtered.length === 0) {

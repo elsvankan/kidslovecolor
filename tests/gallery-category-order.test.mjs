@@ -114,3 +114,19 @@ test('A category includes its primary records and explicitly tagged records once
   assert.equal(gallery.ids().length, expected.length);
   assert.ok(gallery.run("getGridColorings().some(item => item.slug === 'bicycle-repair-workshop')"));
 });
+
+test('Requested pages are newest first, available in the original theme, and linked from the request section', () => {
+  const view = openGallery('op-verzoek', 0);
+  const requested = Array.from(view.run("COLORINGS.filter(item => !item.hidden && item.category !== 'actualiteiten' && item.collections?.includes('op-verzoek')).map(item => item.id).sort((a,b) => b-a)"));
+  assert.ok(requested.length > 0);
+  assert.deepEqual(view.ids(), requested);
+  const firstFort = view.run("COLORINGS.find(item => item.slug === 'met-zn-vieren-een-hut-bouwen').id");
+  assert.ok(requested.includes(firstFort));
+  assert.ok(openGallery('cozy', 0).ids().includes(firstFort));
+  for (const language of ['nl','en','fr','es','zh']) {
+    const prefix = language === 'nl' ? '/' : '/' + language + '/';
+    const html = fs.readFileSync(new URL('..' + prefix + 'index.html', import.meta.url), 'utf8');
+    assert.ok(html.includes('href="' + prefix + '?cat=op-verzoek#main"'));
+    assert.ok(view.run("CATEGORIES['op-verzoek']." + language + ".h2"));
+  }
+});

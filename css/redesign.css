@@ -1321,6 +1321,17 @@ h4 {
   max-width: 470px;
 }
 
+.request-gallery-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 0;
+  color: #85405e;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .request-form {
   background: var(--klc-white, #fff);
   border: 1px solid var(--klc-line, #ded4dc);
