@@ -42,7 +42,7 @@ h4 {
   color: #503c62;
   display: flex;
   font-size: clamp(12px, 1.6vw, 14px);
-  font-weight: 650;
+  font-weight: 500;
   gap: 6px 16px;
   flex-wrap: wrap;
   line-height: 1.4;
@@ -53,7 +53,7 @@ h4 {
 .support-strip p {
   margin: 0;
   flex: 0 1 auto;
-  max-width: min(100%, 62rem);
+  max-width: min(calc(100% - 180px), 70rem);
   text-wrap: balance;
 }
 

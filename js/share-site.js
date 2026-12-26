@@ -16,7 +16,7 @@
   const title = native ? button.dataset.share : button.dataset.copy;
   label.textContent = title;
   // Only the anniversary sentence is temporary. Keep the invitation evergreen.
-  strip.querySelector('[data-anniversary]').hidden = Date.now() >= Date.UTC(2027, 0, 27);
+  strip.querySelector('[data-anniversary]').hidden = Date.now() >= Date.UTC(2027, 1, 1);
   strip.hidden = false;
 
   let reset;
