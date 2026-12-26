@@ -34,6 +34,8 @@ h4 {
   display: none !important;
 }
 
+.support-strip[hidden] { display: none; }
+
 .support-strip {
   align-items: center;
   background: var(--klc-lavender);
@@ -41,35 +43,66 @@ h4 {
   display: flex;
   font-size: clamp(12px, 1.6vw, 14px);
   font-weight: 650;
-  gap: 8px 16px;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+  line-height: 1.4;
   justify-content: center;
   padding: 5px 18px;
 }
 
 .support-strip p {
   margin: 0;
+  flex: 0 1 auto;
+  max-width: min(100%, 62rem);
+  text-wrap: balance;
 }
 
-.support-strip a {
+.support-strip button {
   align-items: center;
   background: #5d4673;
   border-radius: 999px;
   color: var(--klc-white);
   display: inline-flex;
+  gap: 7px;
+  font: inherit;
   flex-shrink: 0;
   font-weight: 800;
   min-height: 38px;
   padding: 0 16px;
 }
 
-.support-strip a:hover,
-.support-strip a:focus-visible {
+.support-strip button:hover,
+.support-strip button:focus-visible {
   background: #493559;
 }
 
-.support-strip a:focus-visible {
+.support-strip button:focus-visible {
   outline: 2px solid #493559;
   outline-offset: 2px;
+}
+
+.support-strip label {
+  flex-basis: 100%;
+  text-align: center;
+}
+
+.support-strip input {
+  display: block;
+  width: min(100%, 42rem);
+  margin: 4px auto;
+  font-size: 16px;
+  padding: 6px;
+}
+
+@media (max-width: 1000px) {
+  .support-strip { gap: 6px 10px; padding: 7px 12px; }
+  .support-strip p { flex: 0 1 auto; max-width: calc(100% - 166px); }
+  .support-strip button { min-height: 44px; padding: 0 12px; }
+}
+
+@media (max-width: 520px) {
+  .support-strip p { flex: 1 1 45%; max-width: none; }
+  .support-strip button svg { display: none; }
 }
 
 .site-header {

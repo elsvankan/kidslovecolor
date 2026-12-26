@@ -35,7 +35,7 @@
   <meta property="og:site_name"         content="KidsLoveColor"/>
   <meta property="og:title"             content="Free Coloring Pages for Kids – Print &amp; Download | KidsLoveColor"/>
   <meta property="og:description"       content="Free printable coloring pages for kids: animals, vehicles, princesses, seasons and more. Download or print instantly — 100% free!"/>
-  <meta property="og:image"             content="https://kidslovecolor.com/img/og-image-en.png"/>
+  <meta property="og:image"             content="https://www.kidslovecolor.com/img/og-image-en.png"/>
   <meta property="og:image:width"       content="1200"/>
   <meta property="og:image:height"      content="630"/>
   <meta property="og:image:alt"         content="KidsLoveColor – Free Coloring Pages for Kids"/>
@@ -51,7 +51,7 @@
   <meta name="twitter:card"        content="summary_large_image"/>
   <meta name="twitter:title"       content="Free Coloring Pages for Kids | KidsLoveColor"/>
   <meta name="twitter:description" content="Free printable coloring pages for kids: animals, vehicles, princesses and more. Download or print instantly!"/>
-  <meta name="twitter:image"       content="https://kidslovecolor.com/img/og-image-en.png"/>
+  <meta name="twitter:image"       content="https://www.kidslovecolor.com/img/og-image-en.png"/>
   <meta name="twitter:image:alt"   content="KidsLoveColor – Free Coloring Pages for Kids"/>
 
   <!-- =============================================
@@ -73,7 +73,8 @@
        ============================================= -->
   <link rel="stylesheet" href="https://use.typekit.net/ovm7wat.css">
   <link rel="stylesheet" href="../css/style.css?v=2"/>
-  <link rel="stylesheet" href="../css/redesign.css?v=20261225-verzoek"/>
+  <link rel="stylesheet" href="../css/redesign.css?v=20261226-share"/>
+  <script defer src="/js/share-site.js?v=1"></script>
 
   <!-- =============================================
        GOOGLE ADSENSE
@@ -179,9 +180,14 @@
 <!-- =============================================
      HEADER
      ============================================= -->
-<div class="support-strip">
-  <p>Help keep KidsLoveColor free and ad-free.</p>
-  <a href="#donatie-opties">Donate</a>
+<div class="support-strip" data-share-site hidden>
+  <p><span data-anniversary hidden>Our site is six months old!</span> We’re so glad you’re here. Will you share it with one friend who loves coloring?</p>
+  <button type="button" data-share="Share site" data-copy="Copy link" data-copied="Link copied!" data-message="Thought you might like this! Free coloring pages to choose from and print, with no ads.">
+    <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2"/></svg>
+    <span>Share site</span>
+  </button>
+  <span class="sr-only" role="status"></span>
+  <label hidden>Copy this link to share<input type="text" readonly></label>
 </div>
 
 <header class="site-header" role="banner">

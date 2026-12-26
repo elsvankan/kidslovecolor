@@ -37,7 +37,7 @@
   <meta property="og:site_name"         content="KidsLoveColor"/>
   <meta property="og:title"             content="Gratis Kleurplaten voor Kinderen – Print &amp; Download | KidsLoveColor"/>
   <meta property="og:description"       content="Gratis printbare kleurplaten voor kinderen: dieren, voertuigen, prinsessen, seizoenen en meer. Direct downloaden of afdrukken!"/>
-  <meta property="og:image"             content="https://kidslovecolor.com/img/og-image.png"/>
+  <meta property="og:image"             content="https://www.kidslovecolor.com/img/og-image.png"/>
   <meta property="og:image:width"       content="1200"/>
   <meta property="og:image:height"      content="630"/>
   <meta property="og:image:alt"         content="KidsLoveColor – Gratis Kleurplaten voor Kinderen"/>
@@ -53,7 +53,7 @@
   <meta name="twitter:card"        content="summary_large_image"/>
   <meta name="twitter:title"       content="Gratis Kleurplaten voor Kinderen | KidsLoveColor"/>
   <meta name="twitter:description" content="Gratis printbare kleurplaten voor kinderen: dieren, voertuigen, prinsessen en meer. Direct downloaden of afdrukken!"/>
-  <meta name="twitter:image"       content="https://kidslovecolor.com/img/og-image.png"/>
+  <meta name="twitter:image"       content="https://www.kidslovecolor.com/img/og-image.png"/>
   <meta name="twitter:image:alt"   content="KidsLoveColor – Gratis Kleurplaten voor Kinderen"/>
 
   <!-- =============================================
@@ -75,7 +75,8 @@
        ============================================= -->
   <link rel="stylesheet" href="https://use.typekit.net/ovm7wat.css">
   <link rel="stylesheet" href="css/style.css"/>
-  <link rel="stylesheet" href="css/redesign.css?v=20261225-verzoek"/>
+  <link rel="stylesheet" href="css/redesign.css?v=20261226-share"/>
+  <script defer src="/js/share-site.js?v=1"></script>
 
   <!-- =============================================
        STRUCTURED DATA — Schema.org @graph
@@ -180,9 +181,14 @@
 <!-- =============================================
      HEADER
      ============================================= -->
-<div class="support-strip">
-  <p>Help KidsLoveColor gratis en reclamevrij te houden.</p>
-  <a href="#donatie-opties">Doneer</a>
+<div class="support-strip" data-share-site hidden>
+  <p><span data-anniversary hidden>We zijn pas een half jaar online.</span> Wat fijn dat je er bent! Deel je onze site met één andere kleurliefhebber?</p>
+  <button type="button" data-share="Deel de site" data-copy="Kopieer link" data-copied="Link gekopieerd!" data-message="Iets voor jou? Hier kun je gratis kleurplaten uitzoeken en printen, zonder reclame.">
+    <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2"/></svg>
+    <span>Deel de site</span>
+  </button>
+  <span class="sr-only" role="status"></span>
+  <label hidden>Kopieer deze link om te delen<input type="text" readonly></label>
 </div>
 
 <header class="site-header" role="banner">
