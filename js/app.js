@@ -314,11 +314,17 @@ document.addEventListener('DOMContentLoaded', () => {
 // -------------------------------------------------------
 // HOMEPAGE CATEGORY PREVIEWS
 // -------------------------------------------------------
-function getHomepageCategoryPreviews(newestItems) {
+function getHomepageCategoryPreviews(items) {
+  const usedImages = new Set();
   return Object.entries(CATEGORIES).flatMap(([key, category]) => {
     if (key === 'all' || key === 'nieuw' || key === 'actualiteiten') return [];
-    const item = newestItems.find(item => itemMatchesCategory(item, key));
-    if (!item) return [];
+    const matches = items.filter(item => itemMatchesCategory(item, key));
+    if (!matches.length) return [];
+    // Keep small, overlapping categories visible even if every image is already in use.
+    const unused = matches.filter(item => !usedImages.has(item.img));
+    const pool = unused.length ? unused : matches;
+    const item = pool[Math.floor(Math.random() * pool.length)];
+    usedImages.add(item.img);
     return [{
       key,
       item,
@@ -329,7 +335,7 @@ function getHomepageCategoryPreviews(newestItems) {
   });
 }
 
-function updateHomepageCategories(isHomepage, newestItems) {
+function updateHomepageCategories(isHomepage, items) {
   const christmas = document.getElementById('homeChristmas');
   if (christmas) christmas.hidden = !isHomepage;
   const section = document.getElementById('categorieen');
@@ -338,7 +344,7 @@ function updateHomepageCategories(isHomepage, newestItems) {
 
   const grid = document.getElementById('homeCategoryGrid');
   if (!isHomepage || !grid || grid.childElementCount) return;
-  for (const { item, label, href } of getHomepageCategoryPreviews(newestItems)) {
+  for (const { item, label, href } of getHomepageCategoryPreviews(items)) {
     const link = document.createElement('a');
     link.className = 'home-category-card';
     link.href = href;

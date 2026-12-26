@@ -64,20 +64,44 @@ test('Nieuw still shows the 24 newest public coloring pages', () => {
   assert.deepEqual(gallery.ids(), expected);
 });
 
-test('The homepage shows the real newest items and previews the newest visible member of each category', () => {
+test('Homepage previews vary by category without changing the newest grid or destination links', () => {
   const gallery = openGallery('all', 0);
   gallery.run('gridHasExpanded = false; renderGrid();');
   const expected = Array.from(gallery.run('getGridColorings().slice(0, 8).map(item => item.id)'));
   assert.deepEqual(gallery.ids(), expected);
 
-  const cards = JSON.parse(gallery.run('JSON.stringify(getHomepageCategoryPreviews(getGridColorings()))'));
-  const princesses = cards.find(({href}) => href === '/prinsessen');
-  const latestPrincess = gallery.run("getGridColorings().find(item => item.category === 'prinsessen').id");
-  assert.equal(princesses.item.id, latestPrincess);
-  const surprise = cards.find(({href}) => href.includes('cat=surprise_minipoppen'));
-  const latestDoll = gallery.run("getGridColorings().find(item => item.category === 'surprise_minipoppen' || item.collections?.includes('surprise_minipoppen')).id");
-  assert.equal(surprise.item.id, latestDoll);
-  assert.ok(cards.every(({item}) => !item.hidden && item.category !== 'actualiteiten'));
+  const previews = () => JSON.parse(gallery.run('JSON.stringify(getHomepageCategoryPreviews(getGridColorings()))'));
+  const first = previews();
+  gallery.useRandom(0.999);
+  const second = previews();
+  assert.deepEqual(first.map(c => c.href), second.map(c => c.href));
+  assert.ok(first.some(c => c.href === '/prinsessen'));
+  assert.ok(first.some(c => c.href.includes('cat=surprise_minipoppen')));
+  assert.ok(first.some(c => c.key === 'op-verzoek'));
+  assert.notDeepEqual(first.map(c => c.item.id), second.map(c => c.item.id));
+  for (const {key, item} of [...first, ...second]) {
+    assert.ok(!item.hidden && item.category !== 'actualiteiten');
+    assert.ok(item.category === key || item.collections?.includes(key));
+  }
+  gallery.run('renderGrid()');
+  assert.deepEqual(gallery.ids(), expected);
+});
+
+test('Category cards prefer unused images but keep a shared image if it is the only choice', () => {
+  const gallery = openGallery('all', 0);
+  const previewIds = items => JSON.parse(gallery.run(
+    `JSON.stringify(getHomepageCategoryPreviews(${JSON.stringify(items)}).map(c => [c.key, c.item.id]))`
+  ));
+  const shared = {id: 1, img: 'shared.jpg', category: 'dieren', collections: ['oceaan']};
+  const other = {id: 2, img: 'other.jpg', category: 'oceaan'};
+  assert.deepEqual(previewIds([shared, other]), [['dieren', 1], ['oceaan', 2]]);
+  assert.deepEqual(previewIds([shared]), [['dieren', 1], ['oceaan', 1]]);
+  assert.deepEqual(previewIds([]), []);
+  const animals = [3, 2, 1].map(id => ({id, img: id + '.jpg', category: 'dieren'}));
+  gallery.useRandom(0.5);
+  assert.deepEqual(previewIds(animals), [['dieren', 2]]);
+  gallery.useRandom(0.999);
+  assert.deepEqual(previewIds(animals), [['dieren', 1]]);
 });
 
 test('Letter pages stay in A–Z order across visits, with the counting page at the end', () => {
