@@ -402,7 +402,7 @@ h4 {
 
 .earth-teaser-paper-dolphin {
   left: 0;
-  top: 8%;
+  top: 0;
   transform: rotate(-7deg);
 }
 
@@ -442,17 +442,16 @@ h4 {
 .earth-teaser-edition {
   background: #f3dce5;
   border: 1px solid rgba(36, 58, 60, 0.12);
-  bottom: 5%;
+  bottom: 0;
   color: #243a3c;
   display: flex;
   flex-direction: column;
-  left: 16%;
-  min-height: 205px;
-  padding: 24px;
+  left: 5%;
+  padding: 16px 20px;
   position: absolute;
   transform: rotate(-2deg);
   transition: box-shadow 180ms ease, transform 180ms ease;
-  width: clamp(220px, 21vw, 310px);
+  width: min(48%, 330px);
   z-index: 4;
 }
 
@@ -471,10 +470,10 @@ h4 {
 
 .earth-teaser-edition > strong {
   font-family: var(--klc-display);
-  font-size: clamp(30px, 2.7vw, 43px);
+  font-size: clamp(24px, 2vw, 30px);
   font-weight: 500;
-  line-height: 0.95;
-  margin: 22px 0;
+  line-height: 1;
+  margin: 12px 0;
 }
 
 .earth-teaser-edition > span {
@@ -1250,7 +1249,11 @@ h4 {
 
   .earth-teaser-visual {
     margin-top: 10px;
-    min-height: 500px;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 26px 8%;
   }
 
   .earth-teaser-globe {
@@ -1262,17 +1265,14 @@ h4 {
 
   .earth-teaser-paper {
     padding: 8px 8px 11px;
-    width: 148px;
-  }
-
-  .earth-teaser-paper-dolphin {
-    left: -3px;
-    top: 0;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .earth-teaser-paper-space {
-    bottom: 0;
-    right: -4px;
+    margin-top: 42px;
   }
 
   .earth-teaser-paper strong {
@@ -1281,11 +1281,11 @@ h4 {
   }
 
   .earth-teaser-edition {
-    bottom: 100px;
-    left: 18%;
-    min-height: 178px;
-    padding: 18px;
-    width: 210px;
+    position: relative;
+    grid-column: 1 / -1;
+    justify-self: center;
+    inset: auto;
+    width: min(94%, 310px);
   }
 
   .earth-teaser-edition > strong {

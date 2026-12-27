@@ -6,6 +6,186 @@
  */
 const WORLD_STORY_EDITIONS = [
 {
+  "published": "2026-12-27",
+  "stories": [
+    {
+      "slug": "glazen-huis-in-arnhem",
+      "icon": "🎙️",
+      "coloringSlug": "glazen-huis-in-arnhem",
+      "title": "125 kilometer en één druk op de knop",
+      "location": "Arnhem · Nederland",
+      "reportedDate": "24 december 2026",
+      "theme": "Radio en elkaar helpen",
+      "intro": "Jens van 10 rende elke dag een kilometer voor kinderen met brandwonden. Op kerstavond mocht hij in Arnhem de eindstand van Serious Request onthullen.",
+      "body": "Op 22 augustus liep Jens zijn eerste kilometer. De volgende dag liep hij er weer één. Zo ging hij door tot en met 24 december. Mensen gaven geld om hem aan te moedigen. Na 125 kilometer was zijn actie klaar.\n\nIntussen maakten drie dj’s in het Glazen Huis in Arnhem een week lang dag en nacht radio. Bij deze actie van 3FM, Serious Request, konden luisteraars geld geven en een liedje aanvragen.\n\nToen drukte Jens op de knop. Alle acties samen brachten ruim 18,6 miljoen euro op! De Nederlandse Brandwonden Stichting wil daarmee in Beverwijk een nieuw behandelcentrum bouwen waar ouders bij hun kind kunnen blijven.",
+      "facts": [
+        "Jens liep 125 dagen achter elkaar.",
+        "Van 18 tot en met 24 december was er dag en nacht radio.",
+        "De dj’s sliepen om de beurt."
+      ],
+      "question": "Als je met je klas een radioactie mocht bedenken, waarvoor zou je geld inzamelen en hoe zou je luisteraars laten meedoen?",
+      "referenceCredit": "ANP / NOS · foto ter referentie",
+      "sources": [
+        {
+          "label": "NOS · Jens onthult de opbrengst",
+          "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting"
+        },
+        {
+          "label": "NOS Jeugdjournaal · 125 kilometer voor het goede doel",
+          "url": "https://jeugdjournaal.nl/l/2645257"
+        },
+        {
+          "label": "NPO 3FM · de uitzending uit Arnhem",
+          "url": "https://www.npo3fm.nl/uitzendingen/3fm-serious-request/01a2367c-0b5e-72b4-b500-ace3afef5893/2026-12-24-3fm-serious-request"
+        }
+      ],
+      "referenceUrl": "https://images.cdn.nos.nl/3/2/E/A/1/V/PjXWvvsQMYLQAM1F3Zd63zh9b65PJFF4K3VGrjc/590x506x2544x1431-1024x576.webp",
+      "sourceUrl": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting",
+      "sourceLabel": "NOS · Jens onthult de opbrengst"
+    },
+    {
+      "slug": "maskergors-in-breukelen",
+      "icon": "🐦",
+      "coloringSlug": "maskergors-in-breukelen",
+      "title": "Eén vogeltje, een heleboel klanten",
+      "location": "Breukelen · Nederland",
+      "reportedDate": "24 december 2026",
+      "theme": "Dieren en natuur",
+      "intro": "Een zeldzame vogel zat voor het huis van Gijs en Jasmijn. Wat konden ze doen voor al die verkleumde vogelaars?",
+      "body": "Een mus? Nieck van 16 keek nog eens. Tijdens een fietstocht door Breukelen op 21 december zag hij een bruin vogeltje met een wit streepje bij zijn snavel en witte veren in zijn staart. Nieck haalde zijn camera en zette de foto’s online.\n\nHij had een maskergors ontdekt! Die brengt de winter normaal in Azië door. Zo’n vogel die ver buiten zijn gewone gebied belandt, noemen vogelaars een dwaalgast.\n\nUit heel Nederland kwamen mensen kijken. De vogel zat in een boom voor het huis van Gijs en Jasmijn. Gijs verkocht koffie en chocolademelk aan de vogelaars. En Jasmijn? Die verkocht cake die ze samen met haar moeder had gebakken.",
+      "facts": [
+        "Nieck was 16 toen hij de maskergors ontdekte.",
+        "De maskergors overwintert meestal in Azië.",
+        "Op 24 december was deze ene vogel al meer dan 450 keer gemeld."
+      ],
+      "question": "Stel dat jij een onbekende vogel ziet. Hoe zou je hem beschrijven aan iemand die er niet bij was?",
+      "referenceCredit": "Nieck Rietveld / NOS · foto ter referentie",
+      "sources": [
+        {
+          "label": "NOS · Nieck ontdekt een maskergors",
+          "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen"
+        },
+        {
+          "label": "NOS Jeugdjournaal · Gijs en Jasmijn verkopen lekkers",
+          "url": "https://jeugdjournaal.nl/l/2645265"
+        },
+        {
+          "label": "Shanghai Birding · soortkenmerken (niet in Breukelen)",
+          "url": "https://www.shanghaibirding.com/birds-of-china/black-faced-bunting/"
+        }
+      ],
+      "referenceUrl": "https://images.cdn.nos.nl/5/D/9/y/Q/n/d3rpQdj9iS4MwkW68SyQpqMeeoyzYN1msocDEsc/55x0x888x666-480x360.webp",
+      "sourceUrl": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen",
+      "sourceLabel": "NOS · Nieck ontdekt een maskergors"
+    },
+    {
+      "slug": "kerstboom-van-rockefeller-center",
+      "icon": "🎄",
+      "coloringSlug": "kerstboom-van-rockefeller-center",
+      "title": "Een hele dag licht in New York",
+      "location": "New York · Verenigde Staten",
+      "reportedDate": "25 december 2026",
+      "theme": "Feest en hergebruik",
+      "intro": "Ook om drie uur ’s nachts brandden op eerste kerstdag de lampjes van de grote kerstboom bij het Rockefeller Center.",
+      "body": "Wie in New York om drie uur ’s nachts langs de beroemde kerstboom wandelt, ziet meestal een donkere spar. De lichtjes gaan normaal om één uur uit en om vijf uur weer aan. Op 25 december mochten ze de hele nacht aanblijven.\n\nDe spar groeide in West Edmeston, in de staat New York. Nu staat hij tussen de wolkenkrabbers van Manhattan. Kijk eens naar de piek. Vanuit het midden steken er lange en korte punten naar alle kanten uit.\n\nEn als de lichtjes er straks af zijn? Dan krijgt de boom nog een taak. Van de stam worden planken gezaagd waarmee de organisatie Habitat for Humanity huizen helpt bouwen.",
+      "facts": [
+        "De spar is ongeveer 23 meter hoog.",
+        "Tussen de takken hangen meer dan 50.000 ledlampjes.",
+        "Op 25 december brandden ze 24 uur lang."
+      ],
+      "question": "Wat zou jij voor je buurt willen maken van het hout van zo’n grote boom?",
+      "referenceCredit": "Rockefeller Center · 2026 / AP · Vincent Alban",
+      "sources": [
+        {
+          "label": "Rockefeller Center · de kerstboom en de lichtjes",
+          "url": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top"
+        },
+        {
+          "label": "Central Park · Rockefeller Center",
+          "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/?occ_dtstart=2026-12-25T00%3A00"
+        },
+        {
+          "label": "AP · Vincent Alban",
+          "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4"
+        }
+      ],
+      "referenceUrl": "https://curator-assets.b-cdn.net/3cf40804-59df-428e-8342-cc4cad92a33a/397168973.jpg",
+      "sourceUrl": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top",
+      "sourceLabel": "Rockefeller Center · de kerstboom en de lichtjes"
+    },
+    {
+      "slug": "zeilrace-van-sydney-naar-hobart",
+      "icon": "⛵",
+      "coloringSlug": "zeilrace-van-sydney-naar-hobart",
+      "title": "91 zeilboten en vier startlijnen",
+      "location": "Sydney · Australië",
+      "reportedDate": "26 december 2026",
+      "theme": "Zeilen en samenwerken",
+      "intro": "Op tweede kerstdag vertrokken 91 zeilboten uit Sydney voor een race naar Hobart.",
+      "body": "Boem! Nog even wachten. Boem! Nog steeds niet. Pas bij de derde knal van een klein kanon mochten de zeilers in de haven van Sydney van start. Verdeeld over vier startlijnen hadden de grote en kleine boten de ruimte.\n\nDe Tribeca Loyal voer als eerste de haven uit. De zeilers volgen de oostkust van Australië. Dan steken ze een stuk zee over naar het eiland Tasmanië. Voor de finish in Hobart moeten ze ook nog een rivier op.\n\nStel je voor dat je die hele tocht met z’n tweeën maakt. Op vijftien boten is dat zo. Samen moeten de zeilers sturen, de zeilen bijstellen en de weg vinden.",
+      "facts": [
+        "De route is ongeveer 1.163 kilometer lang.",
+        "Bij de eerste race in 1945 deden negen boten mee.",
+        "Twee gele boeien geven de finishlijn aan."
+      ],
+      "question": "Hoe zou jij met je zeilmaatje de taken verdelen als jullie allebei moe worden?",
+      "referenceCredit": "CYCATV · foto ter referentie",
+      "sources": [
+        {
+          "label": "Pulse Tasmania · de start in Sydney",
+          "url": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/"
+        },
+        {
+          "label": "ABC News · zo werkt de zeilrace",
+          "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+        },
+        {
+          "label": "Sydney Hobart · CYCA",
+          "url": "https://www.rolexsydneyhobart.com/race/2026/news/day-1/about-the-start-brief-update/"
+        }
+      ],
+      "referenceUrl": "https://images.pulsetasmania.com.au/uploads/vb8t689r9e37kk2_aolrf.jpg",
+      "sourceUrl": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/",
+      "sourceLabel": "Pulse Tasmania · de start in Sydney"
+    },
+    {
+      "slug": "capibaras-in-een-yuzubad",
+      "icon": "🍋",
+      "coloringSlug": "capibaras-in-een-yuzubad",
+      "title": "Capibara’s in een bad vol yuzu",
+      "location": "Itō · Japan",
+      "reportedDate": "22 december 2026",
+      "theme": "Dieren en wintertradities",
+      "intro": "In een Japanse dierentuin ging een hele familie capibara’s in bad met fruit.",
+      "body": "Op 22 december zaten de capibara’s in de dierentuin van Itō dicht tegen elkaar in een warm buitenbad. Tussen hun neuzen dobberden gele vruchten. Eentje lag zelfs boven op de kop van een capibara!\n\nZo’n vrucht heet een yuzu en is familie van de citroen. In Japan nemen sommige mensen op de kortste dag van het jaar een bad met deze geurige vruchten. Sinds 1996 doen de capibara’s in Itō mee.\n\nHoe wisten de verzorgers dat deze grote knaagdieren van warm water houden? Dat ontdekten ze bij toeval. Tijdens het schoonmaken zagen ze de dieren met hun pootjes en billen in de warme plassen zitten.",
+      "facts": [
+        "In het bad dreef zo’n 15 kilo fruit uit de buurt.",
+        "Het water was ongeveer 40 °C.",
+        "De dierentuin viert 30 jaar yuzubaden."
+      ],
+      "question": "Waaraan zou jij kunnen merken of een capibara het fijn vindt in bad?",
+      "referenceCredit": "Izu Shaboten Zoo · foto ter referentie",
+      "sources": [
+        {
+          "label": "TV Shizuoka · de capibara’s in bad",
+          "url": "https://www.sut-tv.com/news/single/index.php?id=40574"
+        },
+        {
+          "label": "Izu Shaboten Zoo · 30 jaar yuzubaden",
+          "url": "https://shaboten.co.jp/press/7656/"
+        },
+        {
+          "label": "Izu Shaboten Zoo · de eerste warme plassen",
+          "url": "https://izushaboten.com/en/kapiroten/"
+        }
+      ],
+      "referenceUrl": "https://shaboten.co.jp/wp/wp-content/uploads/2026/12/yuzu_DSC0703-1024x683.jpg",
+      "sourceUrl": "https://www.sut-tv.com/news/single/index.php?id=40574",
+      "sourceLabel": "TV Shizuoka · de capibara’s in bad"
+    }
+  ]
+},
+{
   "published": "2026-12-07",
   "stories": [
     {

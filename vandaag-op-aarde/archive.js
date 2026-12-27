@@ -167,7 +167,7 @@
             </div>
             <h3>${escapeHtml(story.title)}</h3>
             <p class="earth-lead">${escapeHtml(story.intro)}</p>
-            <p>${escapeHtml(story.body)}</p>
+            ${story.body.split(/\n\s*\n/).map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}
             <div class="earth-facts">
               <h4>${escapeHtml(ui.factsTitle)}</h4>
               <ul>${(story.facts || []).map((fact) => `<li>${escapeHtml(fact)}</li>`).join('')}</ul>

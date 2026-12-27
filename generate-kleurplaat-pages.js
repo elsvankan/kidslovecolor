@@ -76,7 +76,8 @@ function renderDetail(page, language = 'nl') {
   const categoryName = themeKey ? THEMES[themeKey].copy[language].label
     : rescueCollection ? 'Mini Reddingshelden' : categoryNames[category] || category;
   const categoryQuery = rescueCollection ? 'mini_reddingshelden' : category;
-  const categoryHref = themeKey ? THEMES[themeKey].paths[language] : `/?cat=${categoryQuery}${letterStyle ? '&stijl=' + letterStyle + '#main' : ''}`;
+  const newsEdition = category === 'actualiteiten' && nl.newsExplainer && !localized;
+  const categoryHref = newsEdition ? '/vandaag-op-aarde' : themeKey ? THEMES[themeKey].paths[language] : `/?cat=${categoryQuery}${letterStyle ? '&stijl=' + letterStyle + '#main' : ''}`;
   const difficultyName = (chinese ? chineseDifficulty : english ? englishDifficulty : difficultyNames)[page.difficulty] || page.difficulty;
   const actionData = JSON.stringify({ slug, title, category, difficulty: page.difficulty, image: imgPath, alt: content.altText || title, orientation: page.orientation || 'portrait', pdfFilename: `${downloadName || slug}-kidslovecolor.pdf`, ...(localized ? { language: htmlLang } : {}) }).replace(/</g, '\\u003c');
   const breadcrumb = JSON.stringify({
@@ -108,9 +109,10 @@ function renderDetail(page, language = 'nl') {
     <section class="news-context" aria-labelledby="news-context-title">
       <h2 id="news-context-title">Het verhaal achter deze kleurplaat</h2>
       <p>${escapeHtml(nl.newsExplainer)}</p>
-      ${nl.newsArticle ? `<p>${escapeHtml(nl.newsArticle)}</p>` : ''}
+      ${nl.newsArticle ? nl.newsArticle.split(/\n\s*\n/).map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('') : ''}
       ${Array.isArray(nl.newsFacts) ? `<h3>Drie weetjes</h3><ul>${nl.newsFacts.map((fact) => `<li>${escapeHtml(fact)}</li>`).join('')}</ul>` : ''}
       ${nl.newsQuestion ? `<p><strong>Praatvraag:</strong> ${escapeHtml(nl.newsQuestion)}</p>` : ''}
+      ${newsEdition ? `<p><a href="/vandaag-op-aarde#${encodeURIComponent(slug)}">Bekijk de bronnen en de voorbeeldfoto bij dit verhaal</a></p>` : ''}
     </section>` : '';
 
   const speciesNote = localized && page.scientificName && page.learningFact?.[language] && page.referenceUrl ? `
@@ -193,7 +195,7 @@ function renderDetail(page, language = 'nl') {
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="${home}" aria-label="${chinese ? 'KidsLoveColor 首页' : 'KidsLoveColor home'}"><img src="/img/logo.svg" alt="KidsLoveColor"/></a>
-      <a class="back-link" href="${escapeHtml(categoryHref)}">${chinese ? '更多恐龙涂色页' : english ? 'More dinosaur coloring pages' : `Bekijk meer ${categoryName.toLowerCase()} kleurplaten`}</a>
+      <a class="back-link" href="${escapeHtml(categoryHref)}">${newsEdition ? 'Meer verhalen op Vandaag op Aarde' : chinese ? '更多恐龙涂色页' : english ? 'More dinosaur coloring pages' : `Bekijk meer ${categoryName.toLowerCase()} kleurplaten`}</a>
     </div>
   </header>
   <main>

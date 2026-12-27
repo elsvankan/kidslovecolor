@@ -4170,6 +4170,599 @@ Object.assign(WORLD_STORY_TRANSLATIONS.en, {
   }
 });
 
+// Edition 2026-12-27
+Object.assign(WORLD_STORY_TRANSLATIONS.en, {
+  "glazen-huis-in-arnhem": {
+    "title": "125 Kilometers and One Push of a Button",
+    "location": "Arnhem · the Netherlands",
+    "reportedDate": "24 December 2026",
+    "theme": "Radio and helping others",
+    "intro": "Ten-year-old Jens ran a kilometer a day for children with burns. On Christmas Eve, he got to reveal the total raised by Serious Request.",
+    "body": "On 22 August, Jens ran his first kilometer. The next day he ran another. He kept going until 24 December. People donated money to support him. By the end, he’d run 125 kilometers!\n\nMeanwhile, three DJs spent a week broadcasting day and night from a glass house in Arnhem. For a fundraiser called Serious Request, listeners could donate money and ask the DJs to play a song on 3FM.\n\nThen Jens pressed a button. All the fundraisers together had raised over €18.6 million! The Dutch Burns Foundation plans to build a new treatment center in Beverwijk where parents can stay with their children.",
+    "facts": [
+      "Jens ran for 125 days in a row.",
+      "The radio show ran around the clock from 18 to 24 December.",
+      "The DJs took turns sleeping."
+    ],
+    "question": "If your class hosted a radio fundraiser, what would you raise money for and how would you get listeners involved?",
+    "referenceCredit": "ANP / NOS · reference photo",
+    "sources": [
+      {
+        "label": "NOS · Jens reveals the total",
+        "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting"
+      },
+      {
+        "label": "NOS Jeugdjournaal · 125 kilometers for charity",
+        "url": "https://jeugdjournaal.nl/l/2645257"
+      },
+      {
+        "label": "NPO 3FM · the broadcast from Arnhem",
+        "url": "https://www.npo3fm.nl/uitzendingen/3fm-serious-request/01a2367c-0b5e-72b4-b500-ace3afef5893/2026-12-24-3fm-serious-request"
+      }
+    ]
+  },
+  "maskergors-in-breukelen": {
+    "title": "One Little Bird, Lots of Customers",
+    "location": "Breukelen · the Netherlands",
+    "reportedDate": "24 December 2026",
+    "theme": "Animals and nature",
+    "intro": "A rare bird drew a crowd outside one house in Breukelen. What could Gijs and Jasmijn offer all those chilly birdwatchers?",
+    "body": "Was that a sparrow? On a bike ride through Breukelen on 21 December, 16-year-old Nieck spotted a small brown bird. He noticed a white stripe near its beak and white feathers in its tail. He rushed home for his camera and shared his photos online.\n\nIt was a black-faced bunting! These birds usually spend winter in Asia. Birdwatchers call a bird that turns up far from its usual home a vagrant.\n\nPeople came from across the Netherlands to see it in a tree outside Gijs and Jasmijn’s house. Gijs sold the chilly visitors coffee and hot chocolate. Jasmijn sold cake she’d baked with her mom.",
+    "facts": [
+      "Nieck spotted the bird while cycling.",
+      "Black-faced buntings usually spend winter in Asia.",
+      "By 24 December, people had reported seeing this one bird over 450 times."
+    ],
+    "question": "If you spotted a bird you’d never seen before, how would you describe it to a friend who missed it?",
+    "referenceCredit": "Nieck Rietveld / NOS · reference photo",
+    "sources": [
+      {
+        "label": "NOS · Nieck spots a black-faced bunting",
+        "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen"
+      },
+      {
+        "label": "NOS Jeugdjournaal · Gijs and Jasmijn sell treats",
+        "url": "https://jeugdjournaal.nl/l/2645265"
+      },
+      {
+        "label": "Shanghai Birding · species reference (not Breukelen)",
+        "url": "https://www.shanghaibirding.com/birds-of-china/black-faced-bunting/"
+      }
+    ]
+  },
+  "kerstboom-van-rockefeller-center": {
+    "title": "New York’s Tree Shines for 24 Hours",
+    "location": "New York City · United States",
+    "reportedDate": "25 December 2026",
+    "theme": "Celebrations and reuse",
+    "intro": "Even at three in the morning on Christmas Day, the lights were on in the big tree at Rockefeller Center.",
+    "body": "Walk past New York’s famous Christmas tree at three in the morning and you’ll usually see a dark spruce. The lights normally go off at one and come back on at five. On December 25 they stayed on all night.\n\nThe spruce grew in West Edmeston, in New York State. Now it stands among the skyscrapers of Manhattan. Look up at the star. Long and short points stick out from the center in every direction.\n\nWhat happens when the lights come down? The tree has one more job. Its trunk will be cut into boards that Habitat for Humanity can use to help build homes.",
+    "facts": [
+      "The spruce is about 76 feet (23 meters) tall.",
+      "More than 50,000 LED lights hang among its branches.",
+      "On December 25 they shone for 24 hours."
+    ],
+    "question": "What would you make for your neighborhood with the wood from a tree that big?",
+    "referenceCredit": "Rockefeller Center · 2026 / AP · Vincent Alban",
+    "sources": [
+      {
+        "label": "Rockefeller Center · the tree and its lights",
+        "url": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top"
+      },
+      {
+        "label": "Central Park · Rockefeller Center",
+        "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/?occ_dtstart=2026-12-25T00%3A00"
+      },
+      {
+        "label": "AP · Vincent Alban",
+        "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4"
+      }
+    ]
+  },
+  "zeilrace-van-sydney-naar-hobart": {
+    "title": "91 Sailboats and Four Starting Lines",
+    "location": "Sydney · Australia",
+    "reportedDate": "26 December 2026",
+    "theme": "Sailing and teamwork",
+    "intro": "On December 26, 91 sailboats set off from Sydney to race to Hobart.",
+    "body": "Boom! Wait for it. Boom! Not yet. The sailors in Sydney had to wait for the third boom from a little cannon to start racing. Four starting lines gave big and small boats room to move.\n\nTribeca Loyal was the first boat out of the harbor. The route follows Australia’s east coast, then crosses the sea to the island of Tasmania. The boats even sail up a river to reach the finish in Hobart.\n\nImagine making that whole trip with just one teammate. That’s what the crews on 15 boats are doing. Between them, they have to steer, adjust the sails and find their way.",
+    "facts": [
+      "The course is about 1,163 kilometers long.",
+      "Nine boats took part in the first race in 1945.",
+      "Two yellow buoys mark the finish line."
+    ],
+    "question": "How would you and your sailing partner share the jobs if you both got tired?",
+    "referenceCredit": "CYCATV · reference photo only",
+    "sources": [
+      {
+        "label": "Pulse Tasmania · the start in Sydney",
+        "url": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/"
+      },
+      {
+        "label": "ABC News · how the race works",
+        "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+      },
+      {
+        "label": "Sydney Hobart · CYCA",
+        "url": "https://www.rolexsydneyhobart.com/race/2026/news/day-1/about-the-start-brief-update/"
+      }
+    ]
+  },
+  "capibaras-in-een-yuzubad": {
+    "title": "A Yuzu Bath for Capybaras",
+    "location": "Itō · Japan",
+    "reportedDate": "22 December 2026",
+    "theme": "Animals and winter traditions",
+    "intro": "A whole family of capybaras took a fruity bath at a Japanese zoo.",
+    "body": "On December 22, the capybaras at a zoo in Itō snuggled up in a warm outdoor bath. Yellow fruits bobbed between their noses. One fruit even sat on a capybara’s head!\n\nThe fruit is called a yuzu. It’s a cousin of the lemon. In Japan, some people float these sweet-smelling fruits in their bath on the shortest day of the year. The capybaras in Itō have joined in since 1996.\n\nHow did the keepers know these big rodents liked warm water? They found out by accident while cleaning the enclosure. The capybaras settled into the warm puddles, soaking their feet and bottoms.",
+    "facts": [
+      "About 15 kilograms of local fruit floated in the bath.",
+      "The water was about 40 °C.",
+      "The zoo is celebrating 30 years of yuzu baths."
+    ],
+    "question": "What would you look for to tell whether a capybara was enjoying its bath?",
+    "referenceCredit": "Izu Shaboten Zoo · reference photo only",
+    "sources": [
+      {
+        "label": "TV Shizuoka · capybaras in the bath",
+        "url": "https://www.sut-tv.com/news/single/index.php?id=40574"
+      },
+      {
+        "label": "Izu Shaboten Zoo · 30 years of yuzu baths",
+        "url": "https://shaboten.co.jp/press/7656/"
+      },
+      {
+        "label": "Izu Shaboten Zoo · the first warm puddles",
+        "url": "https://izushaboten.com/en/kapiroten/"
+      }
+    ]
+  }
+});
+
+Object.assign(WORLD_STORY_TRANSLATIONS.fr, {
+  "glazen-huis-in-arnhem": {
+    "title": "125 kilomètres et un bouton à presser",
+    "location": "Arnhem · Pays-Bas",
+    "reportedDate": "24 décembre 2026",
+    "theme": "Radio et entraide",
+    "intro": "Jens, 10 ans, a couru un kilomètre par jour pour aider les enfants victimes de brûlures. Le soir du réveillon de Noël, il a révélé le résultat de la collecte.",
+    "body": "Le 22 août, Jens a couru son premier kilomètre. Le lendemain, il en a couru un autre. Des gens ont fait des dons pour l’encourager. Le 24 décembre, il avait parcouru 125 kilomètres !\n\nÀ Arnhem, trois animateurs ont passé une semaine dans une maison de verre. Pour l’opération Serious Request, ils ont animé la radio 3FM jour et nuit. Les auditeurs pouvaient faire un don et demander une chanson.\n\nJens a appuyé sur un bouton : plus de 18,6 millions d’euros récoltés au total ! La fondation néerlandaise d’aide aux grands brûlés veut construire à Beverwijk un centre de soins où les parents pourront rester auprès de leur enfant.",
+    "facts": [
+      "Jens a couru 125 jours de suite.",
+      "L’émission a duré du 18 au 24 décembre, sans interruption.",
+      "Les animateurs dormaient à tour de rôle."
+    ],
+    "question": "Si ta classe organisait une collecte à la radio, quelle cause choisirais-tu et comment inviterais-tu les auditeurs à participer ?",
+    "referenceCredit": "ANP / NOS · photo de référence",
+    "sources": [
+      {
+        "label": "NOS · Jens révèle le montant des dons",
+        "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting"
+      },
+      {
+        "label": "NOS Jeugdjournaal · 125 kilomètres pour la bonne cause",
+        "url": "https://jeugdjournaal.nl/l/2645257"
+      },
+      {
+        "label": "NPO 3FM · l’émission à Arnhem",
+        "url": "https://www.npo3fm.nl/uitzendingen/3fm-serious-request/01a2367c-0b5e-72b4-b500-ace3afef5893/2026-12-24-3fm-serious-request"
+      }
+    ]
+  },
+  "maskergors-in-breukelen": {
+    "title": "Un petit oiseau et plein de clients",
+    "location": "Breukelen · Pays-Bas",
+    "reportedDate": "24 décembre 2026",
+    "theme": "Animaux et nature",
+    "intro": "Un oiseau rare a attiré la foule devant chez Gijs et Jasmijn. Que proposer à tous ces curieux qui grelottaient ?",
+    "body": "Un moineau ? Le 21 décembre, à Breukelen, Nieck, 16 ans, se promenait à vélo quand il a aperçu un petit oiseau brun. Il a remarqué un trait blanc près du bec et des plumes blanches dans la queue. Il a couru chercher son appareil photo et a publié ses clichés sur Internet.\n\nC’était un bruant masqué ! Cet oiseau passe normalement l’hiver en Asie. Quand un oiseau s’aventure si loin de sa région habituelle, on parle de visiteur accidentel.\n\nDes gens de tout le pays sont venus observer l’oiseau perché devant chez Gijs et Jasmijn. Gijs vendait du café et du chocolat chaud. Jasmijn vendait du gâteau qu’elle avait préparé avec sa mère.",
+    "facts": [
+      "Nieck a repéré l’oiseau à vélo.",
+      "Le bruant masqué passe généralement l’hiver en Asie.",
+      "Le 24 décembre, on avait déjà signalé ce même oiseau plus de 450 fois."
+    ],
+    "question": "Si tu découvrais un oiseau inconnu, comment le décrirais-tu à quelqu’un qui ne l’a pas vu ?",
+    "referenceCredit": "Nieck Rietveld / NOS · photo de référence",
+    "sources": [
+      {
+        "label": "NOS · Nieck découvre un bruant masqué",
+        "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen"
+      },
+      {
+        "label": "NOS Jeugdjournaal · les gourmandises de Gijs et Jasmijn",
+        "url": "https://jeugdjournaal.nl/l/2645265"
+      },
+      {
+        "label": "Shanghai Birding · identification (hors de Breukelen)",
+        "url": "https://www.shanghaibirding.com/birds-of-china/black-faced-bunting/"
+      }
+    ]
+  },
+  "kerstboom-van-rockefeller-center": {
+    "title": "À New York, le sapin brille pendant 24 heures",
+    "location": "New York · États-Unis",
+    "reportedDate": "25 décembre 2026",
+    "theme": "Fêtes et réemploi",
+    "intro": "Même à trois heures du matin, le jour de Noël, le grand sapin du Rockefeller Center brillait encore.",
+    "body": "Si tu passes devant le célèbre sapin de New York à trois heures du matin, tu le trouves généralement dans le noir. Les lumières s’éteignent à une heure et se rallument à cinq heures. Le 25 décembre, elles sont restées allumées toute la nuit.\n\nCet épicéa a poussé à West Edmeston, dans l’État de New York. Il se dresse maintenant entre les gratte-ciel de Manhattan. Regarde son étoile. De grandes et de petites pointes partent du centre dans toutes les directions.\n\nEt après les fêtes ? Une fois les lumières retirées, on sciera le tronc pour en faire des planches. L’association Habitat for Humanity s’en servira pour construire des maisons.",
+    "facts": [
+      "L’arbre mesure environ 23 mètres.",
+      "Plus de 50 000 lumières LED décorent ses branches.",
+      "Le 25 décembre, elles ont brillé pendant 24 heures."
+    ],
+    "question": "Que fabriquerais-tu pour ton quartier avec le bois d’un si grand arbre ?",
+    "referenceCredit": "Rockefeller Center · 2026 / AP · Vincent Alban",
+    "sources": [
+      {
+        "label": "Rockefeller Center · le sapin et ses lumières",
+        "url": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top"
+      },
+      {
+        "label": "Central Park · Rockefeller Center",
+        "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/?occ_dtstart=2026-12-25T00%3A00"
+      },
+      {
+        "label": "AP · Vincent Alban",
+        "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4"
+      }
+    ]
+  },
+  "zeilrace-van-sydney-naar-hobart": {
+    "title": "91 voiliers et quatre lignes de départ",
+    "location": "Sydney · Australie",
+    "reportedDate": "26 décembre 2026",
+    "theme": "Voile et esprit d’équipe",
+    "intro": "Le 26 décembre, 91 voiliers ont quitté Sydney pour une course vers Hobart.",
+    "body": "Boum ! On attend. Boum ! Pas encore. Dans le port de Sydney, les marins ont attendu le troisième coup de canon pour s’élancer. Quatre lignes de départ laissaient de la place aux petits comme aux grands voiliers.\n\nTribeca Loyal est sorti du port en premier. Les bateaux longent la côte est de l’Australie, puis traversent la mer pour rejoindre l’île de Tasmanie. Il faut encore remonter un fleuve pour atteindre la ligne d’arrivée à Hobart.\n\nImagine faire tout ce trajet à deux ! C’est le cas à bord de quinze voiliers. À deux, il faut tenir la barre, régler les voiles et trouver son chemin.",
+    "facts": [
+      "Le parcours mesure environ 1 163 kilomètres.",
+      "En 1945, neuf bateaux ont participé à la première course.",
+      "Deux bouées jaunes marquent la ligne d’arrivée."
+    ],
+    "question": "Si ton coéquipier et toi étiez tous les deux fatigués, comment vous répartiriez-vous les tâches à bord ?",
+    "referenceCredit": "CYCATV · photo de référence uniquement",
+    "sources": [
+      {
+        "label": "Pulse Tasmania · le départ à Sydney",
+        "url": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/"
+      },
+      {
+        "label": "ABC News · les règles de la course",
+        "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+      },
+      {
+        "label": "Sydney Hobart · CYCA",
+        "url": "https://www.rolexsydneyhobart.com/race/2026/news/day-1/about-the-start-brief-update/"
+      }
+    ]
+  },
+  "capibaras-in-een-yuzubad": {
+    "title": "Un bain de yuzu pour les capybaras",
+    "location": "Itō · Japon",
+    "reportedDate": "22 décembre 2026",
+    "theme": "Animaux et traditions d’hiver",
+    "intro": "Au Japon, une famille de capybaras a pris un bain aux fruits.",
+    "body": "Le 22 décembre, les capybaras du zoo d’Itō se sont serrés les uns contre les autres dans un bain chaud en plein air. Des fruits jaunes flottaient entre leurs museaux. L’un d’eux a même fini sur la tête d’un capybara !\n\nCe fruit s’appelle le yuzu. C’est un cousin du citron. Au Japon, certaines personnes prennent un bain au yuzu le jour le plus court de l’année. Depuis 1996, les capybaras d’Itō aussi !\n\nComment les soigneurs ont-ils découvert que ces gros rongeurs aimaient l’eau chaude ? Par hasard, en nettoyant leur enclos ! Les capybaras ont trempé leurs pattes et leurs fesses dans les flaques d’eau chaude.",
+    "facts": [
+      "Environ 15 kilos de fruits de la région flottaient dans le bain.",
+      "L’eau était à environ 40 °C.",
+      "Le zoo fête les 30 ans de ses bains au yuzu."
+    ],
+    "question": "À quels signes pourrais-tu reconnaître un capybara qui apprécie son bain ?",
+    "referenceCredit": "Izu Shaboten Zoo · photo de référence uniquement",
+    "sources": [
+      {
+        "label": "TV Shizuoka · les capybaras au bain",
+        "url": "https://www.sut-tv.com/news/single/index.php?id=40574"
+      },
+      {
+        "label": "Izu Shaboten Zoo · 30 ans de bains au yuzu",
+        "url": "https://shaboten.co.jp/press/7656/"
+      },
+      {
+        "label": "Izu Shaboten Zoo · les premières flaques d’eau chaude",
+        "url": "https://izushaboten.com/en/kapiroten/"
+      }
+    ]
+  }
+});
+
+Object.assign(WORLD_STORY_TRANSLATIONS.es, {
+  "glazen-huis-in-arnhem": {
+    "title": "125 kilómetros y un botón",
+    "location": "Arnhem · Países Bajos",
+    "reportedDate": "24 de diciembre de 2026",
+    "theme": "Radio y solidaridad",
+    "intro": "Jens tiene 10 años y corrió un kilómetro al día para ayudar a niños con quemaduras. En Nochebuena anunció cuánto había recaudado la campaña Serious Request.",
+    "body": "El 22 de agosto, Jens corrió su primer kilómetro. Al día siguiente corrió otro. La gente donaba dinero para animarlo a seguir. El 24 de diciembre ya llevaba 125 kilómetros.\n\nEn Arnhem, tres locutores pasaron una semana en una casa de cristal. Durante la campaña Serious Request, emitieron día y noche por la radio 3FM. Los oyentes podían hacer una donación y pedir una canción.\n\nJens pulsó un botón y apareció la cifra total: ¡más de 18,6 millones de euros! La fundación neerlandesa que ayuda a personas con quemaduras quiere construir en Beverwijk un centro donde los padres puedan quedarse con sus hijos durante el tratamiento.",
+    "facts": [
+      "Jens corrió 125 días seguidos.",
+      "El programa se emitió sin pausa del 18 al 24 de diciembre.",
+      "Los locutores se turnaban para dormir."
+    ],
+    "question": "Si tu clase organizara una campaña de radio, ¿para qué recaudarías dinero y cómo animarías a los oyentes a participar?",
+    "referenceCredit": "ANP / NOS · foto de referencia",
+    "sources": [
+      {
+        "label": "NOS · Jens anuncia el total recaudado",
+        "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting"
+      },
+      {
+        "label": "NOS Jeugdjournaal · 125 kilómetros por una buena causa",
+        "url": "https://jeugdjournaal.nl/l/2645257"
+      },
+      {
+        "label": "NPO 3FM · la emisión desde Arnhem",
+        "url": "https://www.npo3fm.nl/uitzendingen/3fm-serious-request/01a2367c-0b5e-72b4-b500-ace3afef5893/2026-12-24-3fm-serious-request"
+      }
+    ]
+  },
+  "maskergors-in-breukelen": {
+    "title": "Un pajarito y un montón de clientes",
+    "location": "Breukelen · Países Bajos",
+    "reportedDate": "24 de diciembre de 2026",
+    "theme": "Animales y naturaleza",
+    "intro": "Un ave poco común atrajo a mucha gente a la puerta de Gijs y Jasmijn. ¿Qué podían ofrecerles a los visitantes que tiritaban de frío?",
+    "body": "¿Un gorrión? El 21 de diciembre, Nieck, de 16 años, iba en bici por Breukelen cuando vio un pajarito marrón. Le llamaron la atención una raya blanca junto al pico y unas plumas blancas en la cola. Fue a buscar su cámara y publicó las fotos en internet.\n\n¡Era un escribano carinegro! Suele pasar el invierno en Asia. Cuando un ave aparece tan lejos de su zona habitual, se dice que es un ave divagante.\n\nPersonas de todo el país acudieron a verlo en un árbol frente a la casa de Gijs y Jasmijn. Gijs vendía café y chocolate caliente. Jasmijn vendía bizcocho que había preparado con su madre.",
+    "facts": [
+      "Nieck descubrió el ave mientras iba en bici.",
+      "El escribano carinegro suele pasar el invierno en Asia.",
+      "Para el 24 de diciembre ya se habían registrado más de 450 avistamientos de ese mismo pájaro."
+    ],
+    "question": "Si vieras un ave desconocida, ¿cómo se la describirías a alguien que no estaba allí?",
+    "referenceCredit": "Nieck Rietveld / NOS · foto de referencia",
+    "sources": [
+      {
+        "label": "NOS · Nieck descubre un escribano carinegro",
+        "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen"
+      },
+      {
+        "label": "NOS Jeugdjournaal · Gijs y Jasmijn venden dulces",
+        "url": "https://jeugdjournaal.nl/l/2645265"
+      },
+      {
+        "label": "Shanghai Birding · identificación (no en Breukelen)",
+        "url": "https://www.shanghaibirding.com/birds-of-china/black-faced-bunting/"
+      }
+    ]
+  },
+  "kerstboom-van-rockefeller-center": {
+    "title": "El árbol de Nueva York brilla 24 horas",
+    "location": "Nueva York · Estados Unidos",
+    "reportedDate": "25 de diciembre de 2026",
+    "theme": "Fiestas y reutilización",
+    "intro": "A las tres de la madrugada del día de Navidad, el gran árbol del Rockefeller Center seguía iluminado.",
+    "body": "Si pasas junto al famoso árbol de Navidad de Nueva York a las tres de la madrugada, casi siempre lo verás a oscuras. Las luces suelen apagarse a la una y volver a encenderse a las cinco. El 25 de diciembre se quedaron encendidas toda la noche.\n\nEsta pícea creció en West Edmeston, en el estado de Nueva York. Ahora está entre los rascacielos de Manhattan. Fíjate en la estrella. Del centro salen puntas largas y cortas en todas las direcciones.\n\n¿Y cuando quiten las luces? El árbol tendrá una tarea más. Con el tronco harán tablas que la organización Habitat for Humanity usará para construir casas.",
+    "facts": [
+      "El árbol mide unos 23 metros.",
+      "Entre sus ramas hay más de 50 000 luces LED.",
+      "El 25 de diciembre brillaron durante 24 horas."
+    ],
+    "question": "¿Qué harías para tu barrio con la madera de un árbol tan grande?",
+    "referenceCredit": "Rockefeller Center · 2026 / AP · Vincent Alban",
+    "sources": [
+      {
+        "label": "Rockefeller Center · el árbol y sus luces",
+        "url": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top"
+      },
+      {
+        "label": "Central Park · Rockefeller Center",
+        "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/?occ_dtstart=2026-12-25T00%3A00"
+      },
+      {
+        "label": "AP · Vincent Alban",
+        "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4"
+      }
+    ]
+  },
+  "zeilrace-van-sydney-naar-hobart": {
+    "title": "91 veleros y cuatro líneas de salida",
+    "location": "Sídney · Australia",
+    "reportedDate": "26 de diciembre de 2026",
+    "theme": "Vela y trabajo en equipo",
+    "intro": "El 26 de diciembre, 91 veleros salieron de Sídney rumbo a Hobart.",
+    "body": "¡Bum! Espera. ¡Bum! Todavía no. Los navegantes del puerto de Sídney tuvieron que esperar al tercer disparo de un pequeño cañón para empezar la carrera. Había cuatro líneas de salida para que los barcos grandes y pequeños tuvieran espacio.\n\nEl Tribeca Loyal salió primero del puerto. La ruta sigue la costa este de Australia y cruza el mar hasta la isla de Tasmania. Para llegar a la meta en Hobart, hay que remontar un río.\n\n¡Imagina hacer todo el viaje entre dos! En quince veleros solo viajan dos personas. Entre ambas deben manejar el timón, ajustar las velas y encontrar el camino.",
+    "facts": [
+      "La ruta mide unos 1163 kilómetros.",
+      "En la primera carrera, en 1945, participaron nueve barcos.",
+      "Dos boyas amarillas marcan la meta."
+    ],
+    "question": "¿Cómo repartirías el trabajo a bordo si los dos tripulantes tuvieran sueño?",
+    "referenceCredit": "CYCATV · foto solo como referencia",
+    "sources": [
+      {
+        "label": "Pulse Tasmania · la salida de Sídney",
+        "url": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/"
+      },
+      {
+        "label": "ABC News · cómo funciona la carrera",
+        "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+      },
+      {
+        "label": "Sydney Hobart · CYCA",
+        "url": "https://www.rolexsydneyhobart.com/race/2026/news/day-1/about-the-start-brief-update/"
+      }
+    ]
+  },
+  "capibaras-in-een-yuzubad": {
+    "title": "Un baño de yuzu para los capibaras",
+    "location": "Itō · Japón",
+    "reportedDate": "22 de diciembre de 2026",
+    "theme": "Animales y tradiciones de invierno",
+    "intro": "En Japón, toda una familia de capibaras se bañó entre frutas.",
+    "body": "El 22 de diciembre, los capibaras del zoológico de Itō se acurrucaron en una piscina de agua caliente al aire libre. Entre sus hocicos flotaban unas frutas amarillas. ¡Una acabó en la cabeza de un capibara!\n\nLa fruta se llama yuzu y es pariente del limón. En Japón, algunas personas perfuman el agua del baño con yuzus el día más corto del año. Desde 1996, los capibaras de Itō también disfrutan de esta tradición.\n\n¿Cómo descubrieron los cuidadores que a estos grandes roedores les gustaba el agua caliente? ¡Por casualidad! Mientras limpiaban el recinto, vieron a los capibaras sentados en los charcos de agua calentita.",
+    "facts": [
+      "En el agua flotaban unos 15 kilos de fruta de la zona.",
+      "El agua estaba a unos 40 °C.",
+      "El zoológico celebra 30 años de baños con yuzu."
+    ],
+    "question": "¿En qué te fijarías para saber si un capibara disfruta del baño?",
+    "referenceCredit": "Izu Shaboten Zoo · foto solo como referencia",
+    "sources": [
+      {
+        "label": "TV Shizuoka · los capibaras en el baño",
+        "url": "https://www.sut-tv.com/news/single/index.php?id=40574"
+      },
+      {
+        "label": "Izu Shaboten Zoo · 30 años de baños con yuzu",
+        "url": "https://shaboten.co.jp/press/7656/"
+      },
+      {
+        "label": "Izu Shaboten Zoo · los primeros charcos de agua caliente",
+        "url": "https://izushaboten.com/en/kapiroten/"
+      }
+    ]
+  }
+});
+
+Object.assign(WORLD_STORY_TRANSLATIONS.zh, {
+  "glazen-huis-in-arnhem": {
+    "title": "跑了125公里，按下一个按钮",
+    "location": "阿纳姆 · 荷兰",
+    "reportedDate": "2026年12月24日",
+    "theme": "广播与互助",
+    "intro": "为了帮助被烧伤的孩子，10岁的延斯每天跑一公里。平安夜，他在阿纳姆揭晓了这场爱心活动的募捐总额。",
+    "body": "8月22日，延斯跑了第一公里。第二天，他又跑了一公里。人们纷纷捐款，给他加油。到12月24日，他已经跑了整整125公里！\n\n在阿纳姆的一座玻璃屋里，三名电台主持人接力直播了一周，白天黑夜都没停过。这是荷兰3FM电台举办的“Serious Request”募捐活动。听众可以捐款，还可以点一首想听的歌。\n\n延斯按下按钮，大家终于看到了所有活动加起来的捐款总额：超过1860万欧元！荷兰烧伤基金会打算用这笔钱在贝弗韦克建一座新的儿童烧伤治疗中心。孩子们接受治疗时，爸爸妈妈也能留在身边。",
+    "facts": [
+      "延斯连续跑了125天。",
+      "电台从12月18日到24日全天直播。",
+      "三位主持人轮流睡觉。"
+    ],
+    "question": "如果你们班要办一场广播募捐活动，你想用捐款帮助谁？你会怎样邀请听众一起参加？",
+    "referenceCredit": "ANP / NOS · 参考照片",
+    "sources": [
+      {
+        "label": "NOS · 延斯揭晓募捐总额",
+        "url": "https://nos.nl/artikel/2645270-3fm-serious-request-breekt-opnieuw-record-18-6-miljoen-voor-brandwonden-stichting"
+      },
+      {
+        "label": "NOS Jeugdjournaal · 为慈善跑了125公里",
+        "url": "https://jeugdjournaal.nl/l/2645257"
+      },
+      {
+        "label": "NPO 3FM · 阿纳姆现场直播",
+        "url": "https://www.npo3fm.nl/uitzendingen/3fm-serious-request/01a2367c-0b5e-72b4-b500-ace3afef5893/2026-12-24-3fm-serious-request"
+      }
+    ]
+  },
+  "maskergors-in-breukelen": {
+    "title": "一只小鸟带来一大群顾客",
+    "location": "布勒克伦 · 荷兰",
+    "reportedDate": "2026年12月24日",
+    "theme": "动物与自然",
+    "intro": "海斯和亚斯明家门口来了一只稀客。看到人们在寒风中等着看鸟，两个孩子想出了一个好主意。",
+    "body": "是麻雀吗？12月21日，16岁的尼克骑车经过布勒克伦，看到一只褐色的小鸟。仔细一看，鸟嘴旁边有一道白纹，尾巴上还有几根白羽毛。尼克跑回家拿来相机，拍了照片发到网上。\n\n原来是灰头鹀（wú）！这种鸟通常在亚洲过冬。像这样飞到离平常生活的地方很远的鸟，观鸟爱好者叫它“迷鸟”。\n\n灰头鹀停在海斯和亚斯明家门口的一棵树上。荷兰各地的人都赶来看它。海斯卖起了咖啡和热巧克力。亚斯明呢？她卖的是和妈妈一起烤的蛋糕。",
+    "facts": [
+      "尼克是在骑车时发现这只鸟的。",
+      "灰头鹀通常在亚洲过冬。",
+      "截至12月24日，人们已经提交了450多条关于这只鸟的观察记录。"
+    ],
+    "question": "如果你看到一只不认识的小鸟，你会怎样向没见过它的朋友描述它的样子？",
+    "referenceCredit": "Nieck Rietveld / NOS · 参考照片",
+    "sources": [
+      {
+        "label": "NOS · 尼克发现灰头鹀",
+        "url": "https://nos.nl/artikel/2645273-vogelaars-in-de-ban-van-zeldzame-vogel-in-breukelen-daar-moet-ik-heen"
+      },
+      {
+        "label": "NOS Jeugdjournaal · 海斯和亚斯明卖点心",
+        "url": "https://jeugdjournaal.nl/l/2645265"
+      },
+      {
+        "label": "Shanghai Birding · 鸟种特征（非布勒克伦现场）",
+        "url": "https://www.shanghaibirding.com/birds-of-china/black-faced-bunting/"
+      }
+    ]
+  },
+  "kerstboom-van-rockefeller-center": {
+    "title": "纽约的圣诞树亮了整整一天",
+    "location": "纽约 · 美国",
+    "reportedDate": "2026年12月25日",
+    "theme": "节日与再利用",
+    "intro": "圣诞节凌晨三点，洛克菲勒中心的大树上还亮着彩灯。",
+    "body": "平时，如果你凌晨三点走过纽约这棵有名的圣诞树，树上的灯通常是关着的。彩灯一般在凌晨一点熄灭，早上五点再亮起来。可在12月25日，彩灯亮了整整一夜。\n\n这棵云杉原来生长在纽约州的韦斯特埃德梅斯顿。现在，它站在曼哈顿的高楼之间。抬头看看树顶的星星，长短不一的尖角从中间伸向四面八方。\n\n等彩灯摘下来，大树还有一份新任务。人们会把树干锯成木板，交给仁人家园，用来建造房屋。",
+    "facts": [
+      "这棵云杉高约23米。",
+      "树枝间挂着五万多盏LED灯。",
+      "12月25日，彩灯连续亮了24小时。"
+    ],
+    "question": "要是有这么多木材，你想为小区做些什么？",
+    "referenceCredit": "Rockefeller Center · 2026 / AP · Vincent Alban",
+    "sources": [
+      {
+        "label": "Rockefeller Center · 圣诞树和彩灯",
+        "url": "https://www.rockefellercenter.com/holidays/rockefeller-center-christmas-tree/?stream=top"
+      },
+      {
+        "label": "Central Park · Rockefeller Center",
+        "url": "https://www.centralpark.com/events/rockefeller-center-christmas-tree-lighting-and-viewing/?occ_dtstart=2026-12-25T00%3A00"
+      },
+      {
+        "label": "AP · Vincent Alban",
+        "url": "https://apnews.com/article/16b6e5534ddd2a5a5753ea7af53f97c4"
+      }
+    ]
+  },
+  "zeilrace-van-sydney-naar-hobart": {
+    "title": "91艘帆船，四条起跑线",
+    "location": "悉尼 · 澳大利亚",
+    "reportedDate": "2026年12月26日",
+    "theme": "帆船运动与团队合作",
+    "intro": "12月26日，91艘帆船从悉尼出发，比赛谁能最快到达霍巴特。",
+    "body": "砰！等一等。砰！还不能出发。直到小礼炮第三次响起，悉尼港里的帆船才开始比赛。这里有四条起跑线，大船和小船都有足够的空间。\n\n最先驶出港口的是“Tribeca Loyal”号。帆船要沿着澳大利亚东海岸向南航行，再横渡海峡，到达塔斯马尼亚岛。接下来，船员们还得沿着一条河逆流而上，才能抵达霍巴特的终点线。\n\n想象一下，这么远的路，船上只有你和一个小伙伴！这次比赛中，有15艘帆船各自只有两名船员。掌舵、调整船帆、辨认方向，这些事都要靠两个人分工完成。",
+    "facts": [
+      "全程约1163公里。",
+      "1945年首次比赛时，只有9艘帆船参赛。",
+      "两只黄色浮标之间就是终点线。"
+    ],
+    "question": "要是你和搭档都累了，你们会怎么安排船上的工作呢？",
+    "referenceCredit": "CYCATV · 照片仅供参考",
+    "sources": [
+      {
+        "label": "Pulse Tasmania · 从悉尼出发",
+        "url": "https://pulsetasmania.com.au/news/tribeca-loyal-leads-91-yacht-2026-sydney-hobart-fleet-out-of-sydney-harbour/"
+      },
+      {
+        "label": "澳大利亚广播公司 · 帆船赛怎么比",
+        "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+      },
+      {
+        "label": "Sydney Hobart · CYCA",
+        "url": "https://www.rolexsydneyhobart.com/race/2026/news/day-1/about-the-start-brief-update/"
+      }
+    ]
+  },
+  "capibaras-in-een-yuzubad": {
+    "title": "水豚一家泡柚子浴",
+    "location": "伊东市 · 日本",
+    "reportedDate": "2026年12月22日",
+    "theme": "动物和冬日习俗",
+    "intro": "在日本的一家动物园里，水豚一家泡了个水果澡。",
+    "body": "12月22日，日本伊东市的水豚一家挤在露天的热水池里。一个个黄色的果子在它们的鼻子旁边漂来漂去。有一只水豚的头上居然还顶着一颗！\n\n这种果子叫日本柚子，和柠檬是亲戚。冬至是日本一年中白天最短的日子。这一天，有些人会在洗澡水里放上香喷喷的日本柚子。从1996年起，伊东市的水豚也过上了这样的冬至。\n\n饲养员怎么知道水豚喜欢泡热水澡呢？说来真巧。有一次，饲养员用热水打扫兽舍，地上留下了一些小水洼。水豚们一屁股坐了进去，连小脚丫也泡在了温暖的水里。",
+    "facts": [
+      "池里漂着大约15公斤当地出产的日本柚子。",
+      "池里的水温约为40摄氏度。",
+      "动物园为水豚准备柚子浴已有30年了。"
+    ],
+    "question": "你会观察水豚的哪些动作，来判断它喜不喜欢泡澡呢？",
+    "referenceCredit": "Izu Shaboten Zoo · 照片仅供参考",
+    "sources": [
+      {
+        "label": "静冈电视台 · 水豚泡澡",
+        "url": "https://www.sut-tv.com/news/single/index.php?id=40574"
+      },
+      {
+        "label": "伊豆仙人掌动物园 · 柚子浴30周年",
+        "url": "https://shaboten.co.jp/press/7656/"
+      },
+      {
+        "label": "伊豆仙人掌动物园 · 温暖的小水洼",
+        "url": "https://izushaboten.com/en/kapiroten/"
+      }
+    ]
+  }
+});
+
 // Edition 2026-12-07
 Object.assign(WORLD_STORY_TRANSLATIONS.fr, {
   "sterrenkaart-bekijken-in-de-sterrenwacht": {

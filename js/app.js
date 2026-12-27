@@ -39,13 +39,13 @@ const letterStyles = ['surprise', 'dino'];
 
 // Base URL map for canonical / schema
 const BASE_URL_MAP = {
-  nl: 'https://kidslovecolor.com/',
-  en: 'https://kidslovecolor.com/en/',
-  fr: 'https://kidslovecolor.com/fr/',
-  es: 'https://kidslovecolor.com/es/',
-  zh: 'https://kidslovecolor.com/zh/',
+  nl: 'https://www.kidslovecolor.com/',
+  en: 'https://www.kidslovecolor.com/en',
+  fr: 'https://www.kidslovecolor.com/fr',
+  es: 'https://www.kidslovecolor.com/es',
+  zh: 'https://www.kidslovecolor.com/zh',
 };
-const BASE_URL = BASE_URL_MAP[currentLang] || 'https://kidslovecolor.com/';
+const BASE_URL = BASE_URL_MAP[currentLang] || 'https://www.kidslovecolor.com/';
 
 // -------------------------------------------------------
 // TRANSLATIONS
