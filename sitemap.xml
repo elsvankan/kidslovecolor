@@ -5,6 +5,10 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
+  <url><loc>https://www.kidslovecolor.com/kleurinspiratie</loc></url>
+  <url><loc>https://www.kidslovecolor.com/kleurinspiratie/taalspel-met-een-kleurplaat</loc></url>
+  <url><loc>https://www.kidslovecolor.com/kleurinspiratie/papier-voor-viltstiften</loc></url>
+
   <url>
     <loc>https://www.kidslovecolor.com/</loc>
     <xhtml:link rel="alternate" hreflang="nl-NL"    href="https://www.kidslovecolor.com/"/>

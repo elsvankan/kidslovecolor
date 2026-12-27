@@ -60,6 +60,7 @@
   <link rel="stylesheet" href="https://use.typekit.net/ovm7wat.css">
   <link rel="stylesheet" href="../css/style.css?v=2"/>
   <link rel="stylesheet" href="../css/redesign.css?v=20261227-verhalen"/>
+  <link rel="stylesheet" href="/css/zh-print.css"/>
   <script defer src="/js/share-site.js?v=2"></script>
 
   <!-- GOOGLE ADSENSE -->
@@ -496,10 +497,10 @@
 
 <div class="modal-overlay" id="modalOverlay"
      role="dialog" aria-modal="true" aria-labelledby="modalTitle"
-     aria-describedby="modalMeta">
+     aria-describedby="modalPrintHint">
   <div class="modal">
     <div class="modal-header">
-      <h2 class="modal-title" id="modalTitle">涂色页</h2>
+      <h2 class="modal-title" id="modalTitle" tabindex="-1">涂色页</h2>
       <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
     </div>
     <div class="modal-image">
@@ -509,13 +510,15 @@
       <button class="btn btn-primary" id="modalPrint">
         打印
       </button>
-      <button class="btn btn-green" id="modalDownload">
-        JPG
+      <button class="btn btn-green" id="modalDownloadPdf">
+        下载 PDF
       </button>
-      <button class="btn btn-secondary" id="modalDownloadPdf">
-        PDF
+      <button class="btn btn-secondary" id="modalDownload">
+        下载 JPG
       </button>
     </div>
+    <p id="modalPrintHint">用 A4 纸打印，选 PDF；保存图片，选 JPG。</p>
+    <p id="modalActionStatus" role="status" aria-live="polite"></p>
     <!-- ADVERTENTIE UITGESCHAKELD (tijdelijk, komt later terug) —
 <div role="complementary" aria-label="广告" class="modal-ad">
       <div class="ad-banner" style="height:80px;">
@@ -532,7 +535,7 @@
 <button class="scroll-top" id="scrollTop" aria-label="返回顶部">↑</button>
 
 <script src="../js/data.js?v=20261227-spel"></script>
-<script src="../js/app.js?v=20261227-voorkeur"></script>
+<script src="../js/app.js?v=20261227-print"></script>
 <script src="/js/contact-form.js?v=20261225-forms" defer></script>
 
 

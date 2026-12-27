@@ -130,3 +130,32 @@ body { background-color: var(--tafel-papier); }
 #kerstkeuze label:has(:focus-visible) { outline: 3px solid var(--tafel-bes); outline-offset: 2px; }
 #kerst-aantal { color: var(--tafel-spar); font-size: .9rem; margin: 6px 0 16px; }
 .christmas-theme .theme-card[hidden] { display: none; }
+
+.inspiratie-tips {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(20px, 4vw, 56px);
+  padding: 18px 5vw;
+  background: #fae4e6;
+}
+.inspiratie-tips a {
+  color: var(--tafel-bes);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-underline-offset: .25em;
+  text-decoration: underline;
+  font-weight: 650;
+}
+.inspiratie-tips a:first-child {
+  color: var(--tafel-inkt);
+  font: 500 1.8rem var(--klc-display);
+  letter-spacing: -.04em;
+  text-decoration: none;
+  gap: .45em;
+}
+@media (max-width: 860px) {
+  .inspiratie-tips { flex-direction: column; align-items: flex-start; }
+}

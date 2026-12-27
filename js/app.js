@@ -223,10 +223,13 @@ const TRANSLATIONS = {
     all_pages:          '所有涂色页',
     search_placeholder: '搜索涂色页...',
     print_btn:          '打印',
-    download_btn:       'JPG',
-    download_pdf_btn:   'PDF',
-    pdf_generating:     '生成PDF...',
-    pdf_error:          'PDF失败。请使用打印 → 另存为PDF。',
+    download_btn:       '下载 JPG',
+    download_pdf_btn:   '下载 PDF',
+    pdf_generating:     '生成中…',
+    pdf_error:          '暂时无法生成 PDF。请下载 JPG 图片，打开后即可打印。',
+    pdf_ready:          '已开始下载 PDF。打开文件后即可打印。',
+    jpg_ready:          '已开始下载 JPG 图片。',
+    print_opened:       '已打开打印窗口。',
     close:              '关闭',
     difficulty_easy:    '简单',
     difficulty_medium:  '中等',
@@ -242,7 +245,7 @@ const TRANSLATIONS = {
     free_coloring_page: '免费涂色页',
     keywords_label:     '关键词',
     license_text:       'CC0 免费',
-    popup_alert:        '请允许弹出窗口以进行打印。',
+    popup_alert:        '打印窗口被拦截了。请下载 PDF 或 JPG，再打开文件打印。',
     no_img_alert:       '没有可用的图片。',
     print_tagline:      '🎨 免费儿童涂色页 — kidslovecolor.com',
     card_aria:          '免费涂色页：{title}，类别 {cat}，难度 {diff}',
@@ -304,7 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (kpParam) {
       const item = COLORINGS.find(c => c.slug === kpParam);
       if (item) {
-        history.replaceState({}, '', '/kleurplaat/' + kpParam);
+        if (currentLang !== 'zh') history.replaceState({}, '', '/kleurplaat/' + kpParam);
         openModal(item.id, 'legacy_link');
       }
     }
@@ -946,6 +949,15 @@ function setupModal() {
   const overlay = document.getElementById('modalOverlay');
   if (!overlay) return;
 
+  if (currentLang === 'zh') {
+    window.addEventListener('popstate', () => {
+      const slug = new URLSearchParams(location.search).get('kleurplaat');
+      const item = slug && COLORINGS.find(c => c.slug === slug);
+      if (item) openModal(item.id, 'direct_link');
+      else if (currentColoring) closeModal();
+    });
+  }
+
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay) closeModal();
   });
@@ -962,6 +974,11 @@ function setupModal() {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
   });
+}
+
+function setModalStatus(key = '') {
+  const status = document.getElementById('modalActionStatus');
+  if (status) status.textContent = key ? t(key) : '';
 }
 
 function openModal(id, source = 'unknown') {
@@ -1005,9 +1022,19 @@ function openModal(id, source = 'unknown') {
   const overlay = document.getElementById('modalOverlay');
   overlay?.classList.add('open');
   document.body.style.overflow = 'hidden';
-  setTimeout(() => modalTitle?.focus(), 100);
+  setTimeout(() => { if (currentColoring === item) modalTitle?.focus(); }, 100);
 
-  history.pushState({ modal: item.slug }, '', '/kleurplaat/' + item.slug);
+  if (currentLang === 'zh') {
+    overlay.querySelector('.modal').scrollTop = 0;
+    setModalStatus();
+    const url = new URL(location.href);
+    if (url.searchParams.get('kleurplaat') !== item.slug) {
+      url.searchParams.set('kleurplaat', item.slug);
+      history.pushState({ modal: item.slug }, '', url);
+    }
+  } else {
+    history.pushState({ modal: item.slug }, '', '/kleurplaat/' + item.slug);
+  }
 
   trackColoringEvent('coloring_open', item, source);
   injectSingleImageSchema(item);
@@ -1017,7 +1044,18 @@ function closeModal() {
   const overlay = document.getElementById('modalOverlay');
   overlay?.classList.remove('open');
   document.body.style.overflow = '';
+  if (currentLang === 'zh' && currentColoring) {
+    document.querySelector(`.coloring-card[data-id="${currentColoring.id}"]`)?.focus({ preventScroll: true });
+  }
   currentColoring = null;
+  if (currentLang === 'zh') {
+    const url = new URL(location.href);
+    if (!url.searchParams.has('kleurplaat')) return;
+    if (history.state?.modal) return history.back();
+    url.searchParams.delete('kleurplaat');
+    history.replaceState({}, '', url);
+    return;
+  }
   if (window.location.pathname.startsWith('/kleurplaat/')) {
     history.pushState({}, '', '/');
   } else {
@@ -1066,7 +1104,13 @@ function printColoring(item, source = 'unknown') {
   const ld      = item[currentLang] || item.nl;
   const imgSrc  = resolveImgPath(item.img) || '';
   const printWin = window.open('', '_blank', 'width=800,height=900');
-  if (!printWin) { alert(t('popup_alert')); return; }
+  if (!printWin) {
+    if (currentLang === 'zh') {
+      if (currentColoring !== item) openModal(item.id, source);
+      setModalStatus('popup_alert');
+    } else alert(t('popup_alert'));
+    return;
+  }
 
   const absImgSrc = imgSrc.startsWith('http')
     ? imgSrc
@@ -1105,6 +1149,7 @@ function printColoring(item, source = 'unknown') {
 </body>
 </html>`);
   printWin.document.close();
+  if (currentLang === 'zh' && currentColoring === item) setModalStatus('print_opened');
   trackColoringEvent('coloring_print', item, source);
 }
 
@@ -1121,6 +1166,9 @@ function downloadColoring(item, source = 'unknown') {
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
+  if (currentLang === 'zh' && currentColoring === item) {
+    setModalStatus('jpg_ready');
+  }
   trackColoringEvent('coloring_download', item, source, {
     download_format: item.img.endsWith('.svg') ? 'svg' : 'jpg',
   });
@@ -1141,11 +1189,18 @@ function loadJsPdf() {
 }
 
 async function downloadPdf(item, source = 'unknown') {
-  const ld  = item[currentLang] || item.nl;
   const btn = document.getElementById('modalDownloadPdf');
   if (btn) { btn.disabled = true; btn.textContent = t('pdf_generating'); }
 
   try {
+    if (currentLang === 'zh') {
+      setModalStatus('pdf_generating');
+      const { saveColoringPdf } = await import('./a4-pdf.js');
+      await saveColoringPdf(resolveImgPath(item.img), (item.downloadName || item.slug) + '.pdf');
+      if (currentColoring === item) setModalStatus('pdf_ready');
+      trackColoringEvent('coloring_download', item, source, { download_format: 'pdf' });
+      return;
+    }
     const jspdf = await loadJsPdf();
     const { jsPDF } = jspdf;
 
@@ -1185,7 +1240,9 @@ async function downloadPdf(item, source = 'unknown') {
     });
   } catch (e) {
     console.error('PDF download:', e);
-    alert(t('pdf_error'));
+    if (currentLang === 'zh') {
+      if (currentColoring === item) setModalStatus('pdf_error');
+    } else alert(t('pdf_error'));
   } finally {
     if (btn) { btn.disabled = false; btn.textContent = t('download_pdf_btn'); }
   }

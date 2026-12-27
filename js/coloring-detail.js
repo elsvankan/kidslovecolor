@@ -20,12 +20,12 @@
   var english = PAGE.language === 'en';
   var localized = chinese || english;
   var actionCopy = chinese ? {
-    popupBlocked: '请允许弹出窗口，以便打印涂色页。',
+    popupBlocked: '打印窗口被拦截了。请下载 PDF 或 JPG，再打开文件打印。',
     printOpened: '已打开打印窗口。',
     pdfBusy: '正在生成 PDF…',
     pdfWaiting: '请稍候，正在生成 PDF。',
     pdfReady: 'PDF 下载已开始。祝你涂色愉快！',
-    pdfError: '无法生成 PDF。请点击打印，然后选择“另存为 PDF”。',
+    pdfError: '暂时无法生成 PDF。请下载 JPG 图片，打开后即可打印。',
     pdfButton: '下载 PDF',
     jpgReady: 'JPG 下载已开始。祝你涂色愉快！'
   } : english ? {
@@ -204,6 +204,13 @@
     setStatus(actionCopy.pdfWaiting);
 
     try {
+      if (chinese) {
+        const { saveColoringPdf } = await import('./a4-pdf.js');
+        await saveColoringPdf(absoluteImageUrl(), PAGE.pdfFilename || (PAGE.slug + '-kidslovecolor.pdf'));
+        track('coloring_download', {download_format: 'pdf'});
+        setStatus(actionCopy.pdfReady);
+        return;
+      }
       var jspdf = await loadJsPdf();
       var response = await fetch(absoluteImageUrl());
       if (!response.ok) throw new Error('Afbeelding niet beschikbaar');

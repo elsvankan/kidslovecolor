@@ -1,0 +1,30 @@
+/* Keep the preview and all three actions together on small screens. */
+.modal { max-height: 92dvh; }
+.modal-header { padding: .7rem 1rem; gap: .75rem; }
+.modal-close { flex-shrink: 0; }
+.modal-title { font-size: clamp(1.05rem, 3.6vw, 1.4rem); line-height: 1.35; color: var(--klc-ink); }
+.modal-image { padding: .9rem 1rem; }
+.modal-image img { max-height: 53vh; max-height: min(53dvh, max(110px, 92dvh - 15rem)); background: white; }
+.modal-actions {
+  display: grid;
+  grid-template-columns: .8fr 1fr 1fr;
+  gap: .5rem;
+  padding: 0 1rem;
+}
+.modal-actions .btn { padding: .6rem .2rem; min-height: 46px; font-size: .95rem; line-height: 1.32; }
+.modal-actions .btn:disabled { cursor: progress; }
+#modalPrintHint, #modalActionStatus {
+  padding: .65rem 1rem;
+  text-align: center;
+  font-size: .9rem;
+  line-height: 1.5;
+  color: #564d58;
+  margin: 0;
+}
+#modalActionStatus:not(:empty) { padding-top: 0; color: #842448; }
+#modalActionStatus:empty { padding: 0; }
+@media (max-width: 380px) {
+  .modal-actions { padding: 0 .5rem; gap: .3rem; }
+  .modal-actions .btn { font-size: .875rem; }
+  #modalPrintHint { padding-inline: .5rem; font-size: .825rem; }
+}

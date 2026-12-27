@@ -20,7 +20,7 @@ Allow: /img/
 Allow: /svg/
 
 # Sitemap
-Sitemap: https://kidslovecolor.com/sitemap.xml
+Sitemap: https://www.kidslovecolor.com/sitemap.xml
 
 # -------------------------------------------------------
 # Bot-specifieke regels
