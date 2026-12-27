@@ -33,7 +33,7 @@ const SLUG_DIR     = path.join(ROOT, 'kleurplaat');
 const SITEMAP      = path.join(ROOT, 'sitemap.xml');
 const VERCEL_JSON  = path.join(ROOT, 'vercel.json');
 const TITLES_FILE  = path.join(IMG_DIR, '.titles.json');
-const BASE_URL     = 'https://kidslovecolor.com';
+const BASE_URL     = 'https://www.kidslovecolor.com';
 const TODAY        = new Date().toISOString().split('T')[0];
 const DRY_RUN      = process.argv.includes('--dry');
 const PREWATERMARKED = process.argv.includes('--prewatermarked');
@@ -648,91 +648,33 @@ function buildSeoPage(parsed, nlTitle, nlDesc) {
 // SITEMAP REGENEREREN
 // ─────────────────────────────────────────────────────────────
 function regenerateSitemap(allEntries) {
-  // Behoud de werkelijke wijzigingsdatum van bestaande pagina's. Een nieuwe
-  // batch kleurplaten mag oude URLs niet ten onrechte als vandaag gewijzigd
-  // markeren; alleen nieuwe (of expliciet gewijzigde) pagina's krijgen TODAY.
-  const oldSitemap = fs.existsSync(SITEMAP) ? fs.readFileSync(SITEMAP, 'utf8') : '';
-  const oldLastmod = new Map();
-  const oldUrlBlocks = new Map();
-  for (const match of oldSitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
-    const loc = match[1].match(/<loc>([^<]+)<\/loc>/)?.[1];
-    const date = match[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
-    if (loc && date) oldLastmod.set(loc, date);
-    if (loc) oldUrlBlocks.set(loc, `  ${match[0]}`);
-  }
-  const hreflang = [
-    `    <xhtml:link rel="alternate" hreflang="nl-NL"    href="${BASE_URL}/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="en-GB"    href="${BASE_URL}/en/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="en-US"    href="${BASE_URL}/en/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="fr-FR"    href="${BASE_URL}/fr/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="es-ES"    href="${BASE_URL}/es/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="zh-Hans"  href="${BASE_URL}/zh/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/"/>`,
-  ].join('\n');
+  // The checked-in sitemap also owns curated pages, translations and image metadata.
+  // Refresh only the Dutch catalogue entries; never rebuild other sections from a list.
+  const xml = fs.readFileSync(SITEMAP, 'utf8')
+    .replaceAll('https://kidslovecolor.com/', BASE_URL + '/');
+  if (!xml.includes('</urlset>')) throw new Error('Invalid sitemap: missing </urlset>');
+  const pending = new Map(allEntries.map(entry => [BASE_URL + '/kleurplaat/' + entry.slug, entry]));
+  const kept = xml.replace(/<url>[\s\S]*?<\/url>/g, block => {
+    const loc = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    if (!loc) throw new Error('Sitemap entry without a location');
+    if (!loc.startsWith(BASE_URL + '/kleurplaat/')) return block;
+    return pending.delete(loc) ? block : '';
+  });
+  if (!pending.size) return kept;
 
-  const homepages = [
-    ['/', '1.0'],
-    ['/en/', '0.9'],
-    ['/fr/', '0.9'],
-    ['/es/', '0.9'],
-    ['/zh/', '0.9'],
-  ].map(([loc, pri]) => `  <url>\n    <loc>${BASE_URL}${loc}</loc>\n${hreflang}\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${pri}</priority>\n  </url>`).join('\n\n');
-
-  const editorialHreflang = [
-    `    <xhtml:link rel="alternate" hreflang="nl-NL" href="${BASE_URL}/vandaag-op-aarde/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="en-GB" href="${BASE_URL}/en/today-on-earth/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="fr-FR" href="${BASE_URL}/fr/aujourdhui-sur-terre/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="es-ES" href="${BASE_URL}/es/hoy-en-la-tierra/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="zh-Hans" href="${BASE_URL}/zh/jinri-diqiu/"/>`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/vandaag-op-aarde/"/>`,
-  ].join('\n');
-
-  const editorialPages = [
-    '/vandaag-op-aarde/',
-    '/en/today-on-earth/',
-    '/fr/aujourdhui-sur-terre/',
-    '/es/hoy-en-la-tierra/',
-    '/zh/jinri-diqiu/',
-  ].map((loc) => `  <url>
-    <loc>${BASE_URL}${loc}</loc>
-${editorialHreflang}
-    <lastmod>${oldLastmod.get(BASE_URL + loc) || TODAY}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>`).join('\n\n');
-
-  const coloringUrls = allEntries.map(({ slug, img, nlTitle, nlDesc }) => {
-    const existing = oldUrlBlocks.get(`${BASE_URL}/kleurplaat/${slug}`);
-    if (existing) return existing;
-    const imgFile = img.replace('../img/kleurplaten/', '');
-    return `  <url>
-    <loc>${BASE_URL}/kleurplaat/${slug}</loc>
-    <lastmod>${oldLastmod.get(`${BASE_URL}/kleurplaat/${slug}`) || TODAY}</lastmod>
+  const additions = Array.from(pending, ([loc, { img, nlTitle, nlDesc }]) => `  <url>
+    <loc>${e(loc)}</loc>
+    <lastmod>${TODAY}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>${BASE_URL}/img/kleurplaten/${imgFile}</image:loc>
+      <image:loc>${BASE_URL}/img/kleurplaten/${e(img)}</image:loc>
       <image:title>${e(nlTitle)} – Gratis Kleurplaat</image:title>
       <image:caption>${e(nlDesc)}</image:caption>
       <image:license>https://creativecommons.org/licenses/by-nc/4.0/</image:license>
     </image:image>
-  </url>`;
-  }).join('\n\n');
-
-  return `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml"
-  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-${homepages}
-
-${editorialPages}
-
-${coloringUrls}
-
-</urlset>`;
+  </url>`).join('\n\n');
+  return kept.replace('</urlset>', () => additions + '\n</urlset>');
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -924,4 +866,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { buildEntry, buildSeoPage, buildTitle, CAT_DESC, loadTitleOverrides };
+module.exports = { buildEntry, buildSeoPage, buildTitle, CAT_DESC, loadTitleOverrides, getAllEntries, regenerateSitemap };

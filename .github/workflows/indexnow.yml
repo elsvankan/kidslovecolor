@@ -1,0 +1,39 @@
+name: Notify IndexNow about published coloring pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'kleurplaat/**/index.html'
+      - '*/kleurplaat/**/index.html'
+      - '*/coloring-page/**/index.html'
+      - 'sitemap.xml'
+      - 'scripts/indexnow.mjs'
+      - '.github/workflows/indexnow.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          sparse-checkout: |
+            scripts
+            kleurplaat
+            en
+            es
+            fr
+            zh
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the published pages before notifying IndexNow
+        env:
+          PREVIOUS_COMMIT: ${{ github.event.before }}
+        run: node scripts/indexnow.mjs

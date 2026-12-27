@@ -9,7 +9,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'js', 'data.js');
 const DETAIL_ROOT = path.join(ROOT, 'kleurplaat');
 const VERCEL_FILE = path.join(ROOT, 'vercel.json');
-const SITE = 'https://kidslovecolor.com';
+const SITE = 'https://www.kidslovecolor.com';
 
 const PAGES = [
   {
