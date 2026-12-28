@@ -51,6 +51,18 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/kleurplaat/nieuwjaarsfeest-olifantje-met-ballonnen",
+      "destination": "/?cat=feestdagen",
+      "permanent": false
+    },
+    {
+      "source": "/kleurplaat/nieuwjaar-vijf-minuten-voor-twaalf",
+      "destination": "/?cat=feestdagen",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/img/kleurplaten/:path*",
