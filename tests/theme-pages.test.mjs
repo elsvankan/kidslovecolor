@@ -120,6 +120,8 @@ test('Compact build regenerates all theme pages and never copies coloring assets
     fs.copyFileSync(new URL('js/data.js', root), path.join(temporary, 'js/data.js'));
     fs.mkdirSync(path.join(temporary, 'img/kleurplaten'), { recursive: true });
     fs.writeFileSync(path.join(temporary, 'img/kleurplaten/not-for-deployment.jpg'), 'asset');
+    fs.mkdirSync(path.join(temporary, 'kleurinspiratie'));
+    fs.writeFileSync(path.join(temporary, 'kleurinspiratie/index.html'), 'retired article');
     assert.equal(writeThemePages(temporary).length, Object.values(THEMES).reduce((count, entry) => count + Object.keys(entry.paths).length, 0));
     const output = build(temporary);
     for (const [language, route] of Object.entries(theme.paths)) {
@@ -128,6 +130,7 @@ test('Compact build regenerates all theme pages and never copies coloring assets
       assert.ok(html.includes(`href="${coloringDetailPath(dinosaurs[0].slug, language)}"`));
     }
     assert.ok(!fs.existsSync(path.join(output, 'img/kleurplaten')));
+    assert.ok(!fs.existsSync(path.join(output, 'kleurinspiratie')));
   } finally {
     fs.rmSync(temporary, { recursive: true, force: true });
   }
