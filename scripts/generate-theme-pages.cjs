@@ -71,6 +71,9 @@ function renderTheme(key, theme, language, colorings) {
   const alphabetSection = alphabet.length ? `<section id="dinoletters" aria-labelledby="dinoletters-heading"><h2 id="dinoletters-heading">${escapeHtml(letterCollectionLabel)}</h2><div class="theme-grid">${alphabet.map(renderCard).join('\n')}</div></section>` : '';
   const listedPages = [...mainPages, ...alphabet];
   const packCopy = theme.downloadPack?.copy[language];
+  const secondaryAction = packCopy?.quickLink
+    ? `<a href="${escapeHtml(theme.downloadPack.url)}" download type="application/pdf">${escapeHtml(packCopy.quickLink)}</a>`
+    : `<a href="${gallery}">${escapeHtml(copy.all)}${theme.compactHero ? '' : ' →'}</a>`;
   const stylesheet = packCopy ? '/css/theme-pages.css?v=dinosaur-letters-v1' : '/css/theme-pages.css';
   const pack = packCopy ? `<section class="theme-pack" aria-labelledby="pack-heading"><div><h2 id="pack-heading">${escapeHtml(packCopy.heading)}</h2><p>${escapeHtml(packCopy.description)}</p><p class="theme-pack-format">${escapeHtml(packCopy.format)}</p></div><a class="theme-button" href="${escapeHtml(theme.downloadPack.url)}" download="${escapeHtml(path.basename(theme.downloadPack.url))}" type="application/pdf">${escapeHtml(packCopy.button)}</a></section>` : '';
   const guides = copy.steps ? `<div class="theme-guides"><section><h2>${escapeHtml(copy.guide)}</h2><ul>${copy.steps.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul></section><section><h2>${escapeHtml(copy.learn)}</h2><p>${escapeHtml(copy.learnText)}</p></section></div>` : '';
@@ -108,7 +111,7 @@ function renderTheme(key, theme, language, colorings) {
   <main id="main">
     <nav class="theme-breadcrumbs" aria-label="Breadcrumb"><a href="${home}">KidsLoveColor</a><span aria-hidden="true"> / </span>${escapeHtml(copy.label)}</nav>
     <section class="theme-hero" aria-labelledby="theme-heading">
-      <div>${theme.compactHero ? '' : `<p class="theme-eyebrow">${escapeHtml(copy.eyebrow)}</p>`}<h1 id="theme-heading">${escapeHtml(copy.heading)}</h1>${theme.compactHero ? '' : `<p class="theme-hero-line">${escapeHtml(copy.hero)}</p>`}<p>${escapeHtml(copy.intro)}</p><div class="theme-actions"><a class="theme-button" href="#colorings">${escapeHtml(copy.choose)}</a><a href="${gallery}">${escapeHtml(copy.all)}${theme.compactHero ? '' : ' →'}</a>${alphabetLink}</div>${theme.compactHero ? '' : `<ul class="theme-promises">${copy.promise.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>`}</div>
+      <div>${theme.compactHero ? '' : `<p class="theme-eyebrow">${escapeHtml(copy.eyebrow)}</p>`}<h1 id="theme-heading">${escapeHtml(copy.heading)}</h1>${theme.compactHero ? '' : `<p class="theme-hero-line">${escapeHtml(copy.hero)}</p>`}<p>${escapeHtml(copy.intro)}</p><div class="theme-actions"><a class="theme-button" href="#colorings">${escapeHtml(copy.choose)}</a>${secondaryAction}${alphabetLink}</div>${theme.compactHero ? '' : `<ul class="theme-promises">${copy.promise.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>`}</div>
       <figure class="theme-hero-paper">${christmasTable ? `<a href="${escapeHtml(coloringDetailPath(heroItem.slug, language))}">` : ''}<img src="${escapeHtml(heroImage)}" alt="${escapeHtml((heroItem[language] || heroItem.nl).altText)}" width="1055" height="1491" fetchpriority="high"/>${christmasTable ? '</a>' : ''}</figure>
     </section>
     ${pack ? `${pack}\n    ` : ''}<section id="colorings" aria-labelledby="gallery-heading">${christmasTable ? '' : `<p class="theme-eyebrow">${mainPages.length} · ${escapeHtml(copy.label)}</p>`}<h2 id="gallery-heading">${escapeHtml(copy.gallery)}</h2>${christmasControls}<div class="theme-grid">${cards}</div></section>

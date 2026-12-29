@@ -40,6 +40,17 @@ for (const language of Object.keys(THEMES.dinosaurussen.paths)) {
   });
 }
 
+test('English quick download uses the same pack and lists its pages in order', () => {
+  const html = renderTheme('dinosaurussen', THEMES.dinosaurussen, 'en', context.rows);
+  const hero = html.match(/<div class="theme-actions">(.+?)<\/div>/)[1];
+  assert.ok(hero.includes('href="' + pack.url + '" download type="application/pdf"'));
+  assert.ok(hero.includes('href="#dinoletters"'));
+  const list = html.match(/<section class="theme-pack".*?<p>(.*?)<\/p>/)[1];
+  const names = pack.slugs.map(slug => context.rows.find(item => item.slug === slug).scientificName.split(' ')[0]);
+  assert.deepEqual([...list.matchAll(/(\d+)\.\s+([A-Z][a-z]+)/g)].map(m => [Number(m[1]), m[2]]),
+    names.map((name, i) => [i + 1, name]));
+});
+
 test('Other themes do not accidentally offer the dinosaur pack', () => {
   const html = renderTheme('prinsessen', THEMES.prinsessen, 'nl', context.rows);
   assert.ok(!html.includes(pack.url));
