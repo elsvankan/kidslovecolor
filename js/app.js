@@ -275,6 +275,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.head.appendChild(script);
   }
   initializeGridViewFromUrl();
+  updateSpotlight = setupHomeSpotlight();
   renderCategories();
   renderCountryFilter();
   setupSearch();
@@ -315,17 +316,135 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // -------------------------------------------------------
-// HOMEPAGE CATEGORY PREVIEWS
+// HOMEPAGE SPOTLIGHT
 // -------------------------------------------------------
+// The same Amsterdam date drives the homepage and the New Year gallery.
+// Use local calendar fields so a visitor's device time zone doesn't change the switch.
+function yearTurn(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Amsterdam', month: 'numeric', day: 'numeric',
+    hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23',
+  }).formatToParts(now);
+  const { month, day, hour, minute, second } = Object.fromEntries(
+    parts.map(({ type, value }) => [type, Number(value)])
+  );
+  const phase = month === 12 && day >= 27 ? 'eve'
+    : month === 1 && day <= 7 ? 'january' : 'regular';
+  const untilMidnight = (86400 - hour * 3600 - minute * 60 - second) * 1000 - now.getMilliseconds();
+  return { phase, untilMidnight };
+}
+
+const yearTurnCopy = {
+  nl: {
+    eve: ['Nog even', 'aftellen…', 'Ssst… De klok staat op vijf voor twaalf. Eén vosje slaapt al. Wordt het wakker van het vuurwerk boven de gracht?', 'Oud & nieuw kleuren'],
+    january: ['Gelukkig', 'nieuwjaar!', 'Welke kleur krijgt de eerste zon van het jaar? Geef het klavertjevier van het geluksvarkentje ook die kleur.', 'Nieuwjaarskleurplaten'],
+  },
+  en: {
+    eve: ['Counting', 'down…', 'Shhh… The clock says five to twelve and one little fox is fast asleep. Will the fireworks over the canal wake it up?', 'Color New Year’s Eve'],
+    january: ['Happy', 'New Year!', 'What color is the first sunrise of the year? Use that color for the lucky pig’s four-leaf clover, too.', 'New Year coloring pages'],
+  },
+  fr: {
+    eve: ['Bientôt', 'minuit…', 'Chut… Encore cinq minutes et un renardeau dort déjà. Le feu d’artifice au-dessus du canal va-t-il le réveiller ?', 'Coloriages du réveillon'],
+    january: ['Bonne', 'année !', 'Quelle couleur choisis-tu pour le premier soleil de l’année ? Colorie aussi le trèfle à quatre feuilles du petit cochon avec ce crayon.', 'Coloriages du Nouvel An'],
+  },
+  es: {
+    eve: ['Cuenta', 'atrás…', 'Shhh… Ya casi es medianoche y un zorrito se ha dormido. ¿Lo despertarán los fuegos artificiales sobre el canal?', 'Dibujos de Nochevieja'],
+    january: ['¡Feliz', 'Año Nuevo!', '¿De qué color será el primer amanecer del año? Usa ese mismo color para el trébol de cuatro hojas del cerdito de la suerte.', 'Dibujos de Año Nuevo'],
+  },
+  zh: {
+    eve: ['跨年夜，', '一起倒数！', '嘘……快到午夜了，一只小狐狸已经睡着了。运河上空的烟花会把它吵醒吗？', '跨年涂色页'],
+    january: ['新年第一天，', '元旦快乐！', '小企鹅把日历翻到了一月一日。给新年的第一轮太阳涂上颜色，再用同一支画笔涂一涂日历上的数字 1 吧！', '元旦涂色页'],
+  },
+};
+
+let updateSpotlight;
+let homePhase = yearTurn().phase;
+const yearTurnPicks = {
+  eve: [1142, 1139, 1140, 1138, 1136, 1132],
+  january: currentLang === 'zh' ? [1114, 1118, 1130, 1125, 1135, 1133] : [1118, 1135, 1130, 1125, 1114, 1133],
+  regular: [1148, 1147],
+};
+
+function setupHomeSpotlight() {
+  const hero = document.getElementById('homeSpotlight');
+  if (!hero) return;
+  const heading = hero.querySelector('h1');
+  const intro = hero.querySelector('p');
+  const action = hero.querySelector('.tafel-button');
+  const label = action.querySelector('span');
+  const papers = document.getElementById('homePapers');
+  const original = {
+    heading: [...heading.childNodes], intro: intro.textContent,
+    href: action.getAttribute('href'), label: label.textContent,
+  };
+
+  function show(isHomepage) {
+    papers.hidden = !isHomepage;
+    const phase = isHomepage ? homePhase : 'browse';
+    if (hero.dataset.phase === phase) return;
+    hero.dataset.phase = phase;
+    const copy = yearTurnCopy[currentLang][phase];
+    if (copy) {
+      const accent = document.createElement('em');
+      accent.textContent = copy[1];
+      heading.replaceChildren(copy[0] + ' ', accent);
+      intro.textContent = copy[2];
+      label.textContent = copy[3];
+      action.href = '?cat=nieuwjaar#main';
+    } else {
+      heading.replaceChildren(...original.heading);
+      intro.textContent = original.intro;
+      label.textContent = original.label;
+      action.href = original.href;
+    }
+
+    if (!isHomepage) return;
+    papers.querySelectorAll('a').forEach(link => link.remove());
+    yearTurnPicks[phase].slice(0, 2).forEach((id, index) => {
+      const item = COLORINGS.find(row => row.id === id && !row.hidden);
+      if (!item) return;
+      const link = document.createElement('a');
+      link.className = 'tafel-sheet ' + (index ? 'right' : 'left');
+      link.href = '/kleurplaat/' + item.slug;
+      const image = document.createElement('img');
+      image.alt = (item[currentLang] || item.nl).altText;
+      image.width = 400;
+      image.height = 565;
+      image.fetchPriority = 'high';
+      image.src = resolveThumbPath(item.img);
+      image.addEventListener('error', () => { image.src = resolveImgPath(item.img); }, { once: true });
+      link.append(image);
+      papers.append(link);
+    });
+  }
+
+  let timer;
+  function refresh() {
+    const { phase, untilMidnight } = yearTurn();
+    homePhase = phase;
+    show(isHomepagePreview());
+    window.clearTimeout(timer);
+    timer = window.setTimeout(refresh, untilMidnight + 50);
+  }
+  refresh();
+  window.addEventListener('pageshow', refresh);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) refresh();
+  });
+  return show;
+}
+
 function getHomepageCategoryPreviews(items) {
   const usedImages = new Set();
   return Object.entries(CATEGORIES).flatMap(([key, category]) => {
     if (key === 'all' || key === 'nieuw' || key === 'actualiteiten') return [];
     const matches = items.filter(item => itemMatchesCategory(item, key));
     if (!matches.length) return [];
-    // Keep small, overlapping categories visible even if every image is already in use.
-    const unused = matches.filter(item => !usedImages.has(item.img));
-    const pool = unused.length ? unused : matches;
+    // Keep Christmas in its own tile without repeating it across the homepage.
+    const other = key === 'kerst' ? [] : matches.filter(item => !itemMatchesCategory(item, 'kerst'));
+    const candidates = other.length ? other : matches;
+    const unused = candidates.filter(item => !usedImages.has(item.img));
+    const pool = unused.length ? unused : candidates;
     const item = pool[Math.floor(Math.random() * pool.length)];
     usedImages.add(item.img);
     return [{
@@ -339,8 +458,7 @@ function getHomepageCategoryPreviews(items) {
 }
 
 function updateHomepageCategories(isHomepage, items) {
-  const christmas = document.getElementById('homeChristmas');
-  if (christmas) christmas.hidden = !isHomepage;
+  updateSpotlight?.(isHomepage);
   const section = document.getElementById('categorieen');
   if (!section) return;
   section.hidden = !isHomepage;
@@ -732,6 +850,12 @@ function getGridColorings() {
   for (let index = items.length - 1; index > 0; index--) {
     const other = Math.floor(Math.random() * (index + 1));
     [items[index], items[other]] = [items[other], items[index]];
+  }
+  if (activeCategory === 'nieuwjaar' && homePhase !== 'regular') {
+    // Lead with the featured pages, then keep the usual mixed gallery.
+    const picks = yearTurnPicks[homePhase];
+    const rank = item => picks.includes(item.id) ? picks.indexOf(item.id) : picks.length;
+    items.sort((a, b) => rank(a) - rank(b));
   }
   shuffledCategoryItems = items;
   return items;

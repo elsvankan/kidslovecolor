@@ -1,4 +1,4 @@
-/* The Dutch home and Christmas collection share the same paper, ink and tape. */
+/* The homepages and Christmas collection share the same paper, ink and tape. */
 :root {
   --tafel-papier: #fff9ee;
   --tafel-inkt: #302139;
@@ -8,13 +8,29 @@
   --tafel-roze: #f5c5ce;
   --tafel-geel: #ffe371;
 }
-body { background-color: var(--tafel-papier); }
+html:lang(nl) body { background-color: var(--tafel-papier); }
 .kleurtafel {
   background: var(--tafel-munt);
   color: var(--tafel-inkt);
   position: relative;
   isolation: isolate;
 }
+/* Midnight and the first sunrise use the same taped sheets. */
+.kleurtafel[data-phase="eve"] {
+  --tafel-munt: #e7e2fa;
+  --tafel-spar: #503a79;
+}
+.kleurtafel[data-phase="january"] {
+  --tafel-munt: #ffedc5;
+  --tafel-spar: #8c3451;
+}
+.kleurtafel:is([data-phase="eve"], [data-phase="january"]) h1 em {
+  display: block;
+}
+.tafel-copy { min-width: 0; }
+.tafel-copy h1 { overflow-wrap: anywhere; text-wrap: balance; }
+:lang(zh) .tafel-copy h1 { letter-spacing: 0; font-size: clamp(35px, 5.3vw, 74px); line-height: 1.15; }
+:lang(zh) .tafel-copy em { font-style: normal; }
 .kleurtafel::after {
   content: "";
   position: absolute;
@@ -45,11 +61,15 @@ body { background-color: var(--tafel-papier); }
 .tafel-copy p, .vesper-leeshoek p { max-width: 43ch; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.55; margin: 18px 0; }
 .tafel-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .tafel-actions a, .vesper-leeshoek div a {
-  display: inline-flex; align-items: center; gap: 12px; min-height: 44px;
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
   font-weight: 750; color: var(--tafel-spar); text-decoration: underline; text-underline-offset: 4px;
 }
 .tafel-actions .tafel-button {
   background: var(--tafel-spar); color: white; text-decoration: none; padding: 9px 20px; border-radius: 24px;
+}
+.tafel-button span { text-wrap: balance; }
+@media (max-width: 365px) {
+  .tafel-actions .tafel-button { font-size: .92rem; padding-inline: 14px; }
 }
 .tafel-button:hover { box-shadow: 0 3px 0 var(--tafel-inkt); }
 .tafel-papers { position: relative; width: 100%; max-width: 510px; aspect-ratio: 1.41; justify-self: center; }
@@ -65,12 +85,12 @@ body { background-color: var(--tafel-papier); }
   clip-path: polygon(3% 0,100% 0,97% 26%,100% 48%,97% 70%,99% 100%,0 100%,3% 75%,0 50%,3% 25%);
   pointer-events: none;
 }
-.tafel-sheet.huis { top: 10%; right: 6%; transform: rotate(9deg); }
-.tafel-sheet.huis::after { background: var(--tafel-roze); transform: rotate(5deg); }
-.tafel-sheet.post { top: 12%; left: 12%; transform: rotate(-8deg); }
+.tafel-sheet.right { top: 10%; right: 6%; transform: rotate(9deg); }
+.tafel-sheet.right::after { background: var(--tafel-roze); transform: rotate(5deg); }
+.tafel-sheet.left { z-index: 1; top: 12%; left: 12%; transform: rotate(-8deg); }
 .tafel-sheet:focus-visible { z-index: 2; }
 .tafel-potlood {
-  position: absolute; pointer-events: none; right: 16%; bottom: -1%; width: 47%; height: 13px;
+  position: absolute; z-index: 1; pointer-events: none; right: 16%; bottom: -1%; width: 47%; height: 13px;
   transform: rotate(-12deg); background: #e3a728; border-block: 3px solid #f4cb48; border-radius: 1px 5px 5px 1px;
 }
 .tafel-potlood::before {

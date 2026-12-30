@@ -154,3 +154,32 @@ test('Requested pages are newest first, available in the original theme, and lin
     assert.ok(view.run("CATEGORIES['op-verzoek']." + language + ".h2"));
   }
 });
+
+test('New Year switches at Amsterdam midnight, including the end of the first week', () => {
+  const view = openGallery('all', 0);
+  for (const [instant, phase] of [
+    ['2026-12-26T22:59:59.999Z', 'regular'],
+    ['2026-12-26T23:00:00Z', 'eve'],
+    ['2026-12-31T22:59:59.500Z', 'eve'],
+    ['2026-12-31T23:00:00Z', 'january'],
+    ['2027-01-07T22:59:59.999Z', 'january'],
+    ['2027-01-07T23:00:00Z', 'regular'],
+  ]) {
+    assert.equal(view.run(`yearTurn(new Date('${instant}')).phase`), phase, instant);
+  }
+  assert.equal(view.run("yearTurn(new Date('2026-12-31T22:59:59.500Z')).untilMidnight"), 500);
+});
+
+test('New Year features the matching pair and preserves the same public selection', () => {
+  const view = openGallery('nieuwjaar', 0);
+  const items = view.ids();
+  assert.ok(items.includes(1114));
+  for (const id of [261, 1115, 1116]) assert.ok(!items.includes(id));
+  assert.equal(items.length, new Set(items).size);
+  for (const [phase, pair] of [['eve', [1142, 1139]], ['january', [1118, 1135]]]) {
+    view.run(`homePhase = '${phase}'; shuffledCategoryItems = null; renderGrid();`);
+    assert.deepEqual(view.ids().slice(0, 2), pair);
+    assert.deepEqual(new Set(view.ids()), new Set(items));
+  }
+  assert.ok(openGallery('op-verzoek', 0).ids().includes(1114));
+});

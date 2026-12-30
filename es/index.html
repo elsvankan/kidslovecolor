@@ -148,7 +148,7 @@
     gtag('js', new Date());
     gtag('config', 'G-SKLBTW5Z87');
   </script>
-  <link rel="stylesheet" href="/css/christmas.css?v=20261208"/>
+  <link rel="stylesheet" href="/css/kleurtafel.css?v=20261230-jaarwisseling"/>
 </head>
 
 <body>
@@ -202,12 +202,18 @@
   <div id="categoryNav" class="category-nav-inner"><!-- Rendered by JS --></div>
 </nav>
 
-<section class="hero-section" aria-labelledby="heroHeading">
-  <div class="container hero-home">
-    <h1 id="heroHeading">¿Qué vas a colorear hoy?</h1>
-    <p>Dibujos gratis para colorear e imprimir: animales, dinosaurios, princesas y escenas de aventura.</p>
-    <div class="hero-actions">
-      <a class="hero-text-link" href="/es/#categorieen">Elegir una categoría</a>
+<section class="kleurtafel" id="homeSpotlight" aria-labelledby="heroHeading">
+  <div class="tafel-inner">
+    <div class="tafel-copy">
+      <h1 id="heroHeading">¿Qué vas a colorear hoy?</h1>
+      <p>Elige un dibujo para imprimir gratis. ¿Quién ganará la carrera en la alfombra, el caracol o la tortuga de cuerda?</p>
+      <div class="tafel-actions">
+        <a class="tafel-button" href="/es/?cat=nieuw#main"><span>Últimos dibujos</span> <span aria-hidden="true">→</span></a>
+        <a href="/es/#categorieen">Elegir una categoría</a>
+      </div>
+    </div>
+    <div class="tafel-papers" id="homePapers">
+      <i class="tafel-potlood" aria-hidden="true"></i>
     </div>
   </div>
 </section>
@@ -272,8 +278,6 @@
       </div>
     </div>
 -->
-
-    <section class="home-christmas" id="homeChristmas" aria-labelledby="homeChristmasHeading"><div><h2 id="homeChristmasHeading">Una Navidad llena de color</h2><p>Correo navideño, árboles decorados y pequeñas aventuras de invierno para colorear.</p><a class="christmas-link" href="/es/navidad">Ver dibujos de Navidad</a></div><div class="christmas-papers"><a href="/kleurplaat/kerst-rode-panda" aria-label="Panda Rojo Decorando el Árbol de Navidad"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-rode-panda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda" aria-label="Minimuñeca sorpresa hace una estrella navideña en la veranda"><img src="/img/kleurplaten/thumbs/surprise_minipoppen--medium--surprise-minipop-maakt-een-kerstster-op-de-veranda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/kerst-konijnen-post" aria-label="Conejos Repartiendo Cartas de Navidad"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-konijnen-post.jpg" alt="" width="400" height="566" loading="lazy"/></a></div></section>
 
     <section class="home-categories" id="categorieen" aria-labelledby="homeCategoriesHeading" hidden>
       <h2 class="section-title" id="homeCategoriesHeading">Dibujos para colorear por categoría</h2>
@@ -464,6 +468,8 @@
           <li><a href="/es/?cat=prinsessen" title="Colorear princesas gratis">Colorear princesas</a></li>
           <li><a href="/es/?cat=seizoenen"  title="Colorear estaciones gratis">Colorear estaciones</a></li>
           <li><a href="/es/?cat=feestdagen" title="Colorear fiestas gratis">Colorear fiestas</a></li>
+          <li><a href="/es/?cat=nieuwjaar#main">Dibujos de Año Nuevo para colorear</a></li>
+          <li><a id="homeChristmas" href="/es/navidad">Dibujos de Navidad</a></li>
           <li><a href="/es/?cat=ruimte"     title="Colorear espacio gratis">Colorear espacio</a></li>
         </ul>
       </nav>
@@ -534,8 +540,8 @@
 
 <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">↑</button>
 
-<script src="../js/data.js?v=20261230-ontdekken"></script>
-<script src="../js/app.js?v=20261227-voorkeur"></script>
+<script src="../js/data.js?v=20261230-jaarwisseling"></script>
+<script src="../js/app.js?v=20261230-jaarwisseling"></script>
 <script src="/js/contact-form.js?v=20261225-forms" defer></script>
 
 

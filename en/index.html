@@ -169,7 +169,7 @@
     gtag('js', new Date());
     gtag('config', 'G-SKLBTW5Z87');
   </script>
-  <link rel="stylesheet" href="/css/christmas.css?v=20261208"/>
+  <link rel="stylesheet" href="/css/kleurtafel.css?v=20261230-jaarwisseling"/>
 </head>
 
 <body>
@@ -238,12 +238,18 @@
 <!-- =============================================
      HERO
      ============================================= -->
-<section class="hero-section" aria-labelledby="heroHeading">
-  <div class="container hero-home">
-    <h1 id="heroHeading">What will you color today?</h1>
-    <p>Free coloring pages to print, from animals and dinosaurs to princesses and detailed adventure scenes.</p>
-    <div class="hero-actions">
-      <a class="hero-text-link" href="/en/#categorieen">Browse categories</a>
+<section class="kleurtafel" id="homeSpotlight" aria-labelledby="heroHeading">
+  <div class="tafel-inner">
+    <div class="tafel-copy">
+      <h1 id="heroHeading">What will you color today?</h1>
+      <p>Pick a free page to print. Who will win the race on the rug, the snail or the wind-up tortoise?</p>
+      <div class="tafel-actions">
+        <a class="tafel-button" href="/en/?cat=nieuw#main"><span>Latest coloring pages</span> <span aria-hidden="true">→</span></a>
+        <a href="/en/#categorieen">Browse categories</a>
+      </div>
+    </div>
+    <div class="tafel-papers" id="homePapers">
+      <i class="tafel-potlood" aria-hidden="true"></i>
     </div>
   </div>
 </section>
@@ -332,8 +338,6 @@
 -->
 
     <!-- SEO text block -->
-    <section class="home-christmas" id="homeChristmas" aria-labelledby="homeChristmasHeading"><div><h2 id="homeChristmasHeading">Make Christmas colorful</h2><p>Christmas mail, decorated trees and little winter adventures to color.</p><a class="christmas-link" href="/en/christmas">Explore Christmas coloring pages</a></div><div class="christmas-papers"><a href="/kleurplaat/kerst-rode-panda" aria-label="Red Panda Decorating the Christmas Tree"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-rode-panda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/surprise-minipop-maakt-een-kerstster-op-de-veranda" aria-label="Surprise mini doll makes a Christmas star on the veranda"><img src="/img/kleurplaten/thumbs/surprise_minipoppen--medium--surprise-minipop-maakt-een-kerstster-op-de-veranda.jpg" alt="" width="400" height="566" loading="lazy"/></a><a href="/kleurplaat/kerst-konijnen-post" aria-label="Rabbits Delivering Christmas Mail"><img src="/img/kleurplaten/thumbs/feestdagen--medium--kerst-konijnen-post.jpg" alt="" width="400" height="566" loading="lazy"/></a></div></section>
-
     <section class="home-categories" id="categorieen" aria-labelledby="homeCategoriesHeading" hidden>
       <h2 class="section-title" id="homeCategoriesHeading">Coloring pages by category</h2>
       <div class="home-category-grid" id="homeCategoryGrid"></div>
@@ -541,6 +545,8 @@
           <li><a href="/en/?cat=prinsessen" title="Free princess coloring pages">Princess coloring pages</a></li>
           <li><a href="/en/?cat=seizoenen"  title="Free seasonal coloring pages">Seasonal coloring pages</a></li>
           <li><a href="/en/?cat=feestdagen" title="Free holiday coloring pages">Holiday coloring pages</a></li>
+          <li><a href="/en/?cat=nieuwjaar#main">New Year coloring pages</a></li>
+          <li><a id="homeChristmas" href="/en/christmas">Christmas coloring pages</a></li>
           <li><a href="/en/?cat=ruimte"     title="Free space coloring pages">Space coloring pages</a></li>
         </ul>
       </nav>
@@ -635,8 +641,8 @@
 <!-- =============================================
      SCRIPTS
      ============================================= -->
-<script src="../js/data.js?v=20261230-ontdekken"></script>
-<script src="../js/app.js?v=20261227-voorkeur"></script>
+<script src="../js/data.js?v=20261230-jaarwisseling"></script>
+<script src="../js/app.js?v=20261230-jaarwisseling"></script>
 <script src="/js/contact-form.js?v=20261225-forms" defer></script>
 
 
