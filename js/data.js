@@ -35,8 +35,8 @@ const CATEGORIES = {
     },
     es: {
       label:     'Todo',
-      pageTitle: 'Páginas para Colorear Gratis para Niños – Imprimir & Descargar | KidsLoveColor.com',
-      metaDesc:  'Páginas para colorear gratis para niños: animales, vehículos, princesas, estaciones y más. Descarga o imprime al instante — 100% gratis.',
+      pageTitle: 'Dibujos para colorear e imprimir gratis | KidsLoveColor',
+      metaDesc:  '¿Un gatito dormido o un dinosaurio que sale del huevo? Hay dibujos infantiles sencillos y otros con más detalles. Imprime o guarda el PDF sin registrarte.',
       intro:     'Elige una página para colorear gratis, haz clic en imprimir ¡y empieza a colorear enseguida! Todas las páginas son aptas para niños de 3 a 10 años.',
     },
     zh: {
