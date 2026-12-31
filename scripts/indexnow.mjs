@@ -4,7 +4,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 
 const origin = 'https://www.kidslovecolor.com';
-const detail = /^\/(?:[a-z]{2}\/)?(?:kleurplaat|coloring-page)\/[a-z0-9_-]+$/i;
+const detail = /^\/(?:(?:[a-z]{2}\/)?(?:kleurplaat|coloring-page)|es\/dibujo-para-colorear)\/[a-z0-9_-]+$/i;
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 });
 
 function paths(xml) {

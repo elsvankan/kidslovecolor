@@ -5,6 +5,7 @@ import test from 'node:test';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { THEMES, renderTheme } = require('../scripts/generate-theme-pages.cjs');
+const { coloringDetailPath } = require('../lib/theme-pages.cjs');
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(new URL('../js/data.js', import.meta.url), 'utf8') + '\nthis.items=COLORINGS;this.categories=CATEGORIES;', context);
 const items = context.items;
@@ -31,12 +32,13 @@ test('Every language offers all Christmas pages, stable routes and working homep
     const schema = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
     const list = schema['@graph'].find(item => item['@type'] === 'ItemList');
     assert.equal(list.numberOfItems, members.length);
-    const slugs = list.itemListElement.map(item => item.url.split('/').pop());
-    const cards = [...html.matchAll(/class="theme-picture" href="[^"]*\/([^"/]+)"/g)].map(match => match[1]);
-    assert.deepEqual(cards, slugs);
-    assert.deepEqual(new Set(slugs), new Set(members.map(item => item.slug)));
-    const bySlug = new Map(members.map(item => [item.slug, item]));
-    const ordered = slugs.map(slug => bySlug.get(slug));
+    const routes = list.itemListElement.map(item => new URL(item.url).pathname);
+    const cards = [...html.matchAll(/class="theme-picture" href="([^"]+)"/g)].map(match => match[1]);
+    assert.deepEqual(cards, routes);
+    const byRoute = new Map(members.map(item => [coloringDetailPath(item.slug, language), item]));
+    assert.equal(byRoute.size, members.length);
+    assert.deepEqual(new Set(routes), new Set(byRoute.keys()));
+    const ordered = routes.map(route => byRoute.get(route));
     assert.deepEqual(ordered.slice(0, 6).map(item => item.difficulty), ['easy', 'medium', 'hard', 'easy', 'medium', 'hard']);
     for (const level of theme.difficultyOrder) {
       const ids = ordered.filter(item => item.difficulty === level).map(item => item.id);

@@ -12,7 +12,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { THEMES, chineseColoringSlugs, englishColoringSlugs, coloringDetailPath } = require('./lib/theme-pages.cjs');
+const { THEMES, chineseColoringSlugs, englishColoringSlugs, spanishColoringSlugs, coloringDetailPath } = require('./lib/theme-pages.cjs');
 
 const BASE_URL = 'https://www.kidslovecolor.com';
 const categoryNames = {
@@ -29,18 +29,45 @@ const chineseDifficulty = { easy: '简单', medium: '中等', hard: '有挑战' 
 
 const englishDifficulty = { easy: 'Easy', medium: 'Medium', hard: 'Challenging' };
 
-const localizedSlugs = { en: englishColoringSlugs, zh: chineseColoringSlugs };
+const localizedSlugs = { en: englishColoringSlugs, zh: chineseColoringSlugs, es: spanishColoringSlugs };
 const detailLanguages = {
-  nl: { htmlLang: 'nl', home: '/', homeLabel: 'Home', name: 'Nederlands', og: 'nl_NL' },
-  en: { htmlLang: 'en', home: '/en', homeLabel: 'Home', name: 'English', og: 'en_US' },
-  zh: { htmlLang: 'zh-Hans', home: '/zh', homeLabel: '首页', name: '简体中文', og: 'zh_CN' },
+  nl: {
+    htmlLang: 'nl', home: '/', homeLabel: 'Home', name: 'Nederlands', og: 'nl_NL',
+    difficulty: difficultyNames, pageLabel: 'Gratis Kleurplaat', intro: 'Gratis printbare kleurplaat',
+    brand: 'KidsLoveColor home', breadcrumbs: 'Broodkruimel',
+    print: 'Print deze kleurplaat', pdf: 'Download PDF', jpg: 'Download als JPG',
+    footer: 'Gratis kleurplaten voor thuis en op school',
+  },
+  en: {
+    htmlLang: 'en', home: '/en', homeLabel: 'Home', name: 'English', og: 'en_US',
+    difficulty: englishDifficulty, pageLabel: 'Free Coloring Page', intro: 'Free printable coloring page',
+    brand: 'KidsLoveColor home', breadcrumbs: 'Breadcrumbs', source: 'Source',
+    back: 'More dinosaur coloring pages', browse: 'Browse all dinosaur coloring pages',
+    print: 'Print coloring page', pdf: 'Download PDF', jpg: 'Download JPG',
+    footer: 'Free coloring pages for home and school',
+  },
+  zh: {
+    htmlLang: 'zh-Hans', home: '/zh', homeLabel: '首页', name: '简体中文', og: 'zh_CN',
+    difficulty: chineseDifficulty, pageLabel: '免费涂色页', intro: '免费打印涂色页',
+    brand: 'KidsLoveColor 首页', breadcrumbs: '页面路径', source: '资料来源',
+    back: '更多恐龙涂色页', browse: '查看全部恐龙涂色页',
+    print: '打印这张涂色页', pdf: '下载 PDF', jpg: '下载 JPG',
+    footer: '适合在家和学校使用的免费涂色页',
+  },
+  es: {
+    htmlLang: 'es', home: '/es', homeLabel: 'Inicio', name: 'Español', og: 'es_ES',
+    difficulty: { easy: 'Fácil', medium: 'Intermedio', hard: 'Difícil' },
+    pageLabel: 'Dibujo para colorear gratis', intro: 'Dibujo gratis para imprimir',
+    brand: 'Inicio de KidsLoveColor', breadcrumbs: 'Ruta de navegación', source: 'Fuente',
+    print: 'Imprimir dibujo', pdf: 'Descargar PDF', jpg: 'Descargar JPG',
+    footer: 'Dibujos para colorear gratis en casa y en clase',
+  },
 };
 
 function renderDetail(page, language = 'nl') {
   const { slug, img, category, downloadName, imageWidth = 1055, imageHeight = 1491 } = page;
-  const chinese = language === 'zh';
-  const english = language === 'en';
-  const localized = chinese || english;
+  const spanish = language === 'es';
+  const localized = language !== 'nl';
   if (localized && (!localizedSlugs[language].has(slug) || !page[language]?.title ||
       !page[language].description || !page[language].altText || page.hidden)) {
     throw new Error(`Missing published ${language} metadata for ${slug}`);
@@ -49,8 +76,8 @@ function renderDetail(page, language = 'nl') {
   const content = localized ? page[language] : nl;
   const title = content.title || slug;
   const desc = content.description || 'Gratis kleurplaat voor kinderen.';
-  const { htmlLang, home, homeLabel, og } = detailLanguages[language];
-  const pageLabel = chinese ? '免费涂色页' : english ? 'Free Coloring Page' : 'Gratis Kleurplaat';
+  const copy = detailLanguages[language];
+  const { htmlLang, home, homeLabel, og, pageLabel } = copy;
   const dutchPath = coloringDetailPath(slug, 'nl');
   const alternatesForSlug = Object.entries(detailLanguages)
     .filter(([key]) => key === 'nl' || localizedSlugs[key].has(slug))
@@ -70,7 +97,7 @@ function renderDetail(page, language = 'nl') {
   const imgUrl = `${BASE_URL}/img/kleurplaten/${imgFile}`;
   const pageUrl = BASE_URL + coloringDetailPath(slug, language);
   const letterStyle = category === 'letters' && ['surprise', 'dino'].includes(page.letterStyle) ? page.letterStyle : '';
-  const themeKey = letterStyle ? undefined
+  const themeKey = letterStyle && !spanish ? undefined
     : page.collections?.find(key => THEMES[key]) || Object.keys(THEMES).find(key => THEMES[key].category === category);
   const rescueCollection = page.collections?.includes('mini_reddingshelden');
   const categoryName = themeKey ? THEMES[themeKey].copy[language].label
@@ -78,7 +105,12 @@ function renderDetail(page, language = 'nl') {
   const categoryQuery = rescueCollection ? 'mini_reddingshelden' : category;
   const newsEdition = category === 'actualiteiten' && nl.newsExplainer && !localized;
   const categoryHref = newsEdition ? '/vandaag-op-aarde' : themeKey ? THEMES[themeKey].paths[language] : `/?cat=${categoryQuery}${letterStyle ? '&stijl=' + letterStyle + '#main' : ''}`;
-  const difficultyName = (chinese ? chineseDifficulty : english ? englishDifficulty : difficultyNames)[page.difficulty] || page.difficulty;
+  const difficultyName = copy.difficulty[page.difficulty] || page.difficulty;
+  const collectionAnchor = spanish && letterStyle === 'dino' ? '#dinoletters' : '#colorings';
+  const collectionName = themeKey === 'kerst' ? 'Navidad' : categoryName.toLowerCase();
+  const backLabel = spanish ? `Más dibujos de ${collectionName}`
+    : copy.back || (newsEdition ? 'Meer verhalen op Vandaag op Aarde' : `Bekijk meer ${categoryName.toLowerCase()} kleurplaten`);
+  const browseLabel = spanish ? (letterStyle === 'dino' ? 'Ver las letras de la A a la Z' : `Ver todos los dibujos de ${collectionName}`) : copy.browse;
   const actionData = JSON.stringify({ slug, title, category, difficulty: page.difficulty, image: imgPath, alt: content.altText || title, orientation: page.orientation || 'portrait', pdfFilename: `${downloadName || slug}-kidslovecolor.pdf`, ...(localized ? { language: htmlLang } : {}) }).replace(/</g, '\\u003c');
   const breadcrumb = JSON.stringify({
     '@context': 'https://schema.org',
@@ -118,7 +150,7 @@ function renderDetail(page, language = 'nl') {
   const speciesNote = localized && page.scientificName && page.learningFact?.[language] && page.referenceUrl ? `
         <aside class="trust-note">
           <strong>${escapeHtml(page.scientificName)}</strong>
-          <p>${escapeHtml(page.learningFact[language])} <a href="${escapeHtml(page.referenceUrl)}" rel="external">${chinese ? '资料来源' : 'Source'}</a></p>
+          <p>${escapeHtml(page.learningFact[language])} <a href="${escapeHtml(page.referenceUrl)}" rel="external">${copy.source}</a></p>
         </aside>` : '';
   const html = `<!DOCTYPE html>
 <html lang="${htmlLang}" prefix="og: https://ogp.me/ns#">
@@ -180,26 +212,29 @@ function renderDetail(page, language = 'nl') {
     .news-context { grid-column:1/-1; }
     footer { border-top:1px solid var(--line); padding:24px 16px; text-align:center; color:var(--muted); background:#fff; }
     @media (max-width:760px) { .page-grid { grid-template-columns:1fr; } .page-copy { order:-1; } .header-inner { min-height:68px; } }
-    @media print {
-      @page { size:A4 portrait; margin:8mm; }
+    ${spanish ? `h1 { font-size:clamp(1.75rem,4vw,2.85rem); text-wrap:balance; hyphens:none; }
+    .coloring-card { margin:0; }
+    @media (max-width:760px) { .coloring-card { padding:10px; } }
+    ` : ''}@media print {
+      @page { size:A4 ${page.orientation === 'landscape' ? 'landscape' : 'portrait'}; margin:8mm; }
       body { background:#fff; }
       .site-header,.breadcrumbs,.page-copy,.news-context,footer { display:none !important; }
       main { width:auto; margin:0; }
       .page-grid { display:block; }
       .coloring-card { border:0; box-shadow:none; padding:0; }
-      .coloring-card img { width:100%; max-height:281mm; object-fit:contain; border-radius:0; }
+      .coloring-card img { width:100%; max-height:${page.orientation === 'landscape' ? 194 : 281}mm; object-fit:contain; border-radius:0; }
     }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="${home}" aria-label="${chinese ? 'KidsLoveColor 首页' : 'KidsLoveColor home'}"><img src="/img/logo.svg" alt="KidsLoveColor"/></a>
-      <a class="back-link" href="${escapeHtml(categoryHref)}">${newsEdition ? 'Meer verhalen op Vandaag op Aarde' : chinese ? '更多恐龙涂色页' : english ? 'More dinosaur coloring pages' : `Bekijk meer ${categoryName.toLowerCase()} kleurplaten`}</a>
+      <a class="brand" href="${home}" aria-label="${copy.brand}"><img src="/img/logo.svg" alt="KidsLoveColor"/></a>
+      <a class="back-link" href="${escapeHtml(categoryHref)}">${escapeHtml(backLabel)}</a>
     </div>
   </header>
   <main>
-    <nav class="breadcrumbs" aria-label="${chinese ? '页面路径' : english ? 'Breadcrumbs' : 'Broodkruimel'}">
+    <nav class="breadcrumbs" aria-label="${copy.breadcrumbs}">
       <a href="${home}">${homeLabel}</a> · <a href="${escapeHtml(categoryHref)}">${categoryName}</a> · ${escapeHtml(title)}${languageLinks}
     </nav>
     <article class="page-grid">
@@ -207,15 +242,15 @@ function renderDetail(page, language = 'nl') {
         <img src="${imgPath}" width="${imageWidth}" height="${imageHeight}" alt="${escapeHtml(content.altText || title)}" fetchpriority="high"/>
       </figure>
       <div class="page-copy">
-        <span class="eyebrow">${chinese ? '免费打印涂色页' : english ? 'Free printable coloring page' : 'Gratis printbare kleurplaat'}</span>
+        <span class="eyebrow">${copy.intro}</span>
         <h1>${escapeHtml(title)}</h1>
         <p class="lead">${escapeHtml(desc)}</p>
         <div class="badges"><span class="badge">${categoryName}</span><span class="badge">${difficultyName}</span><span class="badge">A4 · ${imageWidth} × ${imageHeight} px</span></div>
         <div class="actions">
-          <button class="button button-primary" id="detailPrint" type="button">${chinese ? '打印这张涂色页' : english ? 'Print coloring page' : 'Print deze kleurplaat'}</button>
-          <button class="button button-secondary" id="detailPdf" type="button">${chinese ? '下载 PDF' : 'Download PDF'}</button>
-          <a class="button button-secondary" id="detailDownload" href="${imgPath}" download${downloadName ? `="${escapeHtml(downloadName)}.jpg"` : ''}>${chinese ? '下载 JPG' : english ? 'Download JPG' : 'Download als JPG'}</a>
-          ${localized ? `<a class="button button-secondary" href="${categoryHref}#colorings">${chinese ? '查看全部恐龙涂色页' : 'Browse all dinosaur coloring pages'}</a>` : `<a class="button button-secondary" href="/?kleurplaat=${slug}">Open in de kleurplatengalerij</a>`}
+          <button class="button button-primary" id="detailPrint" type="button">${copy.print}</button>
+          <button class="button button-secondary" id="detailPdf" type="button">${copy.pdf}</button>
+          <a class="button button-secondary" id="detailDownload" href="${imgPath}" download${downloadName ? `="${escapeHtml(downloadName)}.jpg"` : ''}>${copy.jpg}</a>
+          ${localized ? `<a class="button button-secondary" href="${categoryHref}${collectionAnchor}">${escapeHtml(browseLabel)}</a>` : `<a class="button button-secondary" href="/?kleurplaat=${slug}">Open in de kleurplatengalerij</a>`}
         </div>
         <p id="actionStatus" role="status" aria-live="polite"></p>${localized ? speciesNote : `
         <aside class="trust-note">
@@ -226,9 +261,9 @@ function renderDetail(page, language = 'nl') {
       ${newsHtml}
     </article>
   </main>
-  <footer>© KidsLoveColor · ${chinese ? '适合在家和学校使用的免费涂色页' : english ? 'Free coloring pages for home and school' : 'Gratis kleurplaten voor thuis en op school'}</footer>
+  <footer>© KidsLoveColor · ${copy.footer}</footer>
   <script type="application/json" id="coloringPageData">${actionData}</script>
-  <script src="/js/coloring-detail.js${english ? '?v=20261117-en' : ''}" defer></script>
+  <script src="/js/coloring-detail.js${spanish ? '?v=20261231-es' : language === 'en' ? '?v=20261117-en' : ''}" defer></script>
 </body>
 </html>`;
 

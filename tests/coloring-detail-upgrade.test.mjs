@@ -94,7 +94,7 @@ test('CLI produces reviewable output and never changes input routes, catalog or 
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'klc-detail-upgrade-'));
   try {
     for (const directory of ['lib', 'scripts', 'js', 'kleurplaat/test-art']) fs.mkdirSync(path.join(temporary, directory), {recursive: true});
-    for (const relative of ['lib/coloring-detail-upgrade.cjs', 'lib/theme-pages.cjs', 'generate-kleurplaat-pages.js', 'scripts/upgrade-coloring-details.cjs']) fs.copyFileSync(new URL('../' + relative, import.meta.url), path.join(temporary, relative));
+    for (const relative of ['lib/coloring-detail-upgrade.cjs', 'lib/theme-pages.cjs', 'lib/spanish-detail-slugs.json', 'generate-kleurplaat-pages.js', 'scripts/upgrade-coloring-details.cjs']) fs.copyFileSync(new URL('../' + relative, import.meta.url), path.join(temporary, relative));
     const data = `const COLORINGS = ${JSON.stringify([page])};`;
     const config = '{"rewrites":[{"source":"/old","destination":"/keep"}]}';
     fs.writeFileSync(path.join(temporary, 'js/data.js'), data);
@@ -119,7 +119,7 @@ test('Detail generation leaves existing routing unchanged unless route synchroni
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'klc-detail-generator-'));
   try {
     for (const directory of ['lib', 'js']) fs.mkdirSync(path.join(temporary, directory), {recursive: true});
-    for (const relative of ['lib/theme-pages.cjs', 'generate-kleurplaat-pages.js']) fs.copyFileSync(new URL('../' + relative, import.meta.url), path.join(temporary, relative));
+    for (const relative of ['lib/theme-pages.cjs', 'lib/spanish-detail-slugs.json', 'generate-kleurplaat-pages.js']) fs.copyFileSync(new URL('../' + relative, import.meta.url), path.join(temporary, relative));
     fs.writeFileSync(path.join(temporary, 'js/data.js'), `const COLORINGS = [\n${JSON.stringify(page)}\n];`);
     const config = '{"rewrites":[{"source":"/old","destination":"/keep"}]}';
     fs.writeFileSync(path.join(temporary, 'vercel.json'), config);

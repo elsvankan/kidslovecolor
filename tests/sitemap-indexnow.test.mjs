@@ -46,6 +46,10 @@ const current = old.replace('https://', 'https://www.');
 const addition = '<url><loc>' + origin + '/kleurplaat/fox</loc></url>';
 test('IndexNow ignores a host correction and only targets changed public detail pages once', () => {
   assert.deepEqual(changedPages(old, current, ['sitemap.xml']), []);
+  const spanish = origin + '/es/dibujo-para-colorear/trineo-de-papa-noel';
+  assert.deepEqual(changedPages(current, current + '<url><loc>' + spanish + '</loc></url>', [
+    'es/dibujo-para-colorear/trineo-de-papa-noel/index.html', 'es/navidad/index.html',
+  ]), [spanish]);
   assert.deepEqual(changedPages(current, current + addition, [
     'kleurplaat/fox/index.html', 'kleurplaat/bear/index.html', 'kleurplaat/unlisted/index.html', 'index.html',
   ]), [origin + '/kleurplaat/fox', origin + '/kleurplaat/bear']);

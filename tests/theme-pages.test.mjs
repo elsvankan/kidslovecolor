@@ -10,7 +10,7 @@ const require = createRequire(import.meta.url);
 const { renderTheme, writeThemePages, THEMES } = require('../scripts/generate-theme-pages.cjs');
 const { build } = require('../scripts/build-static.cjs');
 const { validateCatalogCategories } = require('../lib/catalog-categories.cjs');
-const { coloringDetailPath, englishColoringSlugs } = require('../lib/theme-pages.cjs');
+const { coloringDetailPath, englishColoringSlugs, spanishColoringSlugs } = require('../lib/theme-pages.cjs');
 const root = new URL('../', import.meta.url);
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(new URL('js/data.js', root), 'utf8') + '\nthis.catalog = {categories: CATEGORIES, colorings: COLORINGS};', context);
@@ -30,7 +30,7 @@ for (const language of Object.keys(theme.paths)) {
     assert.ok(html.includes('href="#dinoletters"'));
     const alphabet = html.match(/<section id="dinoletters"[^>]*>([\s\S]*?)<\/section>/)[1];
     const links = [...alphabet.matchAll(/class="theme-picture" href="([^"]+)"/g)].map(match => match[1]);
-    assert.deepEqual(links, Array.from(dinosaurLetters, item => '/kleurplaat/' + item.slug));
+    assert.deepEqual(links, Array.from(dinosaurLetters, item => coloringDetailPath(item.slug, language)));
     assert.deepEqual(Array.from(dinosaurLetters, item => item.letter), [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']);
     assert.ok(dinosaurLetters.every(item => item.category === 'letters'));
     for (const route of Object.values(theme.paths)) assert.ok(html.includes(`href="https://www.kidslovecolor.com${route}"`));
@@ -181,7 +181,7 @@ test('Three English dinosaur details keep reciprocal language, catalog and galle
       continue;
     }
     const chinesePath = coloringDetailPath(dinosaur.slug, 'zh');
-    const paths = { nl: dutchPath, en: englishPath, 'zh-Hans': chinesePath };
+    const paths = { nl: dutchPath, en: englishPath, 'zh-Hans': chinesePath, es: coloringDetailPath(dinosaur.slug, 'es') };
     assert.equal(englishPath, '/en/coloring-page/' + dinosaur.slug);
     assert.ok(englishLanding.includes('href="' + englishPath + '"'));
     assert.ok(sitemap.includes('<loc>https://www.kidslovecolor.com' + englishPath + '</loc>'));
@@ -198,5 +198,49 @@ test('Three English dinosaur details keep reciprocal language, catalog and galle
     assert.ok(english.includes('id="detailPrint" type="button">Print coloring page'));
     assert.ok(english.includes('href="/en/dinosaurs"'));
     assert.ok(english.includes('"language":"en"'));
+  }
+});
+
+test('Spanish dinosaur and Christmas details have localized routes, metadata and download controls', () => {
+  const { renderDetail } = require('../generate-kleurplaat-pages.js');
+  const base = 'https://www.kidslovecolor.com';
+  const sitemap = fs.readFileSync(new URL('sitemap.xml', root), 'utf8');
+  const readDetail = route => fs.readFileSync(new URL(route.slice(1) + '/index.html', root), 'utf8');
+  const members = colorings.filter(item => !item.hidden && item.category !== 'actualiteiten' &&
+    item.collections?.some(key => key === 'dinosaurussen' || key === 'kerst'));
+  assert.equal(spanishColoringSlugs.size, 82);
+  assert.deepEqual(spanishColoringSlugs, new Set(members.map(item => item.slug)));
+  const routes = new Set();
+  for (const item of members) {
+    const nl = coloringDetailPath(item.slug, 'nl');
+    const es = coloringDetailPath(item.slug, 'es');
+    assert.match(es, /^\/es\/dibujo-para-colorear\/[a-z0-9]+(?:-[a-z0-9]+)*$/);
+    assert.notEqual(es.split('/').pop(), item.slug);
+    assert.ok(!routes.has(es), es);
+    routes.add(es);
+    const html = readDetail(es);
+    assert.equal(html, renderDetail(item, 'es'), es);
+    assert.ok(sitemap.includes(`<loc>${base}${es}</loc>`), es);
+    for (const [route, page] of [[es, html], [nl, readDetail(nl)]]) {
+      assert.ok(page.includes(`rel="canonical" href="${base}${route}"`), route);
+      assert.ok(page.includes(`hreflang="es" href="${base}${es}"`), route);
+      assert.ok(page.includes(`hreflang="nl" href="${base}${nl}"`), route);
+    }
+    const back = item.letterStyle === 'dino' ? '/es/dinosaurios#dinoletters'
+      : item.collections.includes('kerst') ? '/es/navidad#colorings' : '/es/dinosaurios#colorings';
+    const image = item.img.replace(/^\.\.\//, '/');
+    const data = JSON.parse(html.match(/id="coloringPageData">(.*?)<\/script>/s)[1]);
+    assert.equal(data.language, 'es', es);
+    assert.equal(data.image, image, es);
+    assert.equal(data.title, item.es.title, es);
+    assert.equal(data.alt, item.es.altText, es);
+    for (const fragment of [
+      '<html lang="es"', `href="${back}"`, `<h1>${item.es.title}</h1>`,
+      `name="description" content="${item.es.description}"`,
+      `<img src="${image}"`, `alt="${item.es.altText}"`,
+      'id="detailPrint" type="button">Imprimir dibujo</button>',
+      'id="detailPdf" type="button">Descargar PDF</button>',
+      `id="detailDownload" href="${image}"`, '>Descargar JPG</a>',
+    ]) assert.ok(html.includes(fragment), `${es}: ${fragment}`);
   }
 });

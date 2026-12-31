@@ -18,7 +18,8 @@
 
   var chinese = PAGE.language === 'zh-Hans';
   var english = PAGE.language === 'en';
-  var localized = chinese || english;
+  var spanish = PAGE.language === 'es';
+  var localized = chinese || english || spanish;
   var actionCopy = chinese ? {
     popupBlocked: '打印窗口被拦截了。请下载 PDF 或 JPG，再打开文件打印。',
     printOpened: '已打开打印窗口。',
@@ -37,6 +38,15 @@
     pdfError: 'The PDF could not be created. Choose Print coloring page, then Save as PDF.',
     pdfButton: 'Download PDF',
     jpgReady: 'Your JPG download has started.'
+  } : spanish ? {
+    popupBlocked: 'Permite las ventanas emergentes para imprimir o descarga el PDF.',
+    printOpened: 'Se ha abierto la ventana de impresión.',
+    pdfBusy: 'Preparando el PDF…',
+    pdfWaiting: 'Enseguida estará listo tu PDF.',
+    pdfReady: 'Ha empezado la descarga del PDF.',
+    pdfError: 'No se ha podido crear el PDF. Pulsa «Imprimir dibujo» y selecciona «Guardar como PDF».',
+    pdfButton: 'Descargar PDF',
+    jpgReady: 'Ha empezado la descarga del JPG.'
   } : {
     popupBlocked: 'Sta pop-ups toe om de kleurplaat te kunnen printen.',
     printOpened: 'Het afdrukvenster is geopend.',
@@ -204,7 +214,7 @@
     setStatus(actionCopy.pdfWaiting);
 
     try {
-      if (chinese) {
+      if (chinese || spanish) {
         const { saveColoringPdf } = await import('./a4-pdf.js');
         await saveColoringPdf(absoluteImageUrl(), PAGE.pdfFilename || (PAGE.slug + '-kidslovecolor.pdf'));
         track('coloring_download', {download_format: 'pdf'});
